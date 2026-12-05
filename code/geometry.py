@@ -45,7 +45,15 @@ def project_points(points_world, K, R, C):
     valid = np.zeros(len(points_world), dtype=bool)
 
     # STUDENT BEGIN 1.1
-    raise NotImplementedError("TODO 1.1: implement project_points; see its docstring and handout")
+    points_camera = (points_world - C) @ R.T
+    depth = points_camera[:, 2].copy()
+    homogeneous = points_camera @ K.T
+    with np.errstate(divide="ignore", invalid="ignore"):
+        projected = homogeneous[:, :2] / homogeneous[:, 2:3]
+    valid = np.isfinite(projected).all(axis=1) & np.isfinite(depth) & (depth > EPS)
+    pixels[valid] = projected[valid]
+    
+    #raise NotImplementedError("TODO 1.1: implement project_points; see its docstring and handout")
     # STUDENT END 1.1
     return pixels, depth, valid
 
@@ -80,7 +88,11 @@ def fundamental_from_pose(K1, K2, R, t):
         raise ValueError("epipolar geometry needs a nonzero camera baseline")
 
     # STUDENT BEGIN 1.2
-    raise NotImplementedError("TODO 1.2: implement fundamental_from_pose; see its docstring and handout")
+    #raise NotImplementedError("TODO 1.2: implement fundamental_from_pose; see its docstring and handout")
+    t_cross = np.array([[0.0, -t[2], t[1]],[t[2], 0.0, -t[0]],[-t[1], t[0], 0.0]])
+    E = R @ t_cross
+    F = np.linalg.inv(K2).T @ E @ np.linalg.inv(K1)
+    F = F / np.linalg.norm(F)
     # STUDENT END 1.2
     return F
 
@@ -123,6 +135,16 @@ def triangulate_linear(pixels1, pixels2, P1, P2):
         if not np.isfinite([u1, v1, u2, v2]).all():
             continue
         # STUDENT BEGIN 1.3
-        raise NotImplementedError("TODO 1.3: implement triangulate_linear; see its docstring and handout")
+        #raise NotImplementedError("TODO 1.3: implement triangulate_linear; see its docstring and handout")
+        A = np.vstack([v1 * P1[2] - P1[1],P1[0] - u1 * P1[2],v2 * P2[2] - P2[1],P2[0] - u2 * P2[2]])
+        _, _, Vh = np.linalg.svd(A)
+        Xh = Vh[-1]
+        w = Xh[3]
+        if abs(w) <= EPS:
+            continue
+        X = Xh[:3] / w
+        if positive_depth_in_both(X, P1, P2):
+            points_world[i] = X
+            valid[i] = True
         # STUDENT END 1.3
     return points_world, valid
