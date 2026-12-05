@@ -1,0 +1,1469 @@
+{
+  "rule": "Use bbox.txt for both cameras at every selected source frame. Exclude any trackID with isMoving=True at any selected time from every frame. Preserve instance 0 and observed track IDs with no moving flag; exclude unannotated instance IDs conservatively. Always exclude invalid/saturated depth and image support.",
+  "source_instance_encoding": "instance pixel value = trackID + 1; instance 0 is nonvehicle",
+  "selected_source_frames": [
+    150,
+    152,
+    154,
+    156,
+    158,
+    160,
+    162,
+    164,
+    166,
+    168,
+    170,
+    172,
+    174,
+    176,
+    178,
+    180,
+    182,
+    184,
+    186,
+    188,
+    190,
+    192,
+    194,
+    196,
+    198,
+    200,
+    202,
+    204,
+    206,
+    208,
+    210,
+    212,
+    214,
+    216,
+    218,
+    220,
+    222,
+    224,
+    226,
+    228,
+    230,
+    232,
+    234,
+    236,
+    238,
+    240,
+    242,
+    244,
+    246,
+    248,
+    250,
+    252,
+    254,
+    256,
+    258,
+    260,
+    262,
+    264,
+    266,
+    268,
+    270,
+    272,
+    274,
+    276,
+    278,
+    280,
+    282,
+    284,
+    286,
+    288,
+    290,
+    292,
+    294,
+    296,
+    298,
+    300
+  ],
+  "bbox_rows": 2019,
+  "observed_track_ids": [
+    42,
+    43,
+    46,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    85,
+    90,
+    91
+  ],
+  "moving_track_ids": [],
+  "preserved_stationary_track_ids": [
+    42,
+    43,
+    46,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    85,
+    90,
+    91
+  ],
+  "independent_stationary_world_position_max_displacement_m_by_track": {
+    "42": 0.0,
+    "43": 0.0,
+    "46": 0.0,
+    "48": 0.0,
+    "49": 0.0,
+    "50": 0.0,
+    "51": 0.0,
+    "52": 0.0,
+    "53": 0.0,
+    "54": 0.0,
+    "55": 0.0,
+    "56": 0.0,
+    "57": 0.0,
+    "58": 0.0,
+    "59": 0.0,
+    "60": 0.0,
+    "61": 0.0,
+    "62": 0.0,
+    "63": 0.0,
+    "64": 0.0,
+    "65": 0.0,
+    "66": 0.0,
+    "67": 0.0,
+    "68": 0.0,
+    "69": 0.0,
+    "70": 0.0,
+    "71": 0.0,
+    "72": 0.0,
+    "73": 0.0,
+    "74": 0.0,
+    "75": 0.0,
+    "76": 0.0,
+    "77": 0.0,
+    "78": 0.0,
+    "79": 0.0,
+    "80": 0.0,
+    "85": 0.0,
+    "90": 0.0,
+    "91": 0.0
+  },
+  "role": "Provided preprocessing for mapping only; never used for stereo matching or quantitative stereo evaluation",
+  "vehicle_note": "The mapping masks keep source-annotated stationary vehicles and exclude moving ones.",
+  "instance_track_ids_observed_in_resized_images": [
+    42,
+    43,
+    46,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    85,
+    90,
+    91
+  ],
+  "unknown_instance_track_ids_excluded": [],
+  "per_frame_camera_pixel_counts": [
+    {
+      "frame_index": 0,
+      "source_frame": 150,
+      "camera": 0,
+      "mapping_pixels": 110485,
+      "all_vehicles_excluded_pixels": 87143,
+      "preserved_vehicle_pixels": 23342
+    },
+    {
+      "frame_index": 0,
+      "source_frame": 150,
+      "camera": 1,
+      "mapping_pixels": 111034,
+      "all_vehicles_excluded_pixels": 84774,
+      "preserved_vehicle_pixels": 26260
+    },
+    {
+      "frame_index": 1,
+      "source_frame": 152,
+      "camera": 0,
+      "mapping_pixels": 110208,
+      "all_vehicles_excluded_pixels": 91954,
+      "preserved_vehicle_pixels": 18254
+    },
+    {
+      "frame_index": 1,
+      "source_frame": 152,
+      "camera": 1,
+      "mapping_pixels": 110362,
+      "all_vehicles_excluded_pixels": 94135,
+      "preserved_vehicle_pixels": 16227
+    },
+    {
+      "frame_index": 2,
+      "source_frame": 154,
+      "camera": 0,
+      "mapping_pixels": 109748,
+      "all_vehicles_excluded_pixels": 89325,
+      "preserved_vehicle_pixels": 20423
+    },
+    {
+      "frame_index": 2,
+      "source_frame": 154,
+      "camera": 1,
+      "mapping_pixels": 110120,
+      "all_vehicles_excluded_pixels": 90191,
+      "preserved_vehicle_pixels": 19929
+    },
+    {
+      "frame_index": 3,
+      "source_frame": 156,
+      "camera": 0,
+      "mapping_pixels": 108983,
+      "all_vehicles_excluded_pixels": 91795,
+      "preserved_vehicle_pixels": 17188
+    },
+    {
+      "frame_index": 3,
+      "source_frame": 156,
+      "camera": 1,
+      "mapping_pixels": 109551,
+      "all_vehicles_excluded_pixels": 88533,
+      "preserved_vehicle_pixels": 21018
+    },
+    {
+      "frame_index": 4,
+      "source_frame": 158,
+      "camera": 0,
+      "mapping_pixels": 107939,
+      "all_vehicles_excluded_pixels": 98627,
+      "preserved_vehicle_pixels": 9312
+    },
+    {
+      "frame_index": 4,
+      "source_frame": 158,
+      "camera": 1,
+      "mapping_pixels": 108591,
+      "all_vehicles_excluded_pixels": 95567,
+      "preserved_vehicle_pixels": 13024
+    },
+    {
+      "frame_index": 5,
+      "source_frame": 160,
+      "camera": 0,
+      "mapping_pixels": 107808,
+      "all_vehicles_excluded_pixels": 101216,
+      "preserved_vehicle_pixels": 6592
+    },
+    {
+      "frame_index": 5,
+      "source_frame": 160,
+      "camera": 1,
+      "mapping_pixels": 108361,
+      "all_vehicles_excluded_pixels": 101856,
+      "preserved_vehicle_pixels": 6505
+    },
+    {
+      "frame_index": 6,
+      "source_frame": 162,
+      "camera": 0,
+      "mapping_pixels": 109229,
+      "all_vehicles_excluded_pixels": 102637,
+      "preserved_vehicle_pixels": 6592
+    },
+    {
+      "frame_index": 6,
+      "source_frame": 162,
+      "camera": 1,
+      "mapping_pixels": 109330,
+      "all_vehicles_excluded_pixels": 102622,
+      "preserved_vehicle_pixels": 6708
+    },
+    {
+      "frame_index": 7,
+      "source_frame": 164,
+      "camera": 0,
+      "mapping_pixels": 110272,
+      "all_vehicles_excluded_pixels": 104091,
+      "preserved_vehicle_pixels": 6181
+    },
+    {
+      "frame_index": 7,
+      "source_frame": 164,
+      "camera": 1,
+      "mapping_pixels": 110257,
+      "all_vehicles_excluded_pixels": 103639,
+      "preserved_vehicle_pixels": 6618
+    },
+    {
+      "frame_index": 8,
+      "source_frame": 166,
+      "camera": 0,
+      "mapping_pixels": 109756,
+      "all_vehicles_excluded_pixels": 103716,
+      "preserved_vehicle_pixels": 6040
+    },
+    {
+      "frame_index": 8,
+      "source_frame": 166,
+      "camera": 1,
+      "mapping_pixels": 110827,
+      "all_vehicles_excluded_pixels": 104133,
+      "preserved_vehicle_pixels": 6694
+    },
+    {
+      "frame_index": 9,
+      "source_frame": 168,
+      "camera": 0,
+      "mapping_pixels": 111032,
+      "all_vehicles_excluded_pixels": 104949,
+      "preserved_vehicle_pixels": 6083
+    },
+    {
+      "frame_index": 9,
+      "source_frame": 168,
+      "camera": 1,
+      "mapping_pixels": 110464,
+      "all_vehicles_excluded_pixels": 103881,
+      "preserved_vehicle_pixels": 6583
+    },
+    {
+      "frame_index": 10,
+      "source_frame": 170,
+      "camera": 0,
+      "mapping_pixels": 112289,
+      "all_vehicles_excluded_pixels": 105171,
+      "preserved_vehicle_pixels": 7118
+    },
+    {
+      "frame_index": 10,
+      "source_frame": 170,
+      "camera": 1,
+      "mapping_pixels": 111563,
+      "all_vehicles_excluded_pixels": 104829,
+      "preserved_vehicle_pixels": 6734
+    },
+    {
+      "frame_index": 11,
+      "source_frame": 172,
+      "camera": 0,
+      "mapping_pixels": 112008,
+      "all_vehicles_excluded_pixels": 104848,
+      "preserved_vehicle_pixels": 7160
+    },
+    {
+      "frame_index": 11,
+      "source_frame": 172,
+      "camera": 1,
+      "mapping_pixels": 112927,
+      "all_vehicles_excluded_pixels": 105749,
+      "preserved_vehicle_pixels": 7178
+    },
+    {
+      "frame_index": 12,
+      "source_frame": 174,
+      "camera": 0,
+      "mapping_pixels": 111628,
+      "all_vehicles_excluded_pixels": 105290,
+      "preserved_vehicle_pixels": 6338
+    },
+    {
+      "frame_index": 12,
+      "source_frame": 174,
+      "camera": 1,
+      "mapping_pixels": 112604,
+      "all_vehicles_excluded_pixels": 105959,
+      "preserved_vehicle_pixels": 6645
+    },
+    {
+      "frame_index": 13,
+      "source_frame": 176,
+      "camera": 0,
+      "mapping_pixels": 111408,
+      "all_vehicles_excluded_pixels": 104124,
+      "preserved_vehicle_pixels": 7284
+    },
+    {
+      "frame_index": 13,
+      "source_frame": 176,
+      "camera": 1,
+      "mapping_pixels": 111676,
+      "all_vehicles_excluded_pixels": 105507,
+      "preserved_vehicle_pixels": 6169
+    },
+    {
+      "frame_index": 14,
+      "source_frame": 178,
+      "camera": 0,
+      "mapping_pixels": 111407,
+      "all_vehicles_excluded_pixels": 104346,
+      "preserved_vehicle_pixels": 7061
+    },
+    {
+      "frame_index": 14,
+      "source_frame": 178,
+      "camera": 1,
+      "mapping_pixels": 111685,
+      "all_vehicles_excluded_pixels": 104803,
+      "preserved_vehicle_pixels": 6882
+    },
+    {
+      "frame_index": 15,
+      "source_frame": 180,
+      "camera": 0,
+      "mapping_pixels": 111452,
+      "all_vehicles_excluded_pixels": 104799,
+      "preserved_vehicle_pixels": 6653
+    },
+    {
+      "frame_index": 15,
+      "source_frame": 180,
+      "camera": 1,
+      "mapping_pixels": 111766,
+      "all_vehicles_excluded_pixels": 105266,
+      "preserved_vehicle_pixels": 6500
+    },
+    {
+      "frame_index": 16,
+      "source_frame": 182,
+      "camera": 0,
+      "mapping_pixels": 111520,
+      "all_vehicles_excluded_pixels": 105352,
+      "preserved_vehicle_pixels": 6168
+    },
+    {
+      "frame_index": 16,
+      "source_frame": 182,
+      "camera": 1,
+      "mapping_pixels": 111827,
+      "all_vehicles_excluded_pixels": 105842,
+      "preserved_vehicle_pixels": 5985
+    },
+    {
+      "frame_index": 17,
+      "source_frame": 184,
+      "camera": 0,
+      "mapping_pixels": 111649,
+      "all_vehicles_excluded_pixels": 105586,
+      "preserved_vehicle_pixels": 6063
+    },
+    {
+      "frame_index": 17,
+      "source_frame": 184,
+      "camera": 1,
+      "mapping_pixels": 111936,
+      "all_vehicles_excluded_pixels": 106179,
+      "preserved_vehicle_pixels": 5757
+    },
+    {
+      "frame_index": 18,
+      "source_frame": 186,
+      "camera": 0,
+      "mapping_pixels": 111963,
+      "all_vehicles_excluded_pixels": 105645,
+      "preserved_vehicle_pixels": 6318
+    },
+    {
+      "frame_index": 18,
+      "source_frame": 186,
+      "camera": 1,
+      "mapping_pixels": 112028,
+      "all_vehicles_excluded_pixels": 106262,
+      "preserved_vehicle_pixels": 5766
+    },
+    {
+      "frame_index": 19,
+      "source_frame": 188,
+      "camera": 0,
+      "mapping_pixels": 112432,
+      "all_vehicles_excluded_pixels": 105933,
+      "preserved_vehicle_pixels": 6499
+    },
+    {
+      "frame_index": 19,
+      "source_frame": 188,
+      "camera": 1,
+      "mapping_pixels": 112417,
+      "all_vehicles_excluded_pixels": 106105,
+      "preserved_vehicle_pixels": 6312
+    },
+    {
+      "frame_index": 20,
+      "source_frame": 190,
+      "camera": 0,
+      "mapping_pixels": 113069,
+      "all_vehicles_excluded_pixels": 106736,
+      "preserved_vehicle_pixels": 6333
+    },
+    {
+      "frame_index": 20,
+      "source_frame": 190,
+      "camera": 1,
+      "mapping_pixels": 113029,
+      "all_vehicles_excluded_pixels": 106817,
+      "preserved_vehicle_pixels": 6212
+    },
+    {
+      "frame_index": 21,
+      "source_frame": 192,
+      "camera": 0,
+      "mapping_pixels": 113074,
+      "all_vehicles_excluded_pixels": 106959,
+      "preserved_vehicle_pixels": 6115
+    },
+    {
+      "frame_index": 21,
+      "source_frame": 192,
+      "camera": 1,
+      "mapping_pixels": 113426,
+      "all_vehicles_excluded_pixels": 107372,
+      "preserved_vehicle_pixels": 6054
+    },
+    {
+      "frame_index": 22,
+      "source_frame": 194,
+      "camera": 0,
+      "mapping_pixels": 112691,
+      "all_vehicles_excluded_pixels": 106829,
+      "preserved_vehicle_pixels": 5862
+    },
+    {
+      "frame_index": 22,
+      "source_frame": 194,
+      "camera": 1,
+      "mapping_pixels": 113102,
+      "all_vehicles_excluded_pixels": 107312,
+      "preserved_vehicle_pixels": 5790
+    },
+    {
+      "frame_index": 23,
+      "source_frame": 196,
+      "camera": 0,
+      "mapping_pixels": 112757,
+      "all_vehicles_excluded_pixels": 107064,
+      "preserved_vehicle_pixels": 5693
+    },
+    {
+      "frame_index": 23,
+      "source_frame": 196,
+      "camera": 1,
+      "mapping_pixels": 113182,
+      "all_vehicles_excluded_pixels": 107789,
+      "preserved_vehicle_pixels": 5393
+    },
+    {
+      "frame_index": 24,
+      "source_frame": 198,
+      "camera": 0,
+      "mapping_pixels": 112780,
+      "all_vehicles_excluded_pixels": 107018,
+      "preserved_vehicle_pixels": 5762
+    },
+    {
+      "frame_index": 24,
+      "source_frame": 198,
+      "camera": 1,
+      "mapping_pixels": 113150,
+      "all_vehicles_excluded_pixels": 107916,
+      "preserved_vehicle_pixels": 5234
+    },
+    {
+      "frame_index": 25,
+      "source_frame": 200,
+      "camera": 0,
+      "mapping_pixels": 112709,
+      "all_vehicles_excluded_pixels": 106363,
+      "preserved_vehicle_pixels": 6346
+    },
+    {
+      "frame_index": 25,
+      "source_frame": 200,
+      "camera": 1,
+      "mapping_pixels": 113117,
+      "all_vehicles_excluded_pixels": 107536,
+      "preserved_vehicle_pixels": 5581
+    },
+    {
+      "frame_index": 26,
+      "source_frame": 202,
+      "camera": 0,
+      "mapping_pixels": 112315,
+      "all_vehicles_excluded_pixels": 105288,
+      "preserved_vehicle_pixels": 7027
+    },
+    {
+      "frame_index": 26,
+      "source_frame": 202,
+      "camera": 1,
+      "mapping_pixels": 112749,
+      "all_vehicles_excluded_pixels": 106484,
+      "preserved_vehicle_pixels": 6265
+    },
+    {
+      "frame_index": 27,
+      "source_frame": 204,
+      "camera": 0,
+      "mapping_pixels": 111919,
+      "all_vehicles_excluded_pixels": 104119,
+      "preserved_vehicle_pixels": 7800
+    },
+    {
+      "frame_index": 27,
+      "source_frame": 204,
+      "camera": 1,
+      "mapping_pixels": 112338,
+      "all_vehicles_excluded_pixels": 105247,
+      "preserved_vehicle_pixels": 7091
+    },
+    {
+      "frame_index": 28,
+      "source_frame": 206,
+      "camera": 0,
+      "mapping_pixels": 112654,
+      "all_vehicles_excluded_pixels": 104652,
+      "preserved_vehicle_pixels": 8002
+    },
+    {
+      "frame_index": 28,
+      "source_frame": 206,
+      "camera": 1,
+      "mapping_pixels": 112644,
+      "all_vehicles_excluded_pixels": 104739,
+      "preserved_vehicle_pixels": 7905
+    },
+    {
+      "frame_index": 29,
+      "source_frame": 208,
+      "camera": 0,
+      "mapping_pixels": 113583,
+      "all_vehicles_excluded_pixels": 105928,
+      "preserved_vehicle_pixels": 7655
+    },
+    {
+      "frame_index": 29,
+      "source_frame": 208,
+      "camera": 1,
+      "mapping_pixels": 113683,
+      "all_vehicles_excluded_pixels": 106191,
+      "preserved_vehicle_pixels": 7492
+    },
+    {
+      "frame_index": 30,
+      "source_frame": 210,
+      "camera": 0,
+      "mapping_pixels": 114444,
+      "all_vehicles_excluded_pixels": 105960,
+      "preserved_vehicle_pixels": 8484
+    },
+    {
+      "frame_index": 30,
+      "source_frame": 210,
+      "camera": 1,
+      "mapping_pixels": 114471,
+      "all_vehicles_excluded_pixels": 106296,
+      "preserved_vehicle_pixels": 8175
+    },
+    {
+      "frame_index": 31,
+      "source_frame": 212,
+      "camera": 0,
+      "mapping_pixels": 114923,
+      "all_vehicles_excluded_pixels": 105628,
+      "preserved_vehicle_pixels": 9295
+    },
+    {
+      "frame_index": 31,
+      "source_frame": 212,
+      "camera": 1,
+      "mapping_pixels": 115018,
+      "all_vehicles_excluded_pixels": 105828,
+      "preserved_vehicle_pixels": 9190
+    },
+    {
+      "frame_index": 32,
+      "source_frame": 214,
+      "camera": 0,
+      "mapping_pixels": 114998,
+      "all_vehicles_excluded_pixels": 105710,
+      "preserved_vehicle_pixels": 9288
+    },
+    {
+      "frame_index": 32,
+      "source_frame": 214,
+      "camera": 1,
+      "mapping_pixels": 115164,
+      "all_vehicles_excluded_pixels": 106066,
+      "preserved_vehicle_pixels": 9098
+    },
+    {
+      "frame_index": 33,
+      "source_frame": 216,
+      "camera": 0,
+      "mapping_pixels": 115455,
+      "all_vehicles_excluded_pixels": 105187,
+      "preserved_vehicle_pixels": 10268
+    },
+    {
+      "frame_index": 33,
+      "source_frame": 216,
+      "camera": 1,
+      "mapping_pixels": 115255,
+      "all_vehicles_excluded_pixels": 105165,
+      "preserved_vehicle_pixels": 10090
+    },
+    {
+      "frame_index": 34,
+      "source_frame": 218,
+      "camera": 0,
+      "mapping_pixels": 115311,
+      "all_vehicles_excluded_pixels": 104345,
+      "preserved_vehicle_pixels": 10966
+    },
+    {
+      "frame_index": 34,
+      "source_frame": 218,
+      "camera": 1,
+      "mapping_pixels": 115449,
+      "all_vehicles_excluded_pixels": 104694,
+      "preserved_vehicle_pixels": 10755
+    },
+    {
+      "frame_index": 35,
+      "source_frame": 220,
+      "camera": 0,
+      "mapping_pixels": 113455,
+      "all_vehicles_excluded_pixels": 100983,
+      "preserved_vehicle_pixels": 12472
+    },
+    {
+      "frame_index": 35,
+      "source_frame": 220,
+      "camera": 1,
+      "mapping_pixels": 113795,
+      "all_vehicles_excluded_pixels": 101744,
+      "preserved_vehicle_pixels": 12051
+    },
+    {
+      "frame_index": 36,
+      "source_frame": 222,
+      "camera": 0,
+      "mapping_pixels": 111814,
+      "all_vehicles_excluded_pixels": 96921,
+      "preserved_vehicle_pixels": 14893
+    },
+    {
+      "frame_index": 36,
+      "source_frame": 222,
+      "camera": 1,
+      "mapping_pixels": 112103,
+      "all_vehicles_excluded_pixels": 98018,
+      "preserved_vehicle_pixels": 14085
+    },
+    {
+      "frame_index": 37,
+      "source_frame": 224,
+      "camera": 0,
+      "mapping_pixels": 110370,
+      "all_vehicles_excluded_pixels": 90671,
+      "preserved_vehicle_pixels": 19699
+    },
+    {
+      "frame_index": 37,
+      "source_frame": 224,
+      "camera": 1,
+      "mapping_pixels": 110594,
+      "all_vehicles_excluded_pixels": 92278,
+      "preserved_vehicle_pixels": 18316
+    },
+    {
+      "frame_index": 38,
+      "source_frame": 226,
+      "camera": 0,
+      "mapping_pixels": 108936,
+      "all_vehicles_excluded_pixels": 81665,
+      "preserved_vehicle_pixels": 27271
+    },
+    {
+      "frame_index": 38,
+      "source_frame": 226,
+      "camera": 1,
+      "mapping_pixels": 109325,
+      "all_vehicles_excluded_pixels": 83803,
+      "preserved_vehicle_pixels": 25522
+    },
+    {
+      "frame_index": 39,
+      "source_frame": 228,
+      "camera": 0,
+      "mapping_pixels": 107371,
+      "all_vehicles_excluded_pixels": 72177,
+      "preserved_vehicle_pixels": 35194
+    },
+    {
+      "frame_index": 39,
+      "source_frame": 228,
+      "camera": 1,
+      "mapping_pixels": 107253,
+      "all_vehicles_excluded_pixels": 73464,
+      "preserved_vehicle_pixels": 33789
+    },
+    {
+      "frame_index": 40,
+      "source_frame": 230,
+      "camera": 0,
+      "mapping_pixels": 105899,
+      "all_vehicles_excluded_pixels": 68126,
+      "preserved_vehicle_pixels": 37773
+    },
+    {
+      "frame_index": 40,
+      "source_frame": 230,
+      "camera": 1,
+      "mapping_pixels": 105393,
+      "all_vehicles_excluded_pixels": 64504,
+      "preserved_vehicle_pixels": 40889
+    },
+    {
+      "frame_index": 41,
+      "source_frame": 232,
+      "camera": 0,
+      "mapping_pixels": 104084,
+      "all_vehicles_excluded_pixels": 71128,
+      "preserved_vehicle_pixels": 32956
+    },
+    {
+      "frame_index": 41,
+      "source_frame": 232,
+      "camera": 1,
+      "mapping_pixels": 103278,
+      "all_vehicles_excluded_pixels": 66417,
+      "preserved_vehicle_pixels": 36861
+    },
+    {
+      "frame_index": 42,
+      "source_frame": 234,
+      "camera": 0,
+      "mapping_pixels": 103359,
+      "all_vehicles_excluded_pixels": 80993,
+      "preserved_vehicle_pixels": 22366
+    },
+    {
+      "frame_index": 42,
+      "source_frame": 234,
+      "camera": 1,
+      "mapping_pixels": 102664,
+      "all_vehicles_excluded_pixels": 74799,
+      "preserved_vehicle_pixels": 27865
+    },
+    {
+      "frame_index": 43,
+      "source_frame": 236,
+      "camera": 0,
+      "mapping_pixels": 103265,
+      "all_vehicles_excluded_pixels": 84899,
+      "preserved_vehicle_pixels": 18366
+    },
+    {
+      "frame_index": 43,
+      "source_frame": 236,
+      "camera": 1,
+      "mapping_pixels": 102516,
+      "all_vehicles_excluded_pixels": 85665,
+      "preserved_vehicle_pixels": 16851
+    },
+    {
+      "frame_index": 44,
+      "source_frame": 238,
+      "camera": 0,
+      "mapping_pixels": 102772,
+      "all_vehicles_excluded_pixels": 78003,
+      "preserved_vehicle_pixels": 24769
+    },
+    {
+      "frame_index": 44,
+      "source_frame": 238,
+      "camera": 1,
+      "mapping_pixels": 102030,
+      "all_vehicles_excluded_pixels": 79851,
+      "preserved_vehicle_pixels": 22179
+    },
+    {
+      "frame_index": 45,
+      "source_frame": 240,
+      "camera": 0,
+      "mapping_pixels": 101106,
+      "all_vehicles_excluded_pixels": 75092,
+      "preserved_vehicle_pixels": 26014
+    },
+    {
+      "frame_index": 45,
+      "source_frame": 240,
+      "camera": 1,
+      "mapping_pixels": 100919,
+      "all_vehicles_excluded_pixels": 75564,
+      "preserved_vehicle_pixels": 25355
+    },
+    {
+      "frame_index": 46,
+      "source_frame": 242,
+      "camera": 0,
+      "mapping_pixels": 100253,
+      "all_vehicles_excluded_pixels": 82230,
+      "preserved_vehicle_pixels": 18023
+    },
+    {
+      "frame_index": 46,
+      "source_frame": 242,
+      "camera": 1,
+      "mapping_pixels": 100361,
+      "all_vehicles_excluded_pixels": 81951,
+      "preserved_vehicle_pixels": 18410
+    },
+    {
+      "frame_index": 47,
+      "source_frame": 244,
+      "camera": 0,
+      "mapping_pixels": 99089,
+      "all_vehicles_excluded_pixels": 90871,
+      "preserved_vehicle_pixels": 8218
+    },
+    {
+      "frame_index": 47,
+      "source_frame": 244,
+      "camera": 1,
+      "mapping_pixels": 99772,
+      "all_vehicles_excluded_pixels": 90704,
+      "preserved_vehicle_pixels": 9068
+    },
+    {
+      "frame_index": 48,
+      "source_frame": 246,
+      "camera": 0,
+      "mapping_pixels": 100101,
+      "all_vehicles_excluded_pixels": 92491,
+      "preserved_vehicle_pixels": 7610
+    },
+    {
+      "frame_index": 48,
+      "source_frame": 246,
+      "camera": 1,
+      "mapping_pixels": 100112,
+      "all_vehicles_excluded_pixels": 92152,
+      "preserved_vehicle_pixels": 7960
+    },
+    {
+      "frame_index": 49,
+      "source_frame": 248,
+      "camera": 0,
+      "mapping_pixels": 101119,
+      "all_vehicles_excluded_pixels": 92912,
+      "preserved_vehicle_pixels": 8207
+    },
+    {
+      "frame_index": 49,
+      "source_frame": 248,
+      "camera": 1,
+      "mapping_pixels": 101563,
+      "all_vehicles_excluded_pixels": 93021,
+      "preserved_vehicle_pixels": 8542
+    },
+    {
+      "frame_index": 50,
+      "source_frame": 250,
+      "camera": 0,
+      "mapping_pixels": 100389,
+      "all_vehicles_excluded_pixels": 91657,
+      "preserved_vehicle_pixels": 8732
+    },
+    {
+      "frame_index": 50,
+      "source_frame": 250,
+      "camera": 1,
+      "mapping_pixels": 100955,
+      "all_vehicles_excluded_pixels": 91897,
+      "preserved_vehicle_pixels": 9058
+    },
+    {
+      "frame_index": 51,
+      "source_frame": 252,
+      "camera": 0,
+      "mapping_pixels": 99754,
+      "all_vehicles_excluded_pixels": 89801,
+      "preserved_vehicle_pixels": 9953
+    },
+    {
+      "frame_index": 51,
+      "source_frame": 252,
+      "camera": 1,
+      "mapping_pixels": 100399,
+      "all_vehicles_excluded_pixels": 90321,
+      "preserved_vehicle_pixels": 10078
+    },
+    {
+      "frame_index": 52,
+      "source_frame": 254,
+      "camera": 0,
+      "mapping_pixels": 100438,
+      "all_vehicles_excluded_pixels": 88255,
+      "preserved_vehicle_pixels": 12183
+    },
+    {
+      "frame_index": 52,
+      "source_frame": 254,
+      "camera": 1,
+      "mapping_pixels": 101028,
+      "all_vehicles_excluded_pixels": 88810,
+      "preserved_vehicle_pixels": 12218
+    },
+    {
+      "frame_index": 53,
+      "source_frame": 256,
+      "camera": 0,
+      "mapping_pixels": 102728,
+      "all_vehicles_excluded_pixels": 85337,
+      "preserved_vehicle_pixels": 17391
+    },
+    {
+      "frame_index": 53,
+      "source_frame": 256,
+      "camera": 1,
+      "mapping_pixels": 103580,
+      "all_vehicles_excluded_pixels": 86636,
+      "preserved_vehicle_pixels": 16944
+    },
+    {
+      "frame_index": 54,
+      "source_frame": 258,
+      "camera": 0,
+      "mapping_pixels": 104310,
+      "all_vehicles_excluded_pixels": 84222,
+      "preserved_vehicle_pixels": 20088
+    },
+    {
+      "frame_index": 54,
+      "source_frame": 258,
+      "camera": 1,
+      "mapping_pixels": 104959,
+      "all_vehicles_excluded_pixels": 82942,
+      "preserved_vehicle_pixels": 22017
+    },
+    {
+      "frame_index": 55,
+      "source_frame": 260,
+      "camera": 0,
+      "mapping_pixels": 105375,
+      "all_vehicles_excluded_pixels": 87667,
+      "preserved_vehicle_pixels": 17708
+    },
+    {
+      "frame_index": 55,
+      "source_frame": 260,
+      "camera": 1,
+      "mapping_pixels": 105582,
+      "all_vehicles_excluded_pixels": 85161,
+      "preserved_vehicle_pixels": 20421
+    },
+    {
+      "frame_index": 56,
+      "source_frame": 262,
+      "camera": 0,
+      "mapping_pixels": 106007,
+      "all_vehicles_excluded_pixels": 90103,
+      "preserved_vehicle_pixels": 15904
+    },
+    {
+      "frame_index": 56,
+      "source_frame": 262,
+      "camera": 1,
+      "mapping_pixels": 106640,
+      "all_vehicles_excluded_pixels": 90202,
+      "preserved_vehicle_pixels": 16438
+    },
+    {
+      "frame_index": 57,
+      "source_frame": 264,
+      "camera": 0,
+      "mapping_pixels": 107320,
+      "all_vehicles_excluded_pixels": 87012,
+      "preserved_vehicle_pixels": 20308
+    },
+    {
+      "frame_index": 57,
+      "source_frame": 264,
+      "camera": 1,
+      "mapping_pixels": 107733,
+      "all_vehicles_excluded_pixels": 85260,
+      "preserved_vehicle_pixels": 22473
+    },
+    {
+      "frame_index": 58,
+      "source_frame": 266,
+      "camera": 0,
+      "mapping_pixels": 107466,
+      "all_vehicles_excluded_pixels": 91032,
+      "preserved_vehicle_pixels": 16434
+    },
+    {
+      "frame_index": 58,
+      "source_frame": 266,
+      "camera": 1,
+      "mapping_pixels": 107500,
+      "all_vehicles_excluded_pixels": 87832,
+      "preserved_vehicle_pixels": 19668
+    },
+    {
+      "frame_index": 59,
+      "source_frame": 268,
+      "camera": 0,
+      "mapping_pixels": 106302,
+      "all_vehicles_excluded_pixels": 97380,
+      "preserved_vehicle_pixels": 8922
+    },
+    {
+      "frame_index": 59,
+      "source_frame": 268,
+      "camera": 1,
+      "mapping_pixels": 106485,
+      "all_vehicles_excluded_pixels": 95301,
+      "preserved_vehicle_pixels": 11184
+    },
+    {
+      "frame_index": 60,
+      "source_frame": 270,
+      "camera": 0,
+      "mapping_pixels": 106236,
+      "all_vehicles_excluded_pixels": 96581,
+      "preserved_vehicle_pixels": 9655
+    },
+    {
+      "frame_index": 60,
+      "source_frame": 270,
+      "camera": 1,
+      "mapping_pixels": 106422,
+      "all_vehicles_excluded_pixels": 96338,
+      "preserved_vehicle_pixels": 10084
+    },
+    {
+      "frame_index": 61,
+      "source_frame": 272,
+      "camera": 0,
+      "mapping_pixels": 105566,
+      "all_vehicles_excluded_pixels": 90138,
+      "preserved_vehicle_pixels": 15428
+    },
+    {
+      "frame_index": 61,
+      "source_frame": 272,
+      "camera": 1,
+      "mapping_pixels": 105285,
+      "all_vehicles_excluded_pixels": 90082,
+      "preserved_vehicle_pixels": 15203
+    },
+    {
+      "frame_index": 62,
+      "source_frame": 274,
+      "camera": 0,
+      "mapping_pixels": 104580,
+      "all_vehicles_excluded_pixels": 86842,
+      "preserved_vehicle_pixels": 17738
+    },
+    {
+      "frame_index": 62,
+      "source_frame": 274,
+      "camera": 1,
+      "mapping_pixels": 104134,
+      "all_vehicles_excluded_pixels": 88491,
+      "preserved_vehicle_pixels": 15643
+    },
+    {
+      "frame_index": 63,
+      "source_frame": 276,
+      "camera": 0,
+      "mapping_pixels": 103138,
+      "all_vehicles_excluded_pixels": 87574,
+      "preserved_vehicle_pixels": 15564
+    },
+    {
+      "frame_index": 63,
+      "source_frame": 276,
+      "camera": 1,
+      "mapping_pixels": 102628,
+      "all_vehicles_excluded_pixels": 89548,
+      "preserved_vehicle_pixels": 13080
+    },
+    {
+      "frame_index": 64,
+      "source_frame": 278,
+      "camera": 0,
+      "mapping_pixels": 101004,
+      "all_vehicles_excluded_pixels": 84205,
+      "preserved_vehicle_pixels": 16799
+    },
+    {
+      "frame_index": 64,
+      "source_frame": 278,
+      "camera": 1,
+      "mapping_pixels": 100444,
+      "all_vehicles_excluded_pixels": 84955,
+      "preserved_vehicle_pixels": 15489
+    },
+    {
+      "frame_index": 65,
+      "source_frame": 280,
+      "camera": 0,
+      "mapping_pixels": 98366,
+      "all_vehicles_excluded_pixels": 81862,
+      "preserved_vehicle_pixels": 16504
+    },
+    {
+      "frame_index": 65,
+      "source_frame": 280,
+      "camera": 1,
+      "mapping_pixels": 98337,
+      "all_vehicles_excluded_pixels": 83905,
+      "preserved_vehicle_pixels": 14432
+    },
+    {
+      "frame_index": 66,
+      "source_frame": 282,
+      "camera": 0,
+      "mapping_pixels": 98598,
+      "all_vehicles_excluded_pixels": 84204,
+      "preserved_vehicle_pixels": 14394
+    },
+    {
+      "frame_index": 66,
+      "source_frame": 282,
+      "camera": 1,
+      "mapping_pixels": 98921,
+      "all_vehicles_excluded_pixels": 85322,
+      "preserved_vehicle_pixels": 13599
+    },
+    {
+      "frame_index": 67,
+      "source_frame": 284,
+      "camera": 0,
+      "mapping_pixels": 101875,
+      "all_vehicles_excluded_pixels": 85277,
+      "preserved_vehicle_pixels": 16598
+    },
+    {
+      "frame_index": 67,
+      "source_frame": 284,
+      "camera": 1,
+      "mapping_pixels": 102146,
+      "all_vehicles_excluded_pixels": 87645,
+      "preserved_vehicle_pixels": 14501
+    },
+    {
+      "frame_index": 68,
+      "source_frame": 286,
+      "camera": 0,
+      "mapping_pixels": 102706,
+      "all_vehicles_excluded_pixels": 86794,
+      "preserved_vehicle_pixels": 15912
+    },
+    {
+      "frame_index": 68,
+      "source_frame": 286,
+      "camera": 1,
+      "mapping_pixels": 102988,
+      "all_vehicles_excluded_pixels": 88988,
+      "preserved_vehicle_pixels": 14000
+    },
+    {
+      "frame_index": 69,
+      "source_frame": 288,
+      "camera": 0,
+      "mapping_pixels": 102633,
+      "all_vehicles_excluded_pixels": 84301,
+      "preserved_vehicle_pixels": 18332
+    },
+    {
+      "frame_index": 69,
+      "source_frame": 288,
+      "camera": 1,
+      "mapping_pixels": 102983,
+      "all_vehicles_excluded_pixels": 87376,
+      "preserved_vehicle_pixels": 15607
+    },
+    {
+      "frame_index": 70,
+      "source_frame": 290,
+      "camera": 0,
+      "mapping_pixels": 102821,
+      "all_vehicles_excluded_pixels": 84481,
+      "preserved_vehicle_pixels": 18340
+    },
+    {
+      "frame_index": 70,
+      "source_frame": 290,
+      "camera": 1,
+      "mapping_pixels": 103198,
+      "all_vehicles_excluded_pixels": 88408,
+      "preserved_vehicle_pixels": 14790
+    },
+    {
+      "frame_index": 71,
+      "source_frame": 292,
+      "camera": 0,
+      "mapping_pixels": 103430,
+      "all_vehicles_excluded_pixels": 81215,
+      "preserved_vehicle_pixels": 22215
+    },
+    {
+      "frame_index": 71,
+      "source_frame": 292,
+      "camera": 1,
+      "mapping_pixels": 103835,
+      "all_vehicles_excluded_pixels": 82030,
+      "preserved_vehicle_pixels": 21805
+    },
+    {
+      "frame_index": 72,
+      "source_frame": 294,
+      "camera": 0,
+      "mapping_pixels": 106764,
+      "all_vehicles_excluded_pixels": 84638,
+      "preserved_vehicle_pixels": 22126
+    },
+    {
+      "frame_index": 72,
+      "source_frame": 294,
+      "camera": 1,
+      "mapping_pixels": 107043,
+      "all_vehicles_excluded_pixels": 82044,
+      "preserved_vehicle_pixels": 24999
+    },
+    {
+      "frame_index": 73,
+      "source_frame": 296,
+      "camera": 0,
+      "mapping_pixels": 108265,
+      "all_vehicles_excluded_pixels": 90837,
+      "preserved_vehicle_pixels": 17428
+    },
+    {
+      "frame_index": 73,
+      "source_frame": 296,
+      "camera": 1,
+      "mapping_pixels": 108348,
+      "all_vehicles_excluded_pixels": 86991,
+      "preserved_vehicle_pixels": 21357
+    },
+    {
+      "frame_index": 74,
+      "source_frame": 298,
+      "camera": 0,
+      "mapping_pixels": 109739,
+      "all_vehicles_excluded_pixels": 91841,
+      "preserved_vehicle_pixels": 17898
+    },
+    {
+      "frame_index": 74,
+      "source_frame": 298,
+      "camera": 1,
+      "mapping_pixels": 109717,
+      "all_vehicles_excluded_pixels": 91898,
+      "preserved_vehicle_pixels": 17819
+    },
+    {
+      "frame_index": 75,
+      "source_frame": 300,
+      "camera": 0,
+      "mapping_pixels": 110879,
+      "all_vehicles_excluded_pixels": 93247,
+      "preserved_vehicle_pixels": 17632
+    },
+    {
+      "frame_index": 75,
+      "source_frame": 300,
+      "camera": 1,
+      "mapping_pixels": 110795,
+      "all_vehicles_excluded_pixels": 91181,
+      "preserved_vehicle_pixels": 19614
+    }
+  ]
+}

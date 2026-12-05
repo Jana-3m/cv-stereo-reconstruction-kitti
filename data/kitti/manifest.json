@@ -1,0 +1,1899 @@
+{
+  "source": {
+    "name": "KITTI odometry benchmark",
+    "sequence": "00",
+    "frames": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      112,
+      114,
+      116,
+      118,
+      120,
+      122,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      138,
+      140,
+      142,
+      144,
+      146,
+      148,
+      150,
+      152,
+      154,
+      156,
+      158,
+      160,
+      162,
+      164,
+      166,
+      168,
+      170,
+      172,
+      174,
+      176,
+      178,
+      180,
+      182,
+      184,
+      186,
+      188,
+      190
+    ],
+    "camera_ids": [
+      2,
+      3
+    ],
+    "publisher": "Andreas Geiger, Philip Lenz, Raquel Urtasun and collaborators",
+    "website": "https://www.cvlibs.net/datasets/kitti/eval_odometry.php",
+    "license": {
+      "name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+    },
+    "citation": "Geiger, Lenz and Urtasun, Are we ready for Autonomous Driving? The KITTI Vision Benchmark Suite, CVPR 2012",
+    "archives": [
+      "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+      "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_calib.zip",
+      "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_poses.zip"
+    ],
+    "transformations": [
+      "Selected original colour stereo images, camera 2 and 3",
+      "Applied a common calibrated rectification to align the full baseline with +X",
+      "Resized RGB bilinearly to width 640 using consistent pixel-centre intrinsics",
+      "Converted camera-0 reference poses to the new left camera and rebased to its first frame"
+    ]
+  },
+  "archive_members": {
+    "frames": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      112,
+      114,
+      116,
+      118,
+      120,
+      122,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134,
+      136,
+      138,
+      140,
+      142,
+      144,
+      146,
+      148,
+      150,
+      152,
+      154,
+      156,
+      158,
+      160,
+      162,
+      164,
+      166,
+      168,
+      170,
+      172,
+      174,
+      176,
+      178,
+      180,
+      182,
+      184,
+      186,
+      188,
+      190
+    ],
+    "records": [
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000000.png",
+        "offset": 65546049589,
+        "size": 851565,
+        "sha256": "af34528f0edd14ddf8ee7ac9017f4b7f540e04e3d50cecce006245d950ea1d6c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000000.png",
+        "offset": 61990055049,
+        "size": 806553,
+        "sha256": "c0b80d8cd2004e149ed1f456863ccaecb6ea265e8d0833f979328b481dd91add"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000002.png",
+        "offset": 65087096080,
+        "size": 840684,
+        "sha256": "18504a8bf4e71a2273cc31289f0c3fdd1a46942fdd59125a14bb14da58457522"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000002.png",
+        "offset": 61551261876,
+        "size": 789026,
+        "sha256": "807c284121b2049282e9777b9d143681e8e45fa9a7e007b28f717679cfdd813c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000004.png",
+        "offset": 65993988642,
+        "size": 850438,
+        "sha256": "b0d2c7364bdfb75b099d48303ff5e296b1004aa2b5969d81383b8c36c62b2c49"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000004.png",
+        "offset": 62418296092,
+        "size": 811723,
+        "sha256": "91efef4d36b4af46bd71d7bdc9a328a2392707bceb6cc6466777e4c8a98d3365"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000006.png",
+        "offset": 63830213607,
+        "size": 848681,
+        "sha256": "b5809fe3985c56dc72b68ebf00bb21ed5434cb0ea0e191a64fd834238fef3cf0"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000006.png",
+        "offset": 60349967428,
+        "size": 817656,
+        "sha256": "0c719dbe477e1355209310f2b4ab8c376a08b7a2f62f5efd24ae9c76b822de38"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000008.png",
+        "offset": 64827234468,
+        "size": 855653,
+        "sha256": "9fa586e1700de7c75e4bd429438cc178fad404988ff5fdc4906597f39653c0a5"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000008.png",
+        "offset": 61302836795,
+        "size": 818102,
+        "sha256": "31b0a4b778b8d82641611aa2161e25754e24335db0ce673d3a27dc656e6a7d66"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000010.png",
+        "offset": 66003792356,
+        "size": 842779,
+        "sha256": "971de99a0066a2bbf07ce2ad6e4068156faaf40fbdea4d6c0c64aacb0cd87551"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000010.png",
+        "offset": 62427731318,
+        "size": 810834,
+        "sha256": "fa0095702f75a1544d5c990efc32b8ba28940c7ded72a9dc03773f4523a5102d"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000012.png",
+        "offset": 65573355336,
+        "size": 823677,
+        "sha256": "f2803df4e543a60579f7bc6d1dacbd055d79173e8227b752aaf1d2542cda2bf7"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000012.png",
+        "offset": 62016187173,
+        "size": 792629,
+        "sha256": "63572a75ec27efb157ebbc05d3ae327d5ce6662187ce2030235deb4a83a9072e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000014.png",
+        "offset": 66493883738,
+        "size": 792771,
+        "sha256": "6a4eb598cc6e0c43956d3ae0986647de389c0ed9e1dc98f6b65ff40042f73edd"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000014.png",
+        "offset": 62896117284,
+        "size": 777817,
+        "sha256": "44be9adf3ab68125844cb9c208ac21d2b02e3840c36b61aec41b606f5501f98b"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000016.png",
+        "offset": 66722096077,
+        "size": 772735,
+        "sha256": "88ae007b1eee835e4d5c3bb9fedaef25db93460044cab92e2d6db5155f5c0242"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000016.png",
+        "offset": 63113970079,
+        "size": 745019,
+        "sha256": "7a464e996909e624fac856e4ae35fedfe14d583be3d6e388090dd7a2c98fcc05"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000018.png",
+        "offset": 64747142609,
+        "size": 793650,
+        "sha256": "9135b130a943bd86ffbadb18256977e0b6d4a613741630ea10b4a42ed001eaa5"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000018.png",
+        "offset": 61226290756,
+        "size": 768662,
+        "sha256": "b4623c877b6e637f7bf496ee3ac9f3ee2016f97c58a827bcd550ebc2f155bad1"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000020.png",
+        "offset": 64162929733,
+        "size": 830335,
+        "sha256": "882b2597e7a6715983996d9f6bb2d29901e9a6b766641e64f06fccdf6b756d6c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000020.png",
+        "offset": 60668009530,
+        "size": 794581,
+        "sha256": "310dbf473932125c7a55dbbcd63187e8653f15e2968ed5d5e7aaea320cdd1e94"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000022.png",
+        "offset": 64588559500,
+        "size": 846860,
+        "sha256": "1882a80e963e8a70f81eed209ade5e81df75674f53ffd53a000dfe506b131984"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000022.png",
+        "offset": 61074630411,
+        "size": 821237,
+        "sha256": "3b29bf7f47484c5263b85eb19cb591ee9105961be1ef40138237b127df640db7"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000024.png",
+        "offset": 66056382069,
+        "size": 825091,
+        "sha256": "ad9940c2a548e843caa78e38ef26c63570bc52c2b39500875ab58ec681a67c27"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000024.png",
+        "offset": 62477958835,
+        "size": 800316,
+        "sha256": "0d5701ff64a9f563e0b0c5f66c2e2386fd55b00474713eded8c6a6aed8efbb8d"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000026.png",
+        "offset": 67076849780,
+        "size": 809700,
+        "sha256": "cb9c8ff421aa25ab147b23afa1a5e459598fb6f4d0c386e8b3876d6a1e4607cf"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000026.png",
+        "offset": 63453285462,
+        "size": 782939,
+        "sha256": "8e8f858050d99800bc52bab3572b8a5b21584f7793f83e1cc20c870db77c8dd5"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000028.png",
+        "offset": 66199667930,
+        "size": 811680,
+        "sha256": "1368819345d1cdf83bf2dadff372cbb261b3b4f6770395a2c20c88cb5e200633"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000028.png",
+        "offset": 62614773834,
+        "size": 776884,
+        "sha256": "e807e508d75c2eb0adb464b6e751a0faddf7bb9a6d0f2dfe7bf0d22434b586cc"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000030.png",
+        "offset": 65223654782,
+        "size": 794398,
+        "sha256": "a5020624b6720f61b224b961c24b7d04492ddf7c3f4a601c43d361e250fd553b"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000030.png",
+        "offset": 61681732055,
+        "size": 768549,
+        "sha256": "da20dc662d690ec9b7957ff97b42769da3d1e9133406fd353700f186e7d923f3"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000032.png",
+        "offset": 65596803262,
+        "size": 792295,
+        "sha256": "501b43d4cf01292eaad21fcaf3ddba770e03c075da907c404ed41fc71141d4b4"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000032.png",
+        "offset": 62038567241,
+        "size": 765373,
+        "sha256": "687e36c0b1db074b9e1c16ffac31ae06a999656e364c95c91c13e9c08c168f6b"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000034.png",
+        "offset": 65726819672,
+        "size": 785358,
+        "sha256": "5be03b21ddbb60cc3de305c44c7d5d3cd7bf1fdb97c8daf5b2e8e2cf5bf867b3"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000034.png",
+        "offset": 62162815718,
+        "size": 757694,
+        "sha256": "1ea93d605e26f97912a7af55f53f53e155c74a4b1be00bd4dc291073e846cc89"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000036.png",
+        "offset": 66638898878,
+        "size": 781455,
+        "sha256": "87904d4dad10104b0361bb2c732d24ca28421636655347d7f0fc3b8e10b007b9"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000036.png",
+        "offset": 63034430946,
+        "size": 752012,
+        "sha256": "d5efc6b464b2eb9906342773b81fb1c4cab18ae70e572a7655e46efc0ef24545"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000038.png",
+        "offset": 67170353823,
+        "size": 780547,
+        "sha256": "7996d7ae9a8640923f965f1a1e556228a49c9aa0ee71b0c92f7cc55993104166"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000038.png",
+        "offset": 63542841181,
+        "size": 749008,
+        "sha256": "cb213b0b9a7880f61f4666414e1aa614cdec58c77e208373f4679d59ab3c308e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000040.png",
+        "offset": 64824958144,
+        "size": 773812,
+        "sha256": "87100ef1dfb56b88a1d94708512dd914fcc3a1e58c4c6d951cb2b6b89bb21026"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000040.png",
+        "offset": 61300645255,
+        "size": 746238,
+        "sha256": "da06e82443c78e2fc6130e760ecd2456c243599702e3bf37c951f7598ef3b8d7"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000042.png",
+        "offset": 67229914141,
+        "size": 763056,
+        "sha256": "42b4f43f0406d9c19958b34ae3f4ecdafee9074d9a296f64c2c40431fef806f9"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000042.png",
+        "offset": 63599771043,
+        "size": 740934,
+        "sha256": "9d9eb6e3cdd574f47d600f2a864e475b1275cabdb050ff7b07b394b55b22090d"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000044.png",
+        "offset": 64512151139,
+        "size": 759581,
+        "sha256": "b2946577142537138e5fa16d6f69b3bfbbb318f3d77d14d73956a9c1475e80df"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000044.png",
+        "offset": 61001704202,
+        "size": 735463,
+        "sha256": "4add1ab511d9d1d90765eecc0beab1f0e4fd3fbd0c67a65aea553d564e4d60d5"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000046.png",
+        "offset": 63885628056,
+        "size": 769766,
+        "sha256": "bd4cd750d9a76104a6fe36cc870ebcf0e5fe83b4651f24c04ffb00dd96359f62"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000046.png",
+        "offset": 60403011204,
+        "size": 748389,
+        "sha256": "baf0faf1ef9592ccaaba12422fdccb5910118fcee6eda12345576a2b7d323935"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000048.png",
+        "offset": 65561065836,
+        "size": 795453,
+        "sha256": "c8cd2e9f97baa3b4146528f21eb2f5be7b8bf79b3cf3aeb29b4eaa7a5ca44592"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000048.png",
+        "offset": 62004451222,
+        "size": 763646,
+        "sha256": "7314f55666c7ada53c725ea0df60eaaf099d9318b4f1b6d50ceeda79a9663f52"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000050.png",
+        "offset": 65807937774,
+        "size": 791958,
+        "sha256": "46ed69c988324c14b74d9d5168502f54df5d1cb2324195e1c11f62b6e809432c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000050.png",
+        "offset": 62240380346,
+        "size": 757789,
+        "sha256": "2f77e75c81e1a28f021138184f2edfae50111fb9f444d756e0d646f38d8bf64c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000052.png",
+        "offset": 66269223107,
+        "size": 779413,
+        "sha256": "d94241cc7c9dcb864a5da262ecf3f1ac7da057408eccd4a57febb77ecc7c7544"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000052.png",
+        "offset": 62681380177,
+        "size": 745907,
+        "sha256": "4851d51dc4b84fe848b74d498c42261a258e42c864fdf1ec7b666bb88bbf4ea7"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000054.png",
+        "offset": 66763521392,
+        "size": 777532,
+        "sha256": "36af3ee651f7582e4c0ad55261dda7f832e478eb629d1cca691a7cf53f87651e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000054.png",
+        "offset": 63153643552,
+        "size": 748493,
+        "sha256": "75b28eed90a14110a236d01afc38de9a9b20773b4380f2965755443c008d8e21"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000056.png",
+        "offset": 66998134477,
+        "size": 785869,
+        "sha256": "daddf168af372fa2a0c7c8134ae34ed05b9032018091a787eea0c670a95856f9"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000056.png",
+        "offset": 63377981559,
+        "size": 760831,
+        "sha256": "38192f2cb7830a0a8cc196fae8c8b381816387341975c0cfe846af94518452ff"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000058.png",
+        "offset": 63716451936,
+        "size": 803438,
+        "sha256": "28d080b3d1bcf43b9a03ac5681192d4a9fffd07315a4254c58e054fcead6501e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000058.png",
+        "offset": 60241221656,
+        "size": 773262,
+        "sha256": "6693b4dd499ee8b558dbedcc47e618b14cc3d653eae0346a430518e54c5952ca"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000060.png",
+        "offset": 65255352530,
+        "size": 805628,
+        "sha256": "d2bfb408a5ef25b846380047fedd0a66acb213568a55cb029465da24f9469537"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000060.png",
+        "offset": 61712174161,
+        "size": 774696,
+        "sha256": "b95d7e1c19c078fede4000ae8d04004f392554410044f1c0650be62caed69c35"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000062.png",
+        "offset": 66453657136,
+        "size": 803444,
+        "sha256": "17d8b5efa71a2b8849134bc4c7e7b43e0437e2e71b82202c494267ed358b42b2"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000062.png",
+        "offset": 62857550778,
+        "size": 776348,
+        "sha256": "ae96af2bcc97fd0a70e383f7d28b6ece7173c622b73204480715de568f5761c1"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000064.png",
+        "offset": 66022755709,
+        "size": 784405,
+        "sha256": "3021dcde6a98d64cc74b8f910c2cff23fd98adf9a0388be05752becb60222737"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000064.png",
+        "offset": 62445900966,
+        "size": 747557,
+        "sha256": "bdf0b648a749288b506e3ccc061bab34b3cfbcc81cfef77fdafe440fbbc448d0"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000066.png",
+        "offset": 66413793559,
+        "size": 768646,
+        "sha256": "ee9edcb27f28a4a7ef3e443ed8de621ba39f7954b4631c29896621e72cce18a0"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000066.png",
+        "offset": 62819493606,
+        "size": 736335,
+        "sha256": "58f107a758782f6aa6e720a211c8a4870460f79bb3313e8327183a8aea180fcf"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000068.png",
+        "offset": 66141753944,
+        "size": 771020,
+        "sha256": "b6ed61d10abf274405c9cd8b0d517dd3e7857bf4b1bba32649de8b144e8b4da3"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000068.png",
+        "offset": 62559606510,
+        "size": 733883,
+        "sha256": "e93cc07de89e866c48f1885f61e2d5263a7bf37e5a88a90299b81a3e129b167d"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000070.png",
+        "offset": 66891085070,
+        "size": 777747,
+        "sha256": "b6242eefd08692a9973c9961b636e989219d9fd8c9af8ad60a9787e6ded67991"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000070.png",
+        "offset": 63275739037,
+        "size": 746717,
+        "sha256": "97159f47038d40fdb56cd8b266434987c2bc4c8940dad4a0851850ba74abb96a"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000072.png",
+        "offset": 63908198530,
+        "size": 779444,
+        "sha256": "0594dd497a0552b04dede8b2cea3f5d13f584cfacf517c91c0850915dc62faa7"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000072.png",
+        "offset": 60424667468,
+        "size": 745130,
+        "sha256": "706f1513c9de20a408f1d5edbef98b2a43cbc5ab6cdbdfec7ac739b9e273bbe0"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000074.png",
+        "offset": 65384268422,
+        "size": 766972,
+        "sha256": "90537325ceed9cf51bab37e8ca7dca48222dc8c5598d3e17c5e135ce6a35192e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000074.png",
+        "offset": 61835338944,
+        "size": 735133,
+        "sha256": "163d2cc9c846282c2ff35891d2b0bb8da4361ae82318937615c2cfa05cb40a40"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000076.png",
+        "offset": 65631431130,
+        "size": 764592,
+        "sha256": "eb0c897354f317b4c932d16b2fe84da1cbe4d360427346454e3826e11f9e0e4c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000076.png",
+        "offset": 62071665970,
+        "size": 729844,
+        "sha256": "6f1c8ee5502866d9b25443326e2f4695d8c02266f954104f414f8e943edc6b51"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000078.png",
+        "offset": 64771989411,
+        "size": 761846,
+        "sha256": "ac793b2f9f2d444b14aa2ece04f1dae4e1228bbeb5de30e6693ffac7a06b4164"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000078.png",
+        "offset": 61250045236,
+        "size": 732161,
+        "sha256": "c32b2b3cea6604c2b55679eef3744eaca42e57b3a31db00834737fcb2477ab5f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000080.png",
+        "offset": 65647653581,
+        "size": 774557,
+        "sha256": "ed702ebe4ff9485a2d4ba5b38bad3f162a99d40890e4b37b2e9ea8b60a69c336"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000080.png",
+        "offset": 62087218206,
+        "size": 745399,
+        "sha256": "be82f1b65921c644b927ae0080f4ccdba2187c9d421dae91cf2b5c4c47505382"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000082.png",
+        "offset": 64015714303,
+        "size": 782325,
+        "sha256": "24e421f0f97752d9335a3da09222704f956db9cf13bd525f26213d28f6c2e3ad"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000082.png",
+        "offset": 60527525495,
+        "size": 752616,
+        "sha256": "a88dfbeec1eaded65bab0840c429ef0c8f966b8d93dfd54463d159222491e2a4"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000084.png",
+        "offset": 64487346033,
+        "size": 787032,
+        "sha256": "574b36aa950e83d21a313e843129e444c1668f7166bb079a1c3701dd9018b1a7"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000084.png",
+        "offset": 60978046098,
+        "size": 757407,
+        "sha256": "6d762b8118a7cd71d40172c92e91bcba896f0b9417b212e60cc3eaecba411fa3"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000086.png",
+        "offset": 64662526941,
+        "size": 793171,
+        "sha256": "d7fee6995b674c1bec019d0bcc8978c3195c0c962332a89323a138a59f6974e2"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000086.png",
+        "offset": 61145270982,
+        "size": 754710,
+        "sha256": "bca0eb344d7fbc9b3519ff09baebd271d0d482e903e892f0ef4ec4f1138acd26"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000088.png",
+        "offset": 64309970503,
+        "size": 809504,
+        "sha256": "fa6295b996ce28aa087998dd9f8b83a77f2a96b1b05a0e8dbb6d565a4ef2c0eb"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000088.png",
+        "offset": 60808606327,
+        "size": 767036,
+        "sha256": "0b25e3eb5c8f275542a2b8a6a8821e5c0b708713340be033e5f9f929cabb011d"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000090.png",
+        "offset": 66442914572,
+        "size": 822473,
+        "sha256": "4dba8d980167912ce8d103a6a2c084b18be26d51f95541cd11c886db278c560e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000090.png",
+        "offset": 62847238420,
+        "size": 779537,
+        "sha256": "9ba6013c58ed83fc2650e0c5c94a96942fb5956a62dbf35fa46914b7ebc19474"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000092.png",
+        "offset": 64119625339,
+        "size": 825546,
+        "sha256": "d294752258d7c309b4b7e6bc7891a191577c9a64f84fa9b338ab0740b5e6c930"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000092.png",
+        "offset": 60626664058,
+        "size": 783436,
+        "sha256": "5e346033ca050badc64d6b53c417bebff0f4ad46d69379a70bde1618596d6956"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000094.png",
+        "offset": 63970923156,
+        "size": 832999,
+        "sha256": "1cf0d3a9b35d0617e6d289cbfe6290b34fcdfd3b682c1c5dfbf66cd7f5b7777f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000094.png",
+        "offset": 60484661868,
+        "size": 793271,
+        "sha256": "00fc2477e8f58b4677165e402de5bb1d0c6fc25703a7e3b054cc03c1c06ec492"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000096.png",
+        "offset": 65314345733,
+        "size": 833209,
+        "sha256": "d9de1d4aff7442a87b998657c836e32615aa9ded331ffef83fbc7c551bdc6982"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000096.png",
+        "offset": 61768548716,
+        "size": 793814,
+        "sha256": "e8a712c00e69eecca1a8016149e06c4d25f1aa8deea8b3c31e3bc6e530fa8a1f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000098.png",
+        "offset": 66490522886,
+        "size": 837847,
+        "sha256": "c4b20731733580ac27f582619555f3c8543b981638522295bdcb78daf1119cac"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000098.png",
+        "offset": 62892934798,
+        "size": 795914,
+        "sha256": "a7e4a432b056ddd40d81874fd4849e5286476e60a67f22f1724119f9b787016f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000100.png",
+        "offset": 63894062663,
+        "size": 846381,
+        "sha256": "f0731527611f634e15391c1a2bb253e7e58711c3f3a45d8b246637ad3f3b579d"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000100.png",
+        "offset": 60411053208,
+        "size": 802257,
+        "sha256": "283a599728698eeb952216ae8a91a3f70189614069928ded1e3c3aab94854af9"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000102.png",
+        "offset": 65663983224,
+        "size": 838150,
+        "sha256": "a29c62a46d6fbe7424e8f55791e1bbcfc7888410ce44ceaa54214273589b0281"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000102.png",
+        "offset": 62102828163,
+        "size": 800923,
+        "sha256": "c476cf9325fd2a34fb78a138c299d007e611ef5db4a4ff5f083b9150737706c5"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000104.png",
+        "offset": 66370145174,
+        "size": 838325,
+        "sha256": "b6e8cb552572367630566aa5f556b20bd8b19d7f0d61bca48df9a4c6a3b416ff"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000104.png",
+        "offset": 62777941169,
+        "size": 802869,
+        "sha256": "0d7b31b8858619e3ff5878af777d1e9fffc808544dea1487dafd4bfc79445ccd"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000106.png",
+        "offset": 64345233740,
+        "size": 829334,
+        "sha256": "72a29e9598e128159b04cf2d4bba4240353359e458b8d63ae69ccba007d652ac"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000106.png",
+        "offset": 60842147175,
+        "size": 794280,
+        "sha256": "a437ab9a321ddf99a32241c6c185be7c55c35cd373d8e91198738129c91b8b33"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000108.png",
+        "offset": 65485334765,
+        "size": 830785,
+        "sha256": "d56a5776147fb0ae242c80edf54ab9f2804f34aa5dd05220daf27522fcedf778"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000108.png",
+        "offset": 61932061567,
+        "size": 799178,
+        "sha256": "4d5875c248a27f02f3bdafbea52bd2363a9b5659650a4b32b8036c3f1a4f1c87"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000110.png",
+        "offset": 65907069607,
+        "size": 833814,
+        "sha256": "48735cdd8e9a876a35f531781bc0b704e77448ad1cc4fa7beac763edf11746f1"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000110.png",
+        "offset": 62335030416,
+        "size": 805012,
+        "sha256": "5afc8e05b6df86c7055d1384415dbfaf7003648a4b973f960b867d7a39adc693"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000112.png",
+        "offset": 66473793818,
+        "size": 837149,
+        "sha256": "fc6e8e00fa1a7d80b5c5f93a2ab39e083aefbcffe3c9c6070294a08d078228ea"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000112.png",
+        "offset": 62876911275,
+        "size": 805998,
+        "sha256": "9b5451bfaf6504d6dab91c706fc1b72eab4df5a79384c1e3119542686bbd4134"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000114.png",
+        "offset": 65295682041,
+        "size": 846517,
+        "sha256": "cb116201b1bb19a95841b246bdd32c40914a5ac2acf5bf7fba66108692703147"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000114.png",
+        "offset": 61750738790,
+        "size": 816445,
+        "sha256": "366289c7f253bd729bf6f5e770519528b33a23f6561be18336e9381a5e3fc1d6"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000116.png",
+        "offset": 66378553162,
+        "size": 837047,
+        "sha256": "d2325f7b0001f707c12788e9463cd759a1374dc2667cbd1d00f9308adfbe4bd2"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000116.png",
+        "offset": 62786000123,
+        "size": 799566,
+        "sha256": "9d98aae3afd7972beaa1ddc03409476328a4f820baf2fad771689793cbeb1d21"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000118.png",
+        "offset": 65334682566,
+        "size": 842618,
+        "sha256": "435b08e19bab71274d18cbe1426b1dd6ae0414bfef5fb81dc80a287bd94c0cba"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000118.png",
+        "offset": 61787949835,
+        "size": 808320,
+        "sha256": "1372065021b5e117765221190d703f5fed236879e2dcbed2e587d52913ac82b8"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000120.png",
+        "offset": 65376200276,
+        "size": 853833,
+        "sha256": "1b899e5bf22d18942019cc3be2eab6c5d1be1718da2e7bce5275982529acad90"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000120.png",
+        "offset": 61827642494,
+        "size": 820761,
+        "sha256": "5377280b91114b68fc067457eaca87f0e5c6a1b00b585e94d5c407412dc0ff7a"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000122.png",
+        "offset": 67086606308,
+        "size": 871137,
+        "sha256": "5ef3631d02d80655b8ed0eb106fe111addbf901033ea544ded630e90f52d48bc"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000122.png",
+        "offset": 63462653787,
+        "size": 843467,
+        "sha256": "6f997f8178c02d62df40094e79c5ce7a889b851acb93fdcd7d0bba0592d79866"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000124.png",
+        "offset": 63995599355,
+        "size": 880474,
+        "sha256": "ceb5e12be12d711f44cd17d575cf5ef26b69009d4321fc704d4830295fe20442"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000124.png",
+        "offset": 60508286086,
+        "size": 841610,
+        "sha256": "0b51e86522828dfc16987253cde788427c004b64914eb2fa39d3295e37260c8f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000126.png",
+        "offset": 65147127993,
+        "size": 862034,
+        "sha256": "dc0ea11312935d172b707269007d46dda9113638b06cbb0091bfce58ff9ef46a"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000126.png",
+        "offset": 61608642403,
+        "size": 847934,
+        "sha256": "84c071087bcfbacb6d073179bfa8a58083f7f870da7cf977c29ab9fbf564bc3e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000128.png",
+        "offset": 63803538024,
+        "size": 879883,
+        "sha256": "2c1a9ad044db81a30cbabd5faaa4978f4bfc1af85c6cd543597cba3c5ac54f7e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000128.png",
+        "offset": 60324352844,
+        "size": 849505,
+        "sha256": "bef08725bfb9cfa05b453dc374a0f36fcee5987c6a1df0e436a11f9be83dcdf7"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000130.png",
+        "offset": 65079841542,
+        "size": 880069,
+        "sha256": "28772df7ac515d51d435154f622b6ab571b3d03a2002ebba6f89878f4dc907e7"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000130.png",
+        "offset": 61544339119,
+        "size": 853938,
+        "sha256": "8af7a91de5f56fe3ead5d04bc645a0a0b4444bcecb1037777584814d3530b6cd"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000132.png",
+        "offset": 64207235617,
+        "size": 885949,
+        "sha256": "afd8600fa0124d3706a88625887f9431dfa6fdfae52cc32fabc3172a52432148"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000132.png",
+        "offset": 60710377543,
+        "size": 837937,
+        "sha256": "30212922af4f003ceb84634a16777b1a4ade5eebaae1931853d241523b355a91"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000134.png",
+        "offset": 64246894717,
+        "size": 878476,
+        "sha256": "b295a688b29f714f6f619bc67a99036bdeee3255e6cad8a03449be743b722e92"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000134.png",
+        "offset": 60748214747,
+        "size": 825719,
+        "sha256": "15b5b6c063fb97de0d70d14bf8b6d0c4e14e0d96fc48a16f9e9d2bc498bc973f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000136.png",
+        "offset": 64557497780,
+        "size": 896182,
+        "sha256": "f2e1aebebd627bbaab298cc63bc3d597b22edd4a830b69151cd40663eda399f2"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000136.png",
+        "offset": 61044993574,
+        "size": 825860,
+        "sha256": "9375719c3cd72498586c654f85e7ea88cde86179455ad146628c208b2e6f4016"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000138.png",
+        "offset": 64342813080,
+        "size": 899591,
+        "sha256": "4c42a8d9488a9b9f9e8f466fdbe3a0336628909f7deef4c27f5448739bc38c5c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000138.png",
+        "offset": 60839847196,
+        "size": 850245,
+        "sha256": "d2e192ec9d5696bf46b84f2d77b0ae102695860ff79204b2e5994e992f19c619"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000140.png",
+        "offset": 66253165089,
+        "size": 888544,
+        "sha256": "39235449d03607ef5e332b91c3eee47fb74dd8a7829a603e93d83b58fa1f5818"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000140.png",
+        "offset": 62666074419,
+        "size": 841427,
+        "sha256": "dd28170dfefc3c7013e3b4a22c24e1b6e88640ccc5cac9df1048b3cd20c67f4b"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000142.png",
+        "offset": 66632117305,
+        "size": 845418,
+        "sha256": "8525eb328cc78e9d8b925e474b3587f5ee5ef24a0f19876a134b4af09711880c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000142.png",
+        "offset": 63028036026,
+        "size": 801180,
+        "sha256": "dc178b8699f6ba6211bedd20076a1ea866d6a51ee2f82bfeb9e2df713d5fa430"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000144.png",
+        "offset": 66081159474,
+        "size": 803873,
+        "sha256": "248d8366ac144fbdb3125f9301b6c9fae2c141d623dfa65b5f98b667bf4fc1c1"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000144.png",
+        "offset": 62501580556,
+        "size": 770612,
+        "sha256": "abca406b54ea00dfafc601744aa68df691638c48a31d32db8446b3fd3161bf04"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000146.png",
+        "offset": 65083214826,
+        "size": 794587,
+        "sha256": "f982ddac6b7c673897aad0f44aacae73e5c2a04d3444a03ad1544181460b76d4"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000146.png",
+        "offset": 61547580661,
+        "size": 757458,
+        "sha256": "f37a262065be6b182e622aebda137c45e5168f47970ba4fd5195eb0dbcd2d0b3"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000148.png",
+        "offset": 66987565696,
+        "size": 778158,
+        "sha256": "c6aa544b4bdef5a9a3823ecb806fcfc0ef4d504364f5e453a9fabfb95ef353c5"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000148.png",
+        "offset": 63367877419,
+        "size": 738322,
+        "sha256": "6387e333c0fad13978496069e949f9ef1f4dcfe48376c9e58534a4554757f02c"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000150.png",
+        "offset": 66085257465,
+        "size": 763997,
+        "sha256": "cb23ccedd7f84e4c2463f92247193599cf337166273ddd9492057ff5506d4160"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000150.png",
+        "offset": 62505553528,
+        "size": 721711,
+        "sha256": "457b6de8bd084d799bb061511dc4577cb82dd964b8fd7acfabcde67dc6c37d8a"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000152.png",
+        "offset": 64201876532,
+        "size": 762180,
+        "sha256": "e1b0335f6b311a1d010338dce4a37be5a95faecc9795e078af4d991dcd8bf25f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000152.png",
+        "offset": 60705195234,
+        "size": 721078,
+        "sha256": "e761778c9836f5b0d50803f988a06779cbc15e43af207878ff40d705a0cf46cb"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000154.png",
+        "offset": 66599064022,
+        "size": 802058,
+        "sha256": "f5f01755cfac3ba860345e86d5dd1cfc682289d27433f1e14ba29328e39c7e97"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000154.png",
+        "offset": 62996581164,
+        "size": 763041,
+        "sha256": "b384e5a5d2b9091cf5ddc9967c9946766955c0fd761d64a72a835b30f17058a3"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000156.png",
+        "offset": 66822422439,
+        "size": 826332,
+        "sha256": "3157fb7bec0284c320d630533b0b2b79d9200eed3a30fd252c8a68f2a6a7aa2f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000156.png",
+        "offset": 63209951591,
+        "size": 793758,
+        "sha256": "ad8236c47e4da1f320f53e260cc8fdd652597b40b63a4a52f6b42c7998d39217"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000158.png",
+        "offset": 63729464352,
+        "size": 828468,
+        "sha256": "3954ab9464e879202a2176110cd687522ecab60c5d972bd8db6d76363c7d79f1"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000158.png",
+        "offset": 60253663616,
+        "size": 795528,
+        "sha256": "3d10811bcd7754a54cce9de47d950c715163027065f4d62448ee45307bc58270"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000160.png",
+        "offset": 64586931356,
+        "size": 840149,
+        "sha256": "fd9518f026cbe5c08fa118fa3e1b2c1dafdf366ec952ac6ea1c054542923b394"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000160.png",
+        "offset": 61073087628,
+        "size": 800894,
+        "sha256": "7c2a91d00edadc54ca08bb7d84e786ad958dd078d5df933669e3a8f8673392f0"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000162.png",
+        "offset": 63928109834,
+        "size": 866272,
+        "sha256": "d0c2dc187c2bae2ef22176e854d81430881509712e42155c7f4d365ba0aacf92"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000162.png",
+        "offset": 60443723521,
+        "size": 824865,
+        "sha256": "e83b73b39f126734449b1814167d302eb7b0ce1d7781736e3fcc10d01feed2fc"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000164.png",
+        "offset": 65870984943,
+        "size": 879980,
+        "sha256": "cb6a42ff517641990adc3783fff06cb50e469b12528e77667f76c6e80d7e7dfc"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000164.png",
+        "offset": 62300607264,
+        "size": 829025,
+        "sha256": "550633e027ac8e20e9ca07749969ec096b3fee147aea38d58c071c13a36f5750"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000166.png",
+        "offset": 65190807626,
+        "size": 862462,
+        "sha256": "e4e0885b8123f568b473a02bf71ed6ee681f7f21820688244ac8dd6115109f85"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000166.png",
+        "offset": 61650281154,
+        "size": 827603,
+        "sha256": "1b307958519018b0c97c5e3a8dff2bef1da28e0d1f2621278be0e9cfda44fee5"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000168.png",
+        "offset": 66075671569,
+        "size": 844990,
+        "sha256": "468d9758f9356b7e30bcf91e59dd0475e38376656289b56f3c8e7d4cb0b2b93e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000168.png",
+        "offset": 62496390021,
+        "size": 792641,
+        "sha256": "65a7cb5a534ed7bd3b6004af0fe06b398418612c36bd0bc6ead0ce010caac022"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000170.png",
+        "offset": 66510826245,
+        "size": 821442,
+        "sha256": "8ef36e5947f7e4c0c30bf4ce59af6f989354f98e55d7581c1d2480e692f120fb"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000170.png",
+        "offset": 62912372633,
+        "size": 771897,
+        "sha256": "88c96bd1e3990d4add6e07bd82adb41673ca8d50f3b77630737895c5345288f0"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000172.png",
+        "offset": 65111229982,
+        "size": 785746,
+        "sha256": "09aa58720727f41a5fe5d2f8a9b2f039039c8b6ae9dd93a157b4c778ffc0ad0e"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000172.png",
+        "offset": 61574338972,
+        "size": 757483,
+        "sha256": "589792972ecc912f146cbec27304a7ab4678bf318c2fa0b456e4a5c740a83f20"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000174.png",
+        "offset": 64737945766,
+        "size": 753293,
+        "sha256": "b1e5172696ff828dc44543eb6103741c5b0f304c9b4127f967405a73b4bc6dfc"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000174.png",
+        "offset": 61217429922,
+        "size": 722677,
+        "sha256": "80ff0bace0b782bc96a7ecbfbd131779786e55d014362c9ed868127d53fc05b5"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000176.png",
+        "offset": 66481069355,
+        "size": 770984,
+        "sha256": "acbfaa604b1845f64d70a9b9d89a281276a5e53b81196f07bdcf443b26acc038"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000176.png",
+        "offset": 62883867302,
+        "size": 741323,
+        "sha256": "499185f3caef3025d0dd68ddb1aa750459b7e0781938d1d513bbba7d000abb75"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000178.png",
+        "offset": 65853249783,
+        "size": 793426,
+        "sha256": "af5b85f164f30b87df24541f57bf3ef88d6a0865dfcb3c54e933ff87836221a2"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000178.png",
+        "offset": 62283658595,
+        "size": 744561,
+        "sha256": "a6fadd1ab293a125a60eef0f5887fb93b2849ec223212ddd0ea49c43722c9e7f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000180.png",
+        "offset": 65600250918,
+        "size": 791603,
+        "sha256": "33b400515c6b5294c76ab5b2447ca459951892068271dab08d2190095e4a0f99"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000180.png",
+        "offset": 62041868195,
+        "size": 745192,
+        "sha256": "dcda5da8a5ad5d3a1f4b8f2e875ec9ba8cda53c02881f2c4e0657477c9965bea"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000182.png",
+        "offset": 65366620215,
+        "size": 769291,
+        "sha256": "3c58d983922b819509a87ddda9eca84e9f24a822a65b3c8f643ae311212764f8"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000182.png",
+        "offset": 61818507627,
+        "size": 734654,
+        "sha256": "b094a6fedfa75c3ea2288e828c7ee70c3892a2c0916e20f88c7922d8d4596075"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000184.png",
+        "offset": 66754754985,
+        "size": 750825,
+        "sha256": "fd025ef204e9bba806eecb99a95d011494d5c584667659ed7f98537a06536189"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000184.png",
+        "offset": 63145208365,
+        "size": 703670,
+        "sha256": "dc2b468b7d6c13a755bd6f4bfa82a4fca3847e20c84cc38936de8af19e4bdd9f"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000186.png",
+        "offset": 66317142033,
+        "size": 742953,
+        "sha256": "e72902d3849b433bbd79e31d5ada42c0104e9bb28c99fe9a340900c540546e64"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000186.png",
+        "offset": 62727216938,
+        "size": 692249,
+        "sha256": "b23a4077aa0efa20f019343de2e0bd7bb7aee77d23b8a6c37f2953c43c3d4f49"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000188.png",
+        "offset": 66577849633,
+        "size": 761199,
+        "sha256": "51149c44dee3bd402dfc8f63da171cd22240413b93e4b255003655cd0f221ca2"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000188.png",
+        "offset": 62976487413,
+        "size": 693186,
+        "sha256": "f42c2cf0538465d1f386e0869ef7c7e48cdd2354b7cdebc6ce2b2939fa16f4a1"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_2/000190.png",
+        "offset": 66275807426,
+        "size": 785223,
+        "sha256": "c6b4135b59a186f69ef219c655681d6c513c609750ccd59a7e4c80700e166937"
+      },
+      {
+        "archive_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_color.zip",
+        "member": "dataset/sequences/00/image_3/000190.png",
+        "offset": 62687677658,
+        "size": 713540,
+        "sha256": "4b7a49f197b0f12c4ef358e95d80da7c50be48837d55ab9d825e0b59f9738579"
+      }
+    ]
+  },
+  "metadata_archives": [
+    {
+      "dataset": "kitti",
+      "filename": "kitti_calib.zip",
+      "url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_calib.zip",
+      "size": 600238,
+      "sha256": "fa45d2bbff828776e6df689b161415fb7cd719345454b6d3567c2ff81fa4d075",
+      "md5": "c88231cf2f7a58ee91d5891b09990539",
+      "verified_at_utc": "2026-11-30T17:46:20.000842+00:00"
+    },
+    {
+      "dataset": "kitti",
+      "filename": "kitti_poses.zip",
+      "url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_odometry_poses.zip",
+      "size": 1309620,
+      "sha256": "a969190799bb3fc4a15f5f0675b1ee6b7067292599b3269bdafc1e5ba883b9e1",
+      "md5": "3a0e3b5db6625780a673a4b535e88b78",
+      "verified_at_utc": "2026-11-30T17:46:20.032746+00:00"
+    }
+  ],
+  "prepared_at_utc": "2026-11-30T17:46:34.319411+00:00",
+  "output_sha256": {
+    "left/000000.png": "92a8511fbf724c09a2f184f00f5768ae0db8514b00f282565fabbdb9b95ebc5f",
+    "left/000001.png": "95430f787401c846a0acc9f9c5c5cfa52014092268138d4ca88f4c1840bd31dd",
+    "left/000002.png": "ea21a3c1fd1f46b17235646d9d87b6a7291fbc3aac9e1a1afe645bf13151c6df",
+    "left/000003.png": "4ea773264a0f607ec29c8c570d5d3748d28b00dd4907db86606c0a196b15000b",
+    "left/000004.png": "4be4a8eb3dd2be90de7ca0856e81d203293e51ca41cddc98e1a4b216059f3350",
+    "left/000005.png": "0928c55e33a2f7af6ad8d9017aeac710d7339359b61f6c4492786b6b08ea43e3",
+    "left/000006.png": "9a3ddc304fbc50dc14a5cd1e9db14ad42cba5ed1e12bb6f57db769b0f86f2aa5",
+    "left/000007.png": "0c63466214c0e2fc2b32510fdb90941d5e35386e02bef85cf1821f1bf5b80ae2",
+    "left/000008.png": "1bc1a783a13ddf14575d7c2f273f1e95679013b87a65b0775beeb3657e1583f5",
+    "left/000009.png": "62822a072d862cbc288d32240a1be7737b5f59deb066837f65a7bb549fc384f0",
+    "left/000010.png": "4a036d99eb89b6d8b6667d8d31fa92a4b9f45eb3ddc63962936198dcca13cb6d",
+    "left/000011.png": "0115d2565af121194bd3cb67d81d482f3d5acf72d796aa818399a5a6a6297cbf",
+    "left/000012.png": "f650fab2521b0e8d4eb18e975410a070154899c3086c0fcf0ae5f2cb81fa12e7",
+    "left/000013.png": "dd0cf3462d08db932256701e9458423b3bd199ebcdfdf456a87f5ee6a8d5b121",
+    "left/000014.png": "3e548aae305535ebb4b20f959c6e8665bd7737f8b8c8879021bd00a7389b9d83",
+    "left/000015.png": "dd3a2422b8b18721ea8165dbbbf41a4a4d77f89c532cf412f7bd2e41c2d6b427",
+    "left/000016.png": "1aed543143c30278d06959231fde1c08cc06f8309693f2189e01f45e333101fa",
+    "left/000017.png": "11d13717a2ed9dc882357ec10ad0397a830fba074b983d09452f1ebdc8b19904",
+    "left/000018.png": "41f606db94e8322f5cecf504d228e145b61bc3eaee8096d2a592d04b6f3df6da",
+    "left/000019.png": "c51a265b3b20ce4e0c40e0a0b8e0dec7f796e9aa57ecc3384f46e1f7bd77f1f7",
+    "left/000020.png": "6d4810597cf22ad7899f02d018ba8804c808b6efa3d7cd6d55f3a77d072adbe0",
+    "left/000021.png": "daf6e505245213ce7bba4ab26d3bf36092c57d1bda68976f2d35b1ceeac109e8",
+    "left/000022.png": "a539675c4121cd96ff395a2a830c8ceb02c8eca2ba07dadf215dfb43147238a1",
+    "left/000023.png": "90a96b1580b614e094f1c58663d1868650cc6a2665813e3e64db0ecc9f6e9c61",
+    "left/000024.png": "95277f730280f4d27ca37436a0357ea197773e548959adfb153e61e03b54fbd7",
+    "left/000025.png": "4eee891bd22b2440619d2d54d0cb3a202d6f9619e97abf05eab5e3ed84d33f64",
+    "left/000026.png": "bab23a7267dc07587b99f93faae36c17f0296a20e5a22d5a1a7c3a604e77b48c",
+    "left/000027.png": "f54554eec303461ea6ef3cda7fb52e8627fded7f489fa786437630ca1a6a96f5",
+    "left/000028.png": "29ae027b6f00741aa3fb1b50f06d8922c29ffd9980846481b6ca59c5303e5462",
+    "left/000029.png": "067a27f96db11a9b77f62a4af2c2060ec8b693899810eb39055b78368f40ff56",
+    "left/000030.png": "a541576561bbb6c40075907111d9a559a2e7e01efec0d17d4a0c321843e15cdf",
+    "left/000031.png": "af2190a1e6d994b1d26f96914d341203331d0a2a34912f597e077c6934aadecb",
+    "left/000032.png": "a071661e349cad60df85be70ae076db2d1834ee44973913d504f9274ff644623",
+    "left/000033.png": "19d41a83f6bee57a99215312e25033058e43143ca727001aec1bbd3679cd9343",
+    "left/000034.png": "7e6a88afd346b4b864879aba307b2d5f7ad79d582f6e4a92977ec4098e64f212",
+    "left/000035.png": "58d755f338bc1c581ee5c2003bc8353be43bbc13845a5312ee9235d0fa077a96",
+    "left/000036.png": "c00ff371f6eb800b55b56827a426c356ed553478c3191ce789c13e3112fb3423",
+    "left/000037.png": "1146c493447697803fcb93cff5c0d69932e09aa43001cdb5b723a601f858cbed",
+    "left/000038.png": "c135cd6a8c5ac466deda36e6579adcd4fec78c18782358a894b0f41f34a27df8",
+    "left/000039.png": "060407b7e71596adbbec84df1f544eea2c895024312248652c29270c50d8682a",
+    "left/000040.png": "b2785f3a2ad9de33c017387c916b815af2d24b0d2ea63a3909ede552e1413eff",
+    "left/000041.png": "6355904d56bfd96ed585f57c0b00188aa2595b7c0f055e11e66bcfeed05dcbce",
+    "left/000042.png": "0299972af6b847085e0a548b05b5e68062ad34b7aa36982e19b0ba82596b7918",
+    "left/000043.png": "4bc2ebf26bc06861e3ba4439a1aed462d95092fee1381ad2700ca4ebffe37b7e",
+    "left/000044.png": "2919b0df085b40f48b186d391521ac39384d2085fe18922e85b65dbebad534a0",
+    "left/000045.png": "d3855d976c8188042bd3985bb5dbe0e52d8d2f156b31a0ac550378f33a9d8a7d",
+    "left/000046.png": "c340bccae30486d9902062715334857e7e65bf6974843495c4a26ed78c024838",
+    "left/000047.png": "44621bf6aad5ec08a7cc8c0972589db606544630a2a764a23a5ce189f7b64ae2",
+    "left/000048.png": "b3fe2554e40f14c0ea684f2fd6c8832eb17d071b126307b1bf66303f774643c8",
+    "left/000049.png": "b93d07718496406bc2bdb05dc392a643af2e8bf8fae5ed79ab6ac3a9ddb0d8a7",
+    "left/000050.png": "3f67ae278d3155c7bf61673b35000a5c81ec3883e37ace2d5c9d21d352f845b9",
+    "left/000051.png": "eb003ebc6118cc394a0ec08fb218b4ff83a4019e11d88b2334905a21cfbedb40",
+    "left/000052.png": "81e075337b8cfefaddef516f836b6ff042bf051898147a145d8353813e7415e1",
+    "left/000053.png": "2b3142b11e382ae2459959f9762d07589e22fc22973875f5b3f70f5b8ccab295",
+    "left/000054.png": "9d36e0d9538bbc4e57e178181e9507c30cb29ab08c52623cdcad11c663af4090",
+    "left/000055.png": "2db1f95b3b59f18503e1bc81bc1a9d4edd1cba303f11dbf3025b1e8c317ea05e",
+    "left/000056.png": "494c241f432d685a107300ab752dc633c1c08e83baab24dfbef7e20df734258b",
+    "left/000057.png": "8866f7b5611c3fbd366da1fca1be05533c4280365b917f36f38e74541cbfeaca",
+    "left/000058.png": "c24a4764482d8cbce4173ac1a71e1ab92f2badb077fe9d3167ec5e8e58d39baf",
+    "left/000059.png": "7671c4b95969d39733421922d0a5c013e349f603d83c5afbdb228009219a8b3e",
+    "left/000060.png": "7bf2906c6af4f0a8947e005c69c6c87eac3a9cb75a48d5f22bc570f602821b64",
+    "left/000061.png": "7435e2c3b0e542d30e8b5ebf2e6902e4d720c232448ffa6972272faf928845db",
+    "left/000062.png": "d8c43921fdadb1a5f770b3bcce894f8aeaa153b0fe527bedf30469276d15ba1f",
+    "left/000063.png": "6f6dabc93f685233763e94f1a87dd52f8e8b85aed100664db5f8adc404ceb1fa",
+    "left/000064.png": "a3b0d38dda04e65934d6dc90e1fc279511e7e47b7efe7bd50bb8b28f5ab8ec02",
+    "left/000065.png": "20aedeee1d6c456db0ebdfbff588263095e9642a6c5e18ad24c1e7ad6e91ff53",
+    "left/000066.png": "49267284a5336a0e2e586871c695f8bf2cf16c765aca8016fc49e1bfad3935c3",
+    "left/000067.png": "19f1fb414f7d662fd508a1a5a83017ba682566180b71175f52f3bcd4c2ead28e",
+    "left/000068.png": "52fb41a76cc557df7deb3c74cec0b14a3bc8c98b05df7066b6528d37088e5ed5",
+    "left/000069.png": "c72a20a350a7745f124a9e44dec5ca93bbab1f3ba436c3fe08830389952f8e64",
+    "left/000070.png": "16dc3dabf7974757e0d36ae795b12c7bd96e375b12a512fc311847cca9b2e075",
+    "left/000071.png": "980aa1a42040a3dd6ce77ebb6c2d86ef699b4d4437b4de692e8c29c85e372cf2",
+    "left/000072.png": "89d129c6dca1592f2baece904b2134583d811fe3aa49d945de77e675680b6bef",
+    "left/000073.png": "4b89db1b4f5a641cc952c841114aa9136cf1800e8173b79d60e52988c0243f71",
+    "left/000074.png": "4c03cdd08fbdd1dde8607ce563a71290d57cf418d779eac45c5497aa687d8a20",
+    "left/000075.png": "cb5d532cc58dd9c42d6cd31a0161f678b5acaeab9372a2dc27b5f1026171b978",
+    "left/000076.png": "5d5c36df193451d694bf9a3c0f581d835045ba5807753bb41d97b565805d20dc",
+    "left/000077.png": "86a1217ead7685536bc5f312760376372b9f7d0ca37e124d159ed0a3d46bd4ad",
+    "left/000078.png": "7e046ac917c1a046f7f5eb54b8abb0819ba9256d0c84ee8006847171b09e63f2",
+    "left/000079.png": "1d08120b280bec8e1608cd9f4d0ddcc813a78f08de7c1cb8b4cc96e81bd2f7fc",
+    "left/000080.png": "0fdd6e62eb247f73f41f2d9a24adf3da0d326cd7dd45e829a08b803ec2bf4288",
+    "left/000081.png": "bea79f29997c755866a429d06254822ec89aa3f53572fad5a9c18f1f1c9453c9",
+    "left/000082.png": "2d3e31621712e9205d86fbc702f99a965652027b6bf251aa9d3129ffaaeaf581",
+    "left/000083.png": "aa69b4d94857cff71b4ddacd569fff258bf701000ad9207380d55df444bf058e",
+    "left/000084.png": "483eb2f36a699be968a526c3a2b8208ddbb249c3bfd19eb82786e21ba85729cd",
+    "left/000085.png": "541b7d86ec806e3bc4a96c3e38c7abe630e52ed88bede8703d4125d56ebd89c8",
+    "left/000086.png": "e90a57f146fbe3c55f11273fc61ac4c92e35b8137cf9ad7a738b935fe9d12869",
+    "left/000087.png": "5023b2a4266ddff5bf1f52b5c5023a3e0e7f37647b1a813cc35a268503a0abc1",
+    "left/000088.png": "a57c197d4914a0f02f326f1d237f768d535f11336c857a50dd52d24f46358c0c",
+    "left/000089.png": "7cadbdc72520b20387b11d28c31371be19cdb45160ac0373067be8459fa7dce2",
+    "left/000090.png": "d590d5ec8384aa87ccf1eae05360637abf0686efbd905b39f9181453a28e89e0",
+    "left/000091.png": "ac129b2d34cb13832d9680cc3c9b9a6edeefc172f64f03b67d801bac35a1df22",
+    "left/000092.png": "0a79287f5fa0f21f76de43834eac6df0a8cfa882dfe80f2cbf9ce44038cd64be",
+    "left/000093.png": "9d54605c88f69e6e1011096e9062546fd5ca255e0d4197bf57651e3d7488e4cd",
+    "left/000094.png": "62dda8685c8aeab1a9bc27e3f05b0caf9d340cf0d37a4b5d09cd4957b747700b",
+    "left/000095.png": "85613b9d559cf9700314bf86a1b93d38307e318fb29001a12df30a6d544ec904",
+    "masks/000000.png": "ed339cd522d51cd98fdf9a53a4d39be2d4c9fba8ff4d4fb57aedf53f49f94b01",
+    "masks/000001.png": "6a7542416cbd6be1873c93c0b1dbdfd428c3337e1c5339005530cbef1fe99e2d",
+    "masks/000002.png": "d378aef7985298785ebff1a09835c448bf4c43c794762d09ca209d562376cb48",
+    "masks/000003.png": "b9cacfbb73e5bf989d1220ce41282bd227b9362c772d31b88517fed4cfa91014",
+    "masks/000004.png": "eefd2f1c5ce6e0047854c5e3f41e7c105fc597a66b64e67805883b6122a7d43d",
+    "masks/000005.png": "a9803566c90c868327d2f2a1d0e77dcfcec5ecc568069fc91e88ab59b25626d5",
+    "masks/000006.png": "71ff95c933e15d9e5c35d96cb23a2819220fedaeb52ebc09c2588f71adae1375",
+    "masks/000007.png": "4a3fe89ee2b7ee665d9595367c8ed8bcdaba43384f1727e311731322c35eccae",
+    "masks/000008.png": "2e04bc8f402c4c210897f4f82629ab28f0d9d513503bec93e980e55b57a4f25f",
+    "masks/000009.png": "aa80f2ab0d808e110b4b9b81aa139befeb4ae0c639dee6cc802a659388e1f5d6",
+    "masks/000010.png": "2739922d072db77de7e7e59abff3be946e495d5f859e5c83dca18401e3e2a638",
+    "masks/000011.png": "2271369a656dec3a604bcc663f41c2867a1c9a414c05d3f40f60a28f865c8416",
+    "masks/000012.png": "de7a7cd4b80888fc3f65a2b47d69437acecfcbb0616a9849af8cdb406b965c5d",
+    "masks/000013.png": "ac701f22b99faa037cee0646288e0850a269d2f929e28f2eab034f1062863f56",
+    "masks/000014.png": "0eb15fe77815592763d85f062930d061754129302f86261eba2c1688a18dbf1a",
+    "masks/000015.png": "2d2d909c7872115be1c7f33893d91fc1b9cbc0f7c044d3fcedb291328ab6328b",
+    "masks/000016.png": "f911c8927bc47a5606e743ba2f28dc45b8966a9a12bd3b96e11941eaad7c0557",
+    "masks/000017.png": "ccbaeade92b73032ac6171f4c0ebef2408076c7beaf4a10cfeeca102cad73d29",
+    "masks/000018.png": "dc46becc6b25a759da60faf193281eb535f15fab5d897a773992b81650a0b81b",
+    "masks/000019.png": "39a6941bb68ca238d325b77d4c973c7ca271f18ffee39e46c32a317b9a635bdd",
+    "masks/000020.png": "ed4ae5e6387bb021dadd39542adf8ae545de0af56ba2715b2b5a24b99e8b040d",
+    "masks/000021.png": "fe2c1f860252b74cf19e1e79c12be06bba647f6f56e8f8224a3b03f4a4004d22",
+    "masks/000022.png": "a48439a931f425dad359210789bf768155ff4a3b3073b4880c54f70ef3cbd072",
+    "masks/000023.png": "bed1036f71b83f5f93be63158b04663b939fd0722937a957567da59ec0313019",
+    "masks/000024.png": "d75b01dd33c7a19831a16108f86b584ad187136564b65d5fb3fffdec082bb317",
+    "masks/000025.png": "9d3662f294dda46d9dd3ce163ce09bf12097955f37a7babe929836e045774237",
+    "masks/000026.png": "0ad24c1504b3c10345bb84489a6df4b09380a707ce269bdbce7ad152cb73ee81",
+    "masks/000027.png": "0272a305ae8c2af00c4effabf0d4125caf7c5cd70e4fa6149d94a842acd899b5",
+    "masks/000028.png": "528e4c40446818446e5086c9253b638f9eaee7476f1a278649fada81f431130f",
+    "masks/000029.png": "f362b5ea29fa435fcd88a0638ddbab12cb31e0394f441aefad984af8af4ef3a4",
+    "masks/000030.png": "f99b1641691470675d257f6f895b37eea6dfe3a784a57ba94d8e2b7eaa961952",
+    "masks/000031.png": "a0844acc64bf9c8bc7270cc9111707ddcceca4d1edbd8ae74a84f48ce00e3bc3",
+    "masks/000032.png": "718434b2d4041e9dee050f6e7b2601ced991d4301e0464a88b5c9a7fd99a244d",
+    "masks/000033.png": "1c20b5beec02d7ede767abdc1b21a083925a1718f98d7fb0851ab64f481b31b5",
+    "masks/000034.png": "d22eda13806889d157af09cd83a358670a24a93343281b9f30ea7dd0060e5149",
+    "masks/000035.png": "f2a6a9e6ce21ebc5df7dea4145e10d6d58a9f60140fc2f93ce5b279be8ce4c85",
+    "masks/000036.png": "9ea63308536ef435ae74bb4f6811dbf2f7eae2309196e785ac80c62276011b3c",
+    "masks/000037.png": "4937df0a30966ab92eb420f5db9ca39c022887f0ec1489041d6dbffe11b2c8f2",
+    "masks/000038.png": "d9d7ec7aba81ebc66631bc84153ff2dc0ebe06598f3267d183a21d9b75f8a7d5",
+    "masks/000039.png": "9ea63308536ef435ae74bb4f6811dbf2f7eae2309196e785ac80c62276011b3c",
+    "masks/000040.png": "7150da3dfc42144f0b44ec9549f4396ee07e62b0342652118ce62f825a6ab98f",
+    "masks/000041.png": "6d54313f7356ce3703ba0f2e359af233021c5b3410d5cc3d037e6dacf460bb80",
+    "masks/000042.png": "508f3cebee2481a504735d90d8593f561529708aa1042ac7eda8cdaa7bd14d09",
+    "masks/000043.png": "9095aaa100685676aef7098a3652e5cf1516df9cc111c649961ce43a3a7605d5",
+    "masks/000044.png": "3f38908b440559cfa1d48f9df8455f70d6e1a22a670874b89480c3bd167f0b27",
+    "masks/000045.png": "de358bd8bbd1aae0bd0084d5cf6a9dc6594a9bd989b4059c8fcce583da32537b",
+    "masks/000046.png": "521a08d987c2a59e47adfe135005c046129554463a8754c6e4bf08ff042a2489",
+    "masks/000047.png": "6954a1e3975e68301d29120eb3b294a1cc4cc9b82833fafbeb4d6ee87bac3464",
+    "masks/000048.png": "34cefabd72c10e061c02932c5f631819dfe67bf0d38a728cc2149fe39468c19c",
+    "masks/000049.png": "e821061dc70a54592b0002a80ef9608436e4e9747eca0a20c22bb8e8abaf7afd",
+    "masks/000050.png": "5dc54b7e7e1a35d9a829d6264c493cc8c06e2f68b74acbadb7213c42ba22e7f5",
+    "masks/000051.png": "45a2811c07d8c229f5ee3dbbd2b2c6bbf208f1327c4fc68ee314dba0bc7d0b32",
+    "masks/000052.png": "eb9fe0b2e4b0c1720bfce7fc7d263313487e72e341076d67728d1e483a28b1aa",
+    "masks/000053.png": "a4c9cb8dbac4c906ee8d8c71d8fd2a3ac00848c42c5dafa6e954ecd495d1aa9a",
+    "masks/000054.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000055.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000056.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000057.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000058.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000059.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000060.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000061.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000062.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000063.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000064.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000065.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000066.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000067.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000068.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000069.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000070.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000071.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000072.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000073.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000074.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000075.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000076.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000077.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000078.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000079.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000080.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000081.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000082.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000083.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000084.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000085.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000086.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000087.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000088.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000089.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000090.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000091.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000092.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000093.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000094.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "masks/000095.png": "8c8f57dab41b46731e59609ea2378fe1376bc955c80992fa7d995f26a84b249c",
+    "poses.npy": "7dc0e5dcc3840970624a9820fe4b32a57b5e6963549bf6bb251cdac68585385c",
+    "right/000000.png": "9e1fba79ccd0a1f9ce9475c33693e052496d27aa3c16a3e46d29734ae51faa90",
+    "right/000001.png": "650d0504e0dd6325a0e9b3122503dee385182740ba35a445c1a83f237fcf61b7",
+    "right/000002.png": "ade576de69125681d73082a659cfdfb09d171e74e7a33b2cc6f40edee64a6279",
+    "right/000003.png": "27035e716f0b26f00a08739ab8d3cdd09766a2c3779a93c7528b3c28a1bc9e1b",
+    "right/000004.png": "e4dfecd81644861e00d476a53f1b17b43c189b71b654ae298708dbf02b638c45",
+    "right/000005.png": "474b6253cb42a0ef0045483f255af1c3bcd3f84362c4efdd3cddccda47ca688f",
+    "right/000006.png": "ebb13c71de166445c71be18d2a92b63c3b0fa3ac7f8a127a6ce4d566c4c551cf",
+    "right/000007.png": "e4f54fc4c31886277d9522f116f97db2d0eb80362027816aa088c61043883732",
+    "right/000008.png": "d176561aa6f47c56dd1df3e90549ff5e852db1b851efa43c4b07d4148bc6c31a",
+    "right/000009.png": "82abbf55589d2f8197a68be25b52e972e0944ffa4870b2dc0d156094719b0195",
+    "right/000010.png": "4d4f9241d0072b5c3ea11713ff91bce0b2243596a27d5645c368125552e950b4",
+    "right/000011.png": "47205995dad80bc11c8d134b40de3370a89b91ebc74e61ea978dce3578ec085f",
+    "right/000012.png": "b6f4c6690ec8a5aa6ae1d2b861425dc56ce6206004b847fa7a428eeb1f60207e",
+    "right/000013.png": "00f58c0d94c4fc6f96c68190510aac0e9cee1659b36897f1306fdebac2c1ca46",
+    "right/000014.png": "a120255067a6af68b60f55a3534491810d404fbf531b3cb6a0a3a144b9731c64",
+    "right/000015.png": "ae3da0b228033c98d5558880f2d1e4884a2ef54efcf8565be8640b5cce752d96",
+    "right/000016.png": "cc312fa58026e52cf6540e8836f99dc6893f05114966abb9d59d32d68dbb10ee",
+    "right/000017.png": "f5dce970e1288af0ab5fcf7b9cc7626454f27ceafb70729bdd164109bb842baa",
+    "right/000018.png": "bba60a35df4802100ecdbfad83f5035ecea89e82209a6ec36b73ce1096cec4dc",
+    "right/000019.png": "3231d306fb817532eb863d3fa7936970a2f235321b2ba3575e33456c23184bed",
+    "right/000020.png": "5110e5fdf9121f9f3824c04a68b556c8603b96e9456246e805b0c1e8bf5243e3",
+    "right/000021.png": "eff474c2cee7ce4afe9589ae332ec6882927457cdc4dd3485c45f8de4d22b14d",
+    "right/000022.png": "9bfd954eac694155d05492f78050450492eb3e3d605ff8e52030bc560e84db08",
+    "right/000023.png": "ec04b0f6e3321156efbbc24cd749e770ae59e974921a93d1c18118fa0d0278ce",
+    "right/000024.png": "0e6f7be0fa820a20bde211df194e512b6879655b12e5c17d421361f2693be381",
+    "right/000025.png": "af2631bc16fa349266b7f6383ed2e7c4ef1133e600a18693147f63d6c9487500",
+    "right/000026.png": "37b707552e348377c1362e95f7a7f3ddf2eb56c40e303132d72f42b1ccb2221e",
+    "right/000027.png": "00e0b78d41757b74b097d9e43d05fb345eff4aedfdf446ea6034a8abcde6b3bb",
+    "right/000028.png": "eebe14bf0b59aa7a27f35a938f3fafb5efb8ef9b608757e302a1d3765e3365b9",
+    "right/000029.png": "21dc5e3cc25a5d44721deb6219edd19086881205e98827391ab5dd9fd5493eeb",
+    "right/000030.png": "7d956e30d853121ca1d8c5354c72e0fd72fcbf40b318cca02e49dab50666fbec",
+    "right/000031.png": "46e4163b72e6f0e9efb4858e13a87bd797d18bd5e5b27a092af8abc8cf4ab678",
+    "right/000032.png": "8df15a96d3cb47878287d6eef9a0d772bd65adc51ca16a15f88561ca537fcc8b",
+    "right/000033.png": "22ffd5075df260a1f56c356305afce4ebb6a5dfe7769c9b5ef929f17d6ce6f98",
+    "right/000034.png": "783fa7d5b1315e5367b19434d5792aee85dfa53129eb9c5ec947e72e36c90189",
+    "right/000035.png": "842f6bd20d705ffc7502a1397c7b0ce66c1658773e6a54a203a7e6b1d89ff2e4",
+    "right/000036.png": "775017627f9a12fbb8cc7cd871f3fe1737bcf382dce6a35051b5baa56506b1fe",
+    "right/000037.png": "8bd38756dfbf36e947745ec928ad125332075cf07f0bbf9eb8d3eb1b401f37f3",
+    "right/000038.png": "3bd227ec10ffe78ff8bf541db286c3e28503dcf12c6e3e7ae2d93fa20d979634",
+    "right/000039.png": "ae6d4229802a2cf7f027619a5c254dc7d9f795e11c9c9981d9300dba0078b751",
+    "right/000040.png": "86e5ac2d6ebe4507afb002778bbc2e14a8a641d0ef059c367dd59b7ac468af5c",
+    "right/000041.png": "44d9b8e60244d29cde1f36ba75c10ac8db582f0f7c8c2210319cc95b3270b884",
+    "right/000042.png": "cec5c91860f7addba875259246c9a1920b182300816757bb75fc0e33511fa14b",
+    "right/000043.png": "c585533d29b34b8ff4f98a1f4d8764038e88a687741187620bc65b66214bdf73",
+    "right/000044.png": "2c8f88367b7a2845fa8eb7599f62fb2188e559c6a41f719881afc92f5beab3c3",
+    "right/000045.png": "0479d8aab9dae669072ab223586da6fa5aa73d68b9e6267b4168b24e75c8affd",
+    "right/000046.png": "204bb7d20bd9c92946ee485443ecb08a2517f7ae6be291d52345aa2b2fa76e67",
+    "right/000047.png": "b498dbbdbad2eba6b85c125897c341309a3faeda42411e20e301e3e53bc01226",
+    "right/000048.png": "9a2c02cc64878bce3e63bc938ea52ffe351589f8e795115f42dd2427bfe44924",
+    "right/000049.png": "f154162bc4baaba2e81fa9f4f56e7f9e21ad83f2c77884699ab70e9a08208a56",
+    "right/000050.png": "13e7aae8eaa6446663e1ed984885305091ec435b5f88baf056e93502002119ab",
+    "right/000051.png": "f18a2cb962fa5d61ab4b4e2a8ee1ddcdaaf25712d4d66cb6928fb68b1381f93a",
+    "right/000052.png": "60973341fd6a1ff0232d90d858ea217cf0e05a548cac8512ec37a50320d0275b",
+    "right/000053.png": "2e967e3b546b9fba8b875128d8911a955ec0e7ca2a0e7233aa8caa63fb12f340",
+    "right/000054.png": "fcf83ee76daa1c5e43e5a4ee0973de9ef66e00e27d39e38b1bd20f0cce09bcc1",
+    "right/000055.png": "ed9204d5265400c7dc6c464f61cdf584a4263db5902025f38cf83663cf67fd2d",
+    "right/000056.png": "749836fc7d82996d531e7d44dcdbaa3fcf2092c8665ca22bc0fa389ca462bda3",
+    "right/000057.png": "05f33ffc32a7a2c7da84f83b3e33a19f6f366d6b947a3017044ea59ba6e4c4bc",
+    "right/000058.png": "1da99064983fd93da25d0da90437137c603a2b1777cc4f76a67ee54d05c48b11",
+    "right/000059.png": "ae0cafd2474908a7c03571526c3fadc3bfcf4f787922242d6c9055e3aa273af5",
+    "right/000060.png": "d4503f18e5fe065657db02b2fddadc7c8ffe43033e6769bc507075eb33635254",
+    "right/000061.png": "a01212623d4859af17db7623d4d4c7450ea4e8a3284defa3f617027ec4c47b21",
+    "right/000062.png": "f64c4186f26e669956e3aed8a65786a8a7f361f1d194fc49ac4f350e50e6b814",
+    "right/000063.png": "78bd5f23688968bd2a76216e25e1ec157203497429bf8ce61301cd7c7c5a8aeb",
+    "right/000064.png": "628cdfc99aa2a8b8669327bd0352abd6063d24879e70d5c2c17054d30a3b586c",
+    "right/000065.png": "de23f9d827a4d32922e37ef25f099435966e033b4ec66f838a9440a67924bded",
+    "right/000066.png": "9c6127f7801af5ff8b30333ea645a4e9de47365712405e232cb150d036f96901",
+    "right/000067.png": "f0059ff60b0a99a223af9d0cb2aac16986925d32b89e08a98574bc953f75ee12",
+    "right/000068.png": "d2469169375cd00a95c6fdc62195e683a1558014365a4a9246b69fe73b4c3ba8",
+    "right/000069.png": "b714540539345b6af36ec9ecbee694e057b1da7962ec91981f4a5e7ce5355db7",
+    "right/000070.png": "8ed7a74f271a2823034b29180218825c0bdabe37375c9314d7fa4251422ad848",
+    "right/000071.png": "25e8a05a9382014adc8b377063ff2862c10c1b72792408e3ce9489070954c290",
+    "right/000072.png": "9579961aa6aa7b30edde236f0aa4a73b610492d58b549ee6753e7116134f2bc2",
+    "right/000073.png": "ede5152a11788b19d047ec30ed87c905cb5c6408d06921dd724d86f35ffbc7e5",
+    "right/000074.png": "6533b04762b790165204d7f888d727fdb57d7d2aee87f5ae8803efc4aa9712fc",
+    "right/000075.png": "0122ff4095aad4478ce77b40d6ee7d61dc0aca4c5bb90281ea706a001f2e657b",
+    "right/000076.png": "237df82cf61aaf6e526e535fe36ddf1fe5891ae8846bed8ae5f9327f008becba",
+    "right/000077.png": "4ceee7948944b7889f68409267abc469502cc6430c3e0eeae77e6cecc16a3f37",
+    "right/000078.png": "d80ef2bf814afba4031b7fc7fd6fc6e62922c63a42acf3e242730b12b138744f",
+    "right/000079.png": "d724632f2ddfafc135eb11a86ce091f739f07cda9742ba52983198a27d6e9c53",
+    "right/000080.png": "fb94710bd4bcbd5e23a985820d80324ee0f777278b1981dfe482718e10c1e0b4",
+    "right/000081.png": "bc448b81afcac57a634a6d20ad647c3081e1630be162ed9adc9679ec56042271",
+    "right/000082.png": "1d0fe040425640d43344883c618500f6e4bea3baf91d53c2cd900001c99e14de",
+    "right/000083.png": "91d99de4618933942db61c54f0b944a458ad5bda8fe183502cabbed59839b5cb",
+    "right/000084.png": "3d5c863e2088293cdb1c2df24b37e5a6ae094c7bb61434447f4f9e52cc3cdca2",
+    "right/000085.png": "0f6ea70afc82b380e3b212b121b228abb5ef0e6dbc705c01ccbecf09777513f3",
+    "right/000086.png": "bdfd8f1994501313f75e9839637331381f4538e88b20c65ffebd67daccb12bf4",
+    "right/000087.png": "ba578f7e836284a5c04b4e3eabc7767ed7ecf0013e70ada550da9c2504e74d70",
+    "right/000088.png": "8214c436298d101e9244d3c8188ad98fedd132e576c8d5b6bfdd505567738bd5",
+    "right/000089.png": "e2453d321e58d68cbc947c2e32ed81d1a5c49772fce65761f9d376b0ccec8a51",
+    "right/000090.png": "d801c81962938d00d1ff42ba01fe9ebb5f2ce609d5c049cf2046da741b59fe60",
+    "right/000091.png": "969d300cfe35a5bf4af639608e1a5954423c653c6fbc52337f4e6edb59dda4b2",
+    "right/000092.png": "5f393c4757046009996d6c6a319c5b84977229d6c07f679cfe213c1a2df5e202",
+    "right/000093.png": "8aa32abc76616107396a008b48f97894ccb1a9ce48b02364d0ef53e73a0f0ffe",
+    "right/000094.png": "0dbef51ce8b57928eae8bbff44666894ac37828f43a000baaa56620b60835c79",
+    "right/000095.png": "ca95b584ca364f781b4bf24c4489214ccd961b79a1dbfd883617658531123169",
+    "sequence.json": "552c1347ac23baa0b6ac636ac8672f373615454f771a4d870c2b2c41ef980579",
+    "valid_left.png": "01f929e8928d33ac43daa7c918f040fae2fc7b18b87b2e45e6a16945f9203aa0",
+    "valid_right.png": "01f929e8928d33ac43daa7c918f040fae2fc7b18b87b2e45e6a16945f9203aa0"
+  },
+  "instructor_mapping_addition": {
+    "description": "Approximate instructor-selected rectangles exclude the visible leading rider through source frame 106 from mapping only. Boxes are interpolated between inspected anchors; from frame 108 the rider is outside the view after the right turn and no exclusion is applied. These are not semantic ground truth or exhaustive motion masks. Parked cars and other pixels remain eligible.",
+    "role": "Provided preprocessing for map accumulation only."
+  },
+  "assignment_integration": {
+    "role": "Required final real map",
+    "pairs": 96,
+    "metadata_change": "Source frame 120 sets the initial viewer pose. Images, masks, calibration and poses are unchanged."
+  },
+  "student_distribution": {
+    "note": "Runtime inputs with source attribution. Source archive URLs, member names and original hashes identify provenance. output_sha256 covers the distributed prepared files."
+  }
+}
