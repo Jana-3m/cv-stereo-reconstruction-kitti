@@ -1,0 +1,248 @@
+{
+  "rows": [
+    {
+      "frame_index": 20,
+      "source_frame": 190,
+      "window_size": 5,
+      "matching_seconds": 1.6287047999999231,
+      "raw": {
+        "eligible_pixels": 79193,
+        "valid_pixels": 79193,
+        "coverage_percent": 100.0,
+        "mae_px": 4.74002727100765,
+        "median_error_px": 0.48772192001342773,
+        "bad2_all_percent": 25.201722374452288,
+        "bad2_valid_percent": 25.20172237445229,
+        "sum_absolute_error_px": 375376.9796729088,
+        "correct_within_2px": 59235
+      },
+      "filtered": {
+        "eligible_pixels": 79193,
+        "valid_pixels": 63701,
+        "coverage_percent": 80.43766494513405,
+        "mae_px": 2.5656758080909743,
+        "median_error_px": 0.4069089889526367,
+        "bad2_all_percent": 31.009053830515324,
+        "bad2_valid_percent": 14.23054583130563,
+        "sum_absolute_error_px": 163436.11465120316,
+        "correct_within_2px": 54636
+      }
+    },
+    {
+      "frame_index": 20,
+      "source_frame": 190,
+      "window_size": 9,
+      "matching_seconds": 1.0379285999997592,
+      "raw": {
+        "eligible_pixels": 79193,
+        "valid_pixels": 79193,
+        "coverage_percent": 100.0,
+        "mae_px": 3.641619147731513,
+        "median_error_px": 0.4849824905395508,
+        "bad2_all_percent": 19.028196936597933,
+        "bad2_valid_percent": 19.028196936597933,
+        "sum_absolute_error_px": 288390.7451663017,
+        "correct_within_2px": 64124
+      },
+      "filtered": {
+        "eligible_pixels": 79193,
+        "valid_pixels": 69346,
+        "coverage_percent": 87.56582021138232,
+        "mae_px": 2.2146658409189506,
+        "median_error_px": 0.4319496154785156,
+        "bad2_all_percent": 22.818936017072215,
+        "bad2_valid_percent": 11.85937184552822,
+        "sum_absolute_error_px": 153578.21740436554,
+        "correct_within_2px": 61122
+      }
+    },
+    {
+      "frame_index": 20,
+      "source_frame": 190,
+      "window_size": 15,
+      "matching_seconds": 0.8901074000000335,
+      "raw": {
+        "eligible_pixels": 79193,
+        "valid_pixels": 79193,
+        "coverage_percent": 100.0,
+        "mae_px": 3.005603756883588,
+        "median_error_px": 0.5608797073364258,
+        "bad2_all_percent": 18.41450633263041,
+        "bad2_valid_percent": 18.41450633263041,
+        "sum_absolute_error_px": 238022.778318882,
+        "correct_within_2px": 64610
+      },
+      "filtered": {
+        "eligible_pixels": 79193,
+        "valid_pixels": 72765,
+        "coverage_percent": 91.88312098291516,
+        "mae_px": 2.0669209148436076,
+        "median_error_px": 0.5123653411865234,
+        "bad2_all_percent": 20.71142651496976,
+        "bad2_valid_percent": 13.707139421425135,
+        "sum_absolute_error_px": 150399.50036859512,
+        "correct_within_2px": 62791
+      }
+    },
+    {
+      "frame_index": 32,
+      "source_frame": 214,
+      "window_size": 5,
+      "matching_seconds": 0.8747280999996292,
+      "raw": {
+        "eligible_pixels": 77814,
+        "valid_pixels": 77814,
+        "coverage_percent": 100.0,
+        "mae_px": 3.279911155735245,
+        "median_error_px": 0.3443942070007324,
+        "bad2_all_percent": 16.59984064564217,
+        "bad2_valid_percent": 16.59984064564217,
+        "sum_absolute_error_px": 255223.00667238235,
+        "correct_within_2px": 64897
+      },
+      "filtered": {
+        "eligible_pixels": 77814,
+        "valid_pixels": 65823,
+        "coverage_percent": 84.59017657490939,
+        "mae_px": 1.2761271970961678,
+        "median_error_px": 0.2926521301269531,
+        "bad2_all_percent": 21.79299354871874,
+        "bad2_valid_percent": 7.545994561171628,
+        "sum_absolute_error_px": 83998.52049446106,
+        "correct_within_2px": 60856
+      }
+    },
+    {
+      "frame_index": 32,
+      "source_frame": 214,
+      "window_size": 9,
+      "matching_seconds": 0.7783352999999806,
+      "raw": {
+        "eligible_pixels": 77814,
+        "valid_pixels": 77814,
+        "coverage_percent": 100.0,
+        "mae_px": 2.0209501672061316,
+        "median_error_px": 0.36578989028930664,
+        "bad2_all_percent": 12.062096794921223,
+        "bad2_valid_percent": 12.062096794921223,
+        "sum_absolute_error_px": 157258.21631097794,
+        "correct_within_2px": 68428
+      },
+      "filtered": {
+        "eligible_pixels": 77814,
+        "valid_pixels": 70172,
+        "coverage_percent": 90.1791451409772,
+        "mae_px": 0.806877246578736,
+        "median_error_px": 0.3285839557647705,
+        "bad2_all_percent": 15.226051867273242,
+        "bad2_valid_percent": 5.993843698341219,
+        "sum_absolute_error_px": 56620.190146923065,
+        "correct_within_2px": 65966
+      }
+    },
+    {
+      "frame_index": 32,
+      "source_frame": 214,
+      "window_size": 15,
+      "matching_seconds": 0.817175899999711,
+      "raw": {
+        "eligible_pixels": 77814,
+        "valid_pixels": 77814,
+        "coverage_percent": 100.0,
+        "mae_px": 1.6550251633854929,
+        "median_error_px": 0.43120861053466797,
+        "bad2_all_percent": 13.798288225769141,
+        "bad2_valid_percent": 13.798288225769143,
+        "sum_absolute_error_px": 128784.12806367874,
+        "correct_within_2px": 67077
+      },
+      "filtered": {
+        "eligible_pixels": 77814,
+        "valid_pixels": 72417,
+        "coverage_percent": 93.06423008713085,
+        "mae_px": 0.8623021498995557,
+        "median_error_px": 0.39651966094970703,
+        "bad2_all_percent": 15.84804790911661,
+        "bad2_valid_percent": 9.576480660618362,
+        "sum_absolute_error_px": 62445.33478927612,
+        "correct_within_2px": 65482
+      }
+    }
+  ],
+  "summary": [
+    {
+      "window_size": 5,
+      "raw": {
+        "eligible_pixels": 157007,
+        "valid_pixels": 157007,
+        "coverage_percent": 100.0,
+        "mae_px": 4.016381348253843,
+        "bad2_all_percent": 20.93855687962957,
+        "bad2_valid_percent": 20.93855687962957,
+        "correct_within_2px": 124132,
+        "sum_absolute_error_px": 630599.9863452911
+      },
+      "filtered": {
+        "eligible_pixels": 157007,
+        "valid_pixels": 129524,
+        "coverage_percent": 82.49568490576853,
+        "mae_px": 1.9103381237891373,
+        "bad2_all_percent": 26.44149623902119,
+        "bad2_valid_percent": 10.833513480127236,
+        "correct_within_2px": 115492,
+        "sum_absolute_error_px": 247434.63514566422
+      },
+      "mean_matching_seconds": 1.2517164499997762
+    },
+    {
+      "window_size": 9,
+      "raw": {
+        "eligible_pixels": 157007,
+        "valid_pixels": 157007,
+        "coverage_percent": 100.0,
+        "mae_px": 2.838401864103382,
+        "bad2_all_percent": 15.57573866133357,
+        "bad2_valid_percent": 15.57573866133357,
+        "correct_within_2px": 132552,
+        "sum_absolute_error_px": 445648.96147727966
+      },
+      "filtered": {
+        "eligible_pixels": 157007,
+        "valid_pixels": 139518,
+        "coverage_percent": 88.86100619717593,
+        "mae_px": 1.5066042198948422,
+        "bad2_all_percent": 19.055838274726604,
+        "bad2_valid_percent": 8.909244685273585,
+        "correct_within_2px": 127088,
+        "sum_absolute_error_px": 210198.4075512886
+      },
+      "mean_matching_seconds": 0.9081319499998699
+    },
+    {
+      "window_size": 15,
+      "raw": {
+        "eligible_pixels": 157007,
+        "valid_pixels": 157007,
+        "coverage_percent": 100.0,
+        "mae_px": 2.336245558367211,
+        "bad2_all_percent": 16.12666951155044,
+        "bad2_valid_percent": 16.12666951155044,
+        "correct_within_2px": 131687,
+        "sum_absolute_error_px": 366806.90638256073
+      },
+      "filtered": {
+        "eligible_pixels": 157007,
+        "valid_pixels": 145182,
+        "coverage_percent": 92.46848866611043,
+        "mae_px": 1.4660552627589594,
+        "bad2_all_percent": 18.301094855643377,
+        "bad2_valid_percent": 11.646760617707429,
+        "correct_within_2px": 128273,
+        "sum_absolute_error_px": 212844.83515787125
+      },
+      "mean_matching_seconds": 0.8536416499998722
+    }
+  ],
+  "chosen_window": 9,
+  "selection_rule": "Lowest unfiltered Bad-2 over the two selection pairs, pooled by eligible pixels."
+}
