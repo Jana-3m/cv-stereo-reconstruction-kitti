@@ -1,0 +1,2556 @@
+{
+  "id": "kitti",
+  "title": "KITTI odometry 00 \u00b7 19.7-second street and turn",
+  "status": "complete",
+  "frames": [
+    {
+      "index": 0,
+      "source_frame": 0,
+      "images": {
+        "left": "../../data/kitti/left/000000.png",
+        "right": "../../data/kitti/right/000000.png",
+        "raw_disparity": "kitti/frames/000000/raw_disparity.png",
+        "disparity": "kitti/frames/000000/disparity.png",
+        "depth": "kitti/frames/000000/depth.png",
+        "consistency": "kitti/frames/000000/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000000/disparity.npy",
+      "left_gray_npy": "kitti/frames/000000/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000000/right_gray.npy",
+      "metrics": {
+        "frame_index": 0,
+        "source_frame": 0,
+        "window_size": 9,
+        "matching_seconds": 1.6546663000008266,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114092,
+        "consistency_retained_pixels": 92762,
+        "map_input_points": 9667
+      }
+    },
+    {
+      "index": 1,
+      "source_frame": 2,
+      "images": {
+        "left": "../../data/kitti/left/000001.png",
+        "right": "../../data/kitti/right/000001.png",
+        "raw_disparity": "kitti/frames/000001/raw_disparity.png",
+        "disparity": "kitti/frames/000001/disparity.png",
+        "depth": "kitti/frames/000001/depth.png",
+        "consistency": "kitti/frames/000001/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000001/disparity.npy",
+      "left_gray_npy": "kitti/frames/000001/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000001/right_gray.npy",
+      "metrics": {
+        "frame_index": 1,
+        "source_frame": 2,
+        "window_size": 9,
+        "matching_seconds": 1.3487370000002556,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113619,
+        "consistency_retained_pixels": 92934,
+        "map_input_points": 9741
+      }
+    },
+    {
+      "index": 2,
+      "source_frame": 4,
+      "images": {
+        "left": "../../data/kitti/left/000002.png",
+        "right": "../../data/kitti/right/000002.png",
+        "raw_disparity": "kitti/frames/000002/raw_disparity.png",
+        "disparity": "kitti/frames/000002/disparity.png",
+        "depth": "kitti/frames/000002/depth.png",
+        "consistency": "kitti/frames/000002/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000002/disparity.npy",
+      "left_gray_npy": "kitti/frames/000002/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000002/right_gray.npy",
+      "metrics": {
+        "frame_index": 2,
+        "source_frame": 4,
+        "window_size": 9,
+        "matching_seconds": 1.2905868000016198,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113472,
+        "consistency_retained_pixels": 91300,
+        "map_input_points": 9598
+      }
+    },
+    {
+      "index": 3,
+      "source_frame": 6,
+      "images": {
+        "left": "../../data/kitti/left/000003.png",
+        "right": "../../data/kitti/right/000003.png",
+        "raw_disparity": "kitti/frames/000003/raw_disparity.png",
+        "disparity": "kitti/frames/000003/disparity.png",
+        "depth": "kitti/frames/000003/depth.png",
+        "consistency": "kitti/frames/000003/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000003/disparity.npy",
+      "left_gray_npy": "kitti/frames/000003/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000003/right_gray.npy",
+      "metrics": {
+        "frame_index": 3,
+        "source_frame": 6,
+        "window_size": 9,
+        "matching_seconds": 1.2372007000012673,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112841,
+        "consistency_retained_pixels": 89214,
+        "map_input_points": 9357
+      }
+    },
+    {
+      "index": 4,
+      "source_frame": 8,
+      "images": {
+        "left": "../../data/kitti/left/000004.png",
+        "right": "../../data/kitti/right/000004.png",
+        "raw_disparity": "kitti/frames/000004/raw_disparity.png",
+        "disparity": "kitti/frames/000004/disparity.png",
+        "depth": "kitti/frames/000004/depth.png",
+        "consistency": "kitti/frames/000004/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000004/disparity.npy",
+      "left_gray_npy": "kitti/frames/000004/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000004/right_gray.npy",
+      "metrics": {
+        "frame_index": 4,
+        "source_frame": 8,
+        "window_size": 9,
+        "matching_seconds": 1.2836359000029915,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111749,
+        "consistency_retained_pixels": 89507,
+        "map_input_points": 9305
+      }
+    },
+    {
+      "index": 5,
+      "source_frame": 10,
+      "images": {
+        "left": "../../data/kitti/left/000005.png",
+        "right": "../../data/kitti/right/000005.png",
+        "raw_disparity": "kitti/frames/000005/raw_disparity.png",
+        "disparity": "kitti/frames/000005/disparity.png",
+        "depth": "kitti/frames/000005/depth.png",
+        "consistency": "kitti/frames/000005/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000005/disparity.npy",
+      "left_gray_npy": "kitti/frames/000005/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000005/right_gray.npy",
+      "metrics": {
+        "frame_index": 5,
+        "source_frame": 10,
+        "window_size": 9,
+        "matching_seconds": 1.3533803999998781,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110963,
+        "consistency_retained_pixels": 91059,
+        "map_input_points": 9486
+      }
+    },
+    {
+      "index": 6,
+      "source_frame": 12,
+      "images": {
+        "left": "../../data/kitti/left/000006.png",
+        "right": "../../data/kitti/right/000006.png",
+        "raw_disparity": "kitti/frames/000006/raw_disparity.png",
+        "disparity": "kitti/frames/000006/disparity.png",
+        "depth": "kitti/frames/000006/depth.png",
+        "consistency": "kitti/frames/000006/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000006/disparity.npy",
+      "left_gray_npy": "kitti/frames/000006/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000006/right_gray.npy",
+      "metrics": {
+        "frame_index": 6,
+        "source_frame": 12,
+        "window_size": 9,
+        "matching_seconds": 1.288617999998678,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110313,
+        "consistency_retained_pixels": 91329,
+        "map_input_points": 9490
+      }
+    },
+    {
+      "index": 7,
+      "source_frame": 14,
+      "images": {
+        "left": "../../data/kitti/left/000007.png",
+        "right": "../../data/kitti/right/000007.png",
+        "raw_disparity": "kitti/frames/000007/raw_disparity.png",
+        "disparity": "kitti/frames/000007/disparity.png",
+        "depth": "kitti/frames/000007/depth.png",
+        "consistency": "kitti/frames/000007/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000007/disparity.npy",
+      "left_gray_npy": "kitti/frames/000007/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000007/right_gray.npy",
+      "metrics": {
+        "frame_index": 7,
+        "source_frame": 14,
+        "window_size": 9,
+        "matching_seconds": 1.2961293000007572,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 109840,
+        "consistency_retained_pixels": 91384,
+        "map_input_points": 9505
+      }
+    },
+    {
+      "index": 8,
+      "source_frame": 16,
+      "images": {
+        "left": "../../data/kitti/left/000008.png",
+        "right": "../../data/kitti/right/000008.png",
+        "raw_disparity": "kitti/frames/000008/raw_disparity.png",
+        "disparity": "kitti/frames/000008/disparity.png",
+        "depth": "kitti/frames/000008/depth.png",
+        "consistency": "kitti/frames/000008/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000008/disparity.npy",
+      "left_gray_npy": "kitti/frames/000008/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000008/right_gray.npy",
+      "metrics": {
+        "frame_index": 8,
+        "source_frame": 16,
+        "window_size": 9,
+        "matching_seconds": 1.2470868000018527,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 107799,
+        "consistency_retained_pixels": 89126,
+        "map_input_points": 9184
+      }
+    },
+    {
+      "index": 9,
+      "source_frame": 18,
+      "images": {
+        "left": "../../data/kitti/left/000009.png",
+        "right": "../../data/kitti/right/000009.png",
+        "raw_disparity": "kitti/frames/000009/raw_disparity.png",
+        "disparity": "kitti/frames/000009/disparity.png",
+        "depth": "kitti/frames/000009/depth.png",
+        "consistency": "kitti/frames/000009/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000009/disparity.npy",
+      "left_gray_npy": "kitti/frames/000009/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000009/right_gray.npy",
+      "metrics": {
+        "frame_index": 9,
+        "source_frame": 18,
+        "window_size": 9,
+        "matching_seconds": 1.3000738000009733,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111388,
+        "consistency_retained_pixels": 90546,
+        "map_input_points": 9329
+      }
+    },
+    {
+      "index": 10,
+      "source_frame": 20,
+      "images": {
+        "left": "../../data/kitti/left/000010.png",
+        "right": "../../data/kitti/right/000010.png",
+        "raw_disparity": "kitti/frames/000010/raw_disparity.png",
+        "disparity": "kitti/frames/000010/disparity.png",
+        "depth": "kitti/frames/000010/depth.png",
+        "consistency": "kitti/frames/000010/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000010/disparity.npy",
+      "left_gray_npy": "kitti/frames/000010/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000010/right_gray.npy",
+      "metrics": {
+        "frame_index": 10,
+        "source_frame": 20,
+        "window_size": 9,
+        "matching_seconds": 1.325738800002,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114840,
+        "consistency_retained_pixels": 91185,
+        "map_input_points": 9386
+      }
+    },
+    {
+      "index": 11,
+      "source_frame": 22,
+      "images": {
+        "left": "../../data/kitti/left/000011.png",
+        "right": "../../data/kitti/right/000011.png",
+        "raw_disparity": "kitti/frames/000011/raw_disparity.png",
+        "disparity": "kitti/frames/000011/disparity.png",
+        "depth": "kitti/frames/000011/depth.png",
+        "consistency": "kitti/frames/000011/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000011/disparity.npy",
+      "left_gray_npy": "kitti/frames/000011/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000011/right_gray.npy",
+      "metrics": {
+        "frame_index": 11,
+        "source_frame": 22,
+        "window_size": 9,
+        "matching_seconds": 1.3287215999989712,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 116164,
+        "consistency_retained_pixels": 91684,
+        "map_input_points": 9393
+      }
+    },
+    {
+      "index": 12,
+      "source_frame": 24,
+      "images": {
+        "left": "../../data/kitti/left/000012.png",
+        "right": "../../data/kitti/right/000012.png",
+        "raw_disparity": "kitti/frames/000012/raw_disparity.png",
+        "disparity": "kitti/frames/000012/disparity.png",
+        "depth": "kitti/frames/000012/depth.png",
+        "consistency": "kitti/frames/000012/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000012/disparity.npy",
+      "left_gray_npy": "kitti/frames/000012/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000012/right_gray.npy",
+      "metrics": {
+        "frame_index": 12,
+        "source_frame": 24,
+        "window_size": 9,
+        "matching_seconds": 1.4738051000022097,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 115715,
+        "consistency_retained_pixels": 89321,
+        "map_input_points": 9106
+      }
+    },
+    {
+      "index": 13,
+      "source_frame": 26,
+      "images": {
+        "left": "../../data/kitti/left/000013.png",
+        "right": "../../data/kitti/right/000013.png",
+        "raw_disparity": "kitti/frames/000013/raw_disparity.png",
+        "disparity": "kitti/frames/000013/disparity.png",
+        "depth": "kitti/frames/000013/depth.png",
+        "consistency": "kitti/frames/000013/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000013/disparity.npy",
+      "left_gray_npy": "kitti/frames/000013/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000013/right_gray.npy",
+      "metrics": {
+        "frame_index": 13,
+        "source_frame": 26,
+        "window_size": 9,
+        "matching_seconds": 1.3854444999997213,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114346,
+        "consistency_retained_pixels": 90337,
+        "map_input_points": 9251
+      }
+    },
+    {
+      "index": 14,
+      "source_frame": 28,
+      "images": {
+        "left": "../../data/kitti/left/000014.png",
+        "right": "../../data/kitti/right/000014.png",
+        "raw_disparity": "kitti/frames/000014/raw_disparity.png",
+        "disparity": "kitti/frames/000014/disparity.png",
+        "depth": "kitti/frames/000014/depth.png",
+        "consistency": "kitti/frames/000014/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000014/disparity.npy",
+      "left_gray_npy": "kitti/frames/000014/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000014/right_gray.npy",
+      "metrics": {
+        "frame_index": 14,
+        "source_frame": 28,
+        "window_size": 9,
+        "matching_seconds": 1.2896599000014248,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114860,
+        "consistency_retained_pixels": 91114,
+        "map_input_points": 9298
+      }
+    },
+    {
+      "index": 15,
+      "source_frame": 30,
+      "images": {
+        "left": "../../data/kitti/left/000015.png",
+        "right": "../../data/kitti/right/000015.png",
+        "raw_disparity": "kitti/frames/000015/raw_disparity.png",
+        "disparity": "kitti/frames/000015/disparity.png",
+        "depth": "kitti/frames/000015/depth.png",
+        "consistency": "kitti/frames/000015/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000015/disparity.npy",
+      "left_gray_npy": "kitti/frames/000015/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000015/right_gray.npy",
+      "metrics": {
+        "frame_index": 15,
+        "source_frame": 30,
+        "window_size": 9,
+        "matching_seconds": 1.2957122000007075,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113784,
+        "consistency_retained_pixels": 92142,
+        "map_input_points": 9394
+      }
+    },
+    {
+      "index": 16,
+      "source_frame": 32,
+      "images": {
+        "left": "../../data/kitti/left/000016.png",
+        "right": "../../data/kitti/right/000016.png",
+        "raw_disparity": "kitti/frames/000016/raw_disparity.png",
+        "disparity": "kitti/frames/000016/disparity.png",
+        "depth": "kitti/frames/000016/depth.png",
+        "consistency": "kitti/frames/000016/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000016/disparity.npy",
+      "left_gray_npy": "kitti/frames/000016/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000016/right_gray.npy",
+      "metrics": {
+        "frame_index": 16,
+        "source_frame": 32,
+        "window_size": 9,
+        "matching_seconds": 1.291560900001059,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114379,
+        "consistency_retained_pixels": 91871,
+        "map_input_points": 9271
+      }
+    },
+    {
+      "index": 17,
+      "source_frame": 34,
+      "images": {
+        "left": "../../data/kitti/left/000017.png",
+        "right": "../../data/kitti/right/000017.png",
+        "raw_disparity": "kitti/frames/000017/raw_disparity.png",
+        "disparity": "kitti/frames/000017/disparity.png",
+        "depth": "kitti/frames/000017/depth.png",
+        "consistency": "kitti/frames/000017/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000017/disparity.npy",
+      "left_gray_npy": "kitti/frames/000017/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000017/right_gray.npy",
+      "metrics": {
+        "frame_index": 17,
+        "source_frame": 34,
+        "window_size": 9,
+        "matching_seconds": 1.252456300000631,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113803,
+        "consistency_retained_pixels": 90791,
+        "map_input_points": 9161
+      }
+    },
+    {
+      "index": 18,
+      "source_frame": 36,
+      "images": {
+        "left": "../../data/kitti/left/000018.png",
+        "right": "../../data/kitti/right/000018.png",
+        "raw_disparity": "kitti/frames/000018/raw_disparity.png",
+        "disparity": "kitti/frames/000018/disparity.png",
+        "depth": "kitti/frames/000018/depth.png",
+        "consistency": "kitti/frames/000018/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000018/disparity.npy",
+      "left_gray_npy": "kitti/frames/000018/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000018/right_gray.npy",
+      "metrics": {
+        "frame_index": 18,
+        "source_frame": 36,
+        "window_size": 9,
+        "matching_seconds": 1.2534054999996442,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112819,
+        "consistency_retained_pixels": 88726,
+        "map_input_points": 8976
+      }
+    },
+    {
+      "index": 19,
+      "source_frame": 38,
+      "images": {
+        "left": "../../data/kitti/left/000019.png",
+        "right": "../../data/kitti/right/000019.png",
+        "raw_disparity": "kitti/frames/000019/raw_disparity.png",
+        "disparity": "kitti/frames/000019/disparity.png",
+        "depth": "kitti/frames/000019/depth.png",
+        "consistency": "kitti/frames/000019/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000019/disparity.npy",
+      "left_gray_npy": "kitti/frames/000019/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000019/right_gray.npy",
+      "metrics": {
+        "frame_index": 19,
+        "source_frame": 38,
+        "window_size": 9,
+        "matching_seconds": 1.3114299000008032,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111841,
+        "consistency_retained_pixels": 87400,
+        "map_input_points": 8793
+      }
+    },
+    {
+      "index": 20,
+      "source_frame": 40,
+      "images": {
+        "left": "../../data/kitti/left/000020.png",
+        "right": "../../data/kitti/right/000020.png",
+        "raw_disparity": "kitti/frames/000020/raw_disparity.png",
+        "disparity": "kitti/frames/000020/disparity.png",
+        "depth": "kitti/frames/000020/depth.png",
+        "consistency": "kitti/frames/000020/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000020/disparity.npy",
+      "left_gray_npy": "kitti/frames/000020/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000020/right_gray.npy",
+      "metrics": {
+        "frame_index": 20,
+        "source_frame": 40,
+        "window_size": 9,
+        "matching_seconds": 1.2513402000004135,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110484,
+        "consistency_retained_pixels": 83989,
+        "map_input_points": 8321
+      }
+    },
+    {
+      "index": 21,
+      "source_frame": 42,
+      "images": {
+        "left": "../../data/kitti/left/000021.png",
+        "right": "../../data/kitti/right/000021.png",
+        "raw_disparity": "kitti/frames/000021/raw_disparity.png",
+        "disparity": "kitti/frames/000021/disparity.png",
+        "depth": "kitti/frames/000021/depth.png",
+        "consistency": "kitti/frames/000021/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000021/disparity.npy",
+      "left_gray_npy": "kitti/frames/000021/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000021/right_gray.npy",
+      "metrics": {
+        "frame_index": 21,
+        "source_frame": 42,
+        "window_size": 9,
+        "matching_seconds": 1.236491900002875,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 109554,
+        "consistency_retained_pixels": 82770,
+        "map_input_points": 8306
+      }
+    },
+    {
+      "index": 22,
+      "source_frame": 44,
+      "images": {
+        "left": "../../data/kitti/left/000022.png",
+        "right": "../../data/kitti/right/000022.png",
+        "raw_disparity": "kitti/frames/000022/raw_disparity.png",
+        "disparity": "kitti/frames/000022/disparity.png",
+        "depth": "kitti/frames/000022/depth.png",
+        "consistency": "kitti/frames/000022/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000022/disparity.npy",
+      "left_gray_npy": "kitti/frames/000022/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000022/right_gray.npy",
+      "metrics": {
+        "frame_index": 22,
+        "source_frame": 44,
+        "window_size": 9,
+        "matching_seconds": 1.211863500000618,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 108002,
+        "consistency_retained_pixels": 85636,
+        "map_input_points": 8551
+      }
+    },
+    {
+      "index": 23,
+      "source_frame": 46,
+      "images": {
+        "left": "../../data/kitti/left/000023.png",
+        "right": "../../data/kitti/right/000023.png",
+        "raw_disparity": "kitti/frames/000023/raw_disparity.png",
+        "disparity": "kitti/frames/000023/disparity.png",
+        "depth": "kitti/frames/000023/depth.png",
+        "consistency": "kitti/frames/000023/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000023/disparity.npy",
+      "left_gray_npy": "kitti/frames/000023/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000023/right_gray.npy",
+      "metrics": {
+        "frame_index": 23,
+        "source_frame": 46,
+        "window_size": 9,
+        "matching_seconds": 1.2225854999996955,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110334,
+        "consistency_retained_pixels": 94611,
+        "map_input_points": 9592
+      }
+    },
+    {
+      "index": 24,
+      "source_frame": 48,
+      "images": {
+        "left": "../../data/kitti/left/000024.png",
+        "right": "../../data/kitti/right/000024.png",
+        "raw_disparity": "kitti/frames/000024/raw_disparity.png",
+        "disparity": "kitti/frames/000024/disparity.png",
+        "depth": "kitti/frames/000024/depth.png",
+        "consistency": "kitti/frames/000024/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000024/disparity.npy",
+      "left_gray_npy": "kitti/frames/000024/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000024/right_gray.npy",
+      "metrics": {
+        "frame_index": 24,
+        "source_frame": 48,
+        "window_size": 9,
+        "matching_seconds": 1.2577356999972835,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113881,
+        "consistency_retained_pixels": 96681,
+        "map_input_points": 9735
+      }
+    },
+    {
+      "index": 25,
+      "source_frame": 50,
+      "images": {
+        "left": "../../data/kitti/left/000025.png",
+        "right": "../../data/kitti/right/000025.png",
+        "raw_disparity": "kitti/frames/000025/raw_disparity.png",
+        "disparity": "kitti/frames/000025/disparity.png",
+        "depth": "kitti/frames/000025/depth.png",
+        "consistency": "kitti/frames/000025/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000025/disparity.npy",
+      "left_gray_npy": "kitti/frames/000025/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000025/right_gray.npy",
+      "metrics": {
+        "frame_index": 25,
+        "source_frame": 50,
+        "window_size": 9,
+        "matching_seconds": 1.243400200000906,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112894,
+        "consistency_retained_pixels": 94950,
+        "map_input_points": 9478
+      }
+    },
+    {
+      "index": 26,
+      "source_frame": 52,
+      "images": {
+        "left": "../../data/kitti/left/000026.png",
+        "right": "../../data/kitti/right/000026.png",
+        "raw_disparity": "kitti/frames/000026/raw_disparity.png",
+        "disparity": "kitti/frames/000026/disparity.png",
+        "depth": "kitti/frames/000026/depth.png",
+        "consistency": "kitti/frames/000026/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000026/disparity.npy",
+      "left_gray_npy": "kitti/frames/000026/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000026/right_gray.npy",
+      "metrics": {
+        "frame_index": 26,
+        "source_frame": 52,
+        "window_size": 9,
+        "matching_seconds": 1.2522824999978184,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114015,
+        "consistency_retained_pixels": 94915,
+        "map_input_points": 9444
+      }
+    },
+    {
+      "index": 27,
+      "source_frame": 54,
+      "images": {
+        "left": "../../data/kitti/left/000027.png",
+        "right": "../../data/kitti/right/000027.png",
+        "raw_disparity": "kitti/frames/000027/raw_disparity.png",
+        "disparity": "kitti/frames/000027/disparity.png",
+        "depth": "kitti/frames/000027/depth.png",
+        "consistency": "kitti/frames/000027/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000027/disparity.npy",
+      "left_gray_npy": "kitti/frames/000027/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000027/right_gray.npy",
+      "metrics": {
+        "frame_index": 27,
+        "source_frame": 54,
+        "window_size": 9,
+        "matching_seconds": 1.2336833000008482,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112559,
+        "consistency_retained_pixels": 95069,
+        "map_input_points": 9366
+      }
+    },
+    {
+      "index": 28,
+      "source_frame": 56,
+      "images": {
+        "left": "../../data/kitti/left/000028.png",
+        "right": "../../data/kitti/right/000028.png",
+        "raw_disparity": "kitti/frames/000028/raw_disparity.png",
+        "disparity": "kitti/frames/000028/disparity.png",
+        "depth": "kitti/frames/000028/depth.png",
+        "consistency": "kitti/frames/000028/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000028/disparity.npy",
+      "left_gray_npy": "kitti/frames/000028/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000028/right_gray.npy",
+      "metrics": {
+        "frame_index": 28,
+        "source_frame": 56,
+        "window_size": 9,
+        "matching_seconds": 1.2547520000007353,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 115548,
+        "consistency_retained_pixels": 96056,
+        "map_input_points": 9396
+      }
+    },
+    {
+      "index": 29,
+      "source_frame": 58,
+      "images": {
+        "left": "../../data/kitti/left/000029.png",
+        "right": "../../data/kitti/right/000029.png",
+        "raw_disparity": "kitti/frames/000029/raw_disparity.png",
+        "disparity": "kitti/frames/000029/disparity.png",
+        "depth": "kitti/frames/000029/depth.png",
+        "consistency": "kitti/frames/000029/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000029/disparity.npy",
+      "left_gray_npy": "kitti/frames/000029/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000029/right_gray.npy",
+      "metrics": {
+        "frame_index": 29,
+        "source_frame": 58,
+        "window_size": 9,
+        "matching_seconds": 1.2724068999996234,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 115768,
+        "consistency_retained_pixels": 96345,
+        "map_input_points": 9458
+      }
+    },
+    {
+      "index": 30,
+      "source_frame": 60,
+      "images": {
+        "left": "../../data/kitti/left/000030.png",
+        "right": "../../data/kitti/right/000030.png",
+        "raw_disparity": "kitti/frames/000030/raw_disparity.png",
+        "disparity": "kitti/frames/000030/disparity.png",
+        "depth": "kitti/frames/000030/depth.png",
+        "consistency": "kitti/frames/000030/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000030/disparity.npy",
+      "left_gray_npy": "kitti/frames/000030/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000030/right_gray.npy",
+      "metrics": {
+        "frame_index": 30,
+        "source_frame": 60,
+        "window_size": 9,
+        "matching_seconds": 1.252242099999421,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114836,
+        "consistency_retained_pixels": 93702,
+        "map_input_points": 9226
+      }
+    },
+    {
+      "index": 31,
+      "source_frame": 62,
+      "images": {
+        "left": "../../data/kitti/left/000031.png",
+        "right": "../../data/kitti/right/000031.png",
+        "raw_disparity": "kitti/frames/000031/raw_disparity.png",
+        "disparity": "kitti/frames/000031/disparity.png",
+        "depth": "kitti/frames/000031/depth.png",
+        "consistency": "kitti/frames/000031/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000031/disparity.npy",
+      "left_gray_npy": "kitti/frames/000031/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000031/right_gray.npy",
+      "metrics": {
+        "frame_index": 31,
+        "source_frame": 62,
+        "window_size": 9,
+        "matching_seconds": 1.3442891000013333,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114661,
+        "consistency_retained_pixels": 95101,
+        "map_input_points": 9387
+      }
+    },
+    {
+      "index": 32,
+      "source_frame": 64,
+      "images": {
+        "left": "../../data/kitti/left/000032.png",
+        "right": "../../data/kitti/right/000032.png",
+        "raw_disparity": "kitti/frames/000032/raw_disparity.png",
+        "disparity": "kitti/frames/000032/disparity.png",
+        "depth": "kitti/frames/000032/depth.png",
+        "consistency": "kitti/frames/000032/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000032/disparity.npy",
+      "left_gray_npy": "kitti/frames/000032/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000032/right_gray.npy",
+      "metrics": {
+        "frame_index": 32,
+        "source_frame": 64,
+        "window_size": 9,
+        "matching_seconds": 1.245024799998646,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114714,
+        "consistency_retained_pixels": 94911,
+        "map_input_points": 9397
+      }
+    },
+    {
+      "index": 33,
+      "source_frame": 66,
+      "images": {
+        "left": "../../data/kitti/left/000033.png",
+        "right": "../../data/kitti/right/000033.png",
+        "raw_disparity": "kitti/frames/000033/raw_disparity.png",
+        "disparity": "kitti/frames/000033/disparity.png",
+        "depth": "kitti/frames/000033/depth.png",
+        "consistency": "kitti/frames/000033/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000033/disparity.npy",
+      "left_gray_npy": "kitti/frames/000033/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000033/right_gray.npy",
+      "metrics": {
+        "frame_index": 33,
+        "source_frame": 66,
+        "window_size": 9,
+        "matching_seconds": 1.27571529999841,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114668,
+        "consistency_retained_pixels": 93675,
+        "map_input_points": 9314
+      }
+    },
+    {
+      "index": 34,
+      "source_frame": 68,
+      "images": {
+        "left": "../../data/kitti/left/000034.png",
+        "right": "../../data/kitti/right/000034.png",
+        "raw_disparity": "kitti/frames/000034/raw_disparity.png",
+        "disparity": "kitti/frames/000034/disparity.png",
+        "depth": "kitti/frames/000034/depth.png",
+        "consistency": "kitti/frames/000034/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000034/disparity.npy",
+      "left_gray_npy": "kitti/frames/000034/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000034/right_gray.npy",
+      "metrics": {
+        "frame_index": 34,
+        "source_frame": 68,
+        "window_size": 9,
+        "matching_seconds": 1.198195900000428,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114647,
+        "consistency_retained_pixels": 92235,
+        "map_input_points": 9265
+      }
+    },
+    {
+      "index": 35,
+      "source_frame": 70,
+      "images": {
+        "left": "../../data/kitti/left/000035.png",
+        "right": "../../data/kitti/right/000035.png",
+        "raw_disparity": "kitti/frames/000035/raw_disparity.png",
+        "disparity": "kitti/frames/000035/disparity.png",
+        "depth": "kitti/frames/000035/depth.png",
+        "consistency": "kitti/frames/000035/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000035/disparity.npy",
+      "left_gray_npy": "kitti/frames/000035/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000035/right_gray.npy",
+      "metrics": {
+        "frame_index": 35,
+        "source_frame": 70,
+        "window_size": 9,
+        "matching_seconds": 1.219268299999385,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114607,
+        "consistency_retained_pixels": 90937,
+        "map_input_points": 9144
+      }
+    },
+    {
+      "index": 36,
+      "source_frame": 72,
+      "images": {
+        "left": "../../data/kitti/left/000036.png",
+        "right": "../../data/kitti/right/000036.png",
+        "raw_disparity": "kitti/frames/000036/raw_disparity.png",
+        "disparity": "kitti/frames/000036/disparity.png",
+        "depth": "kitti/frames/000036/depth.png",
+        "consistency": "kitti/frames/000036/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000036/disparity.npy",
+      "left_gray_npy": "kitti/frames/000036/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000036/right_gray.npy",
+      "metrics": {
+        "frame_index": 36,
+        "source_frame": 72,
+        "window_size": 9,
+        "matching_seconds": 1.2489952000032645,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114428,
+        "consistency_retained_pixels": 89770,
+        "map_input_points": 8949
+      }
+    },
+    {
+      "index": 37,
+      "source_frame": 74,
+      "images": {
+        "left": "../../data/kitti/left/000037.png",
+        "right": "../../data/kitti/right/000037.png",
+        "raw_disparity": "kitti/frames/000037/raw_disparity.png",
+        "disparity": "kitti/frames/000037/disparity.png",
+        "depth": "kitti/frames/000037/depth.png",
+        "consistency": "kitti/frames/000037/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000037/disparity.npy",
+      "left_gray_npy": "kitti/frames/000037/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000037/right_gray.npy",
+      "metrics": {
+        "frame_index": 37,
+        "source_frame": 74,
+        "window_size": 9,
+        "matching_seconds": 1.226952100001654,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114093,
+        "consistency_retained_pixels": 90370,
+        "map_input_points": 9085
+      }
+    },
+    {
+      "index": 38,
+      "source_frame": 76,
+      "images": {
+        "left": "../../data/kitti/left/000038.png",
+        "right": "../../data/kitti/right/000038.png",
+        "raw_disparity": "kitti/frames/000038/raw_disparity.png",
+        "disparity": "kitti/frames/000038/disparity.png",
+        "depth": "kitti/frames/000038/depth.png",
+        "consistency": "kitti/frames/000038/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000038/disparity.npy",
+      "left_gray_npy": "kitti/frames/000038/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000038/right_gray.npy",
+      "metrics": {
+        "frame_index": 38,
+        "source_frame": 76,
+        "window_size": 9,
+        "matching_seconds": 1.2028962000003958,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113008,
+        "consistency_retained_pixels": 88207,
+        "map_input_points": 8845
+      }
+    },
+    {
+      "index": 39,
+      "source_frame": 78,
+      "images": {
+        "left": "../../data/kitti/left/000039.png",
+        "right": "../../data/kitti/right/000039.png",
+        "raw_disparity": "kitti/frames/000039/raw_disparity.png",
+        "disparity": "kitti/frames/000039/disparity.png",
+        "depth": "kitti/frames/000039/depth.png",
+        "consistency": "kitti/frames/000039/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000039/disparity.npy",
+      "left_gray_npy": "kitti/frames/000039/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000039/right_gray.npy",
+      "metrics": {
+        "frame_index": 39,
+        "source_frame": 78,
+        "window_size": 9,
+        "matching_seconds": 1.228950699998677,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112015,
+        "consistency_retained_pixels": 88662,
+        "map_input_points": 8979
+      }
+    },
+    {
+      "index": 40,
+      "source_frame": 80,
+      "images": {
+        "left": "../../data/kitti/left/000040.png",
+        "right": "../../data/kitti/right/000040.png",
+        "raw_disparity": "kitti/frames/000040/raw_disparity.png",
+        "disparity": "kitti/frames/000040/disparity.png",
+        "depth": "kitti/frames/000040/depth.png",
+        "consistency": "kitti/frames/000040/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000040/disparity.npy",
+      "left_gray_npy": "kitti/frames/000040/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000040/right_gray.npy",
+      "metrics": {
+        "frame_index": 40,
+        "source_frame": 80,
+        "window_size": 9,
+        "matching_seconds": 1.2570226000025286,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111232,
+        "consistency_retained_pixels": 89448,
+        "map_input_points": 9012
+      }
+    },
+    {
+      "index": 41,
+      "source_frame": 82,
+      "images": {
+        "left": "../../data/kitti/left/000041.png",
+        "right": "../../data/kitti/right/000041.png",
+        "raw_disparity": "kitti/frames/000041/raw_disparity.png",
+        "disparity": "kitti/frames/000041/disparity.png",
+        "depth": "kitti/frames/000041/depth.png",
+        "consistency": "kitti/frames/000041/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000041/disparity.npy",
+      "left_gray_npy": "kitti/frames/000041/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000041/right_gray.npy",
+      "metrics": {
+        "frame_index": 41,
+        "source_frame": 82,
+        "window_size": 9,
+        "matching_seconds": 1.2357802000005904,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111043,
+        "consistency_retained_pixels": 91569,
+        "map_input_points": 9250
+      }
+    },
+    {
+      "index": 42,
+      "source_frame": 84,
+      "images": {
+        "left": "../../data/kitti/left/000042.png",
+        "right": "../../data/kitti/right/000042.png",
+        "raw_disparity": "kitti/frames/000042/raw_disparity.png",
+        "disparity": "kitti/frames/000042/disparity.png",
+        "depth": "kitti/frames/000042/depth.png",
+        "consistency": "kitti/frames/000042/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000042/disparity.npy",
+      "left_gray_npy": "kitti/frames/000042/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000042/right_gray.npy",
+      "metrics": {
+        "frame_index": 42,
+        "source_frame": 84,
+        "window_size": 9,
+        "matching_seconds": 1.267318800000794,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110401,
+        "consistency_retained_pixels": 92703,
+        "map_input_points": 9447
+      }
+    },
+    {
+      "index": 43,
+      "source_frame": 86,
+      "images": {
+        "left": "../../data/kitti/left/000043.png",
+        "right": "../../data/kitti/right/000043.png",
+        "raw_disparity": "kitti/frames/000043/raw_disparity.png",
+        "disparity": "kitti/frames/000043/disparity.png",
+        "depth": "kitti/frames/000043/depth.png",
+        "consistency": "kitti/frames/000043/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000043/disparity.npy",
+      "left_gray_npy": "kitti/frames/000043/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000043/right_gray.npy",
+      "metrics": {
+        "frame_index": 43,
+        "source_frame": 86,
+        "window_size": 9,
+        "matching_seconds": 1.312714399999095,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110281,
+        "consistency_retained_pixels": 94717,
+        "map_input_points": 9715
+      }
+    },
+    {
+      "index": 44,
+      "source_frame": 88,
+      "images": {
+        "left": "../../data/kitti/left/000044.png",
+        "right": "../../data/kitti/right/000044.png",
+        "raw_disparity": "kitti/frames/000044/raw_disparity.png",
+        "disparity": "kitti/frames/000044/disparity.png",
+        "depth": "kitti/frames/000044/depth.png",
+        "consistency": "kitti/frames/000044/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000044/disparity.npy",
+      "left_gray_npy": "kitti/frames/000044/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000044/right_gray.npy",
+      "metrics": {
+        "frame_index": 44,
+        "source_frame": 88,
+        "window_size": 9,
+        "matching_seconds": 1.3544206999977177,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111292,
+        "consistency_retained_pixels": 96364,
+        "map_input_points": 9853
+      }
+    },
+    {
+      "index": 45,
+      "source_frame": 90,
+      "images": {
+        "left": "../../data/kitti/left/000045.png",
+        "right": "../../data/kitti/right/000045.png",
+        "raw_disparity": "kitti/frames/000045/raw_disparity.png",
+        "disparity": "kitti/frames/000045/disparity.png",
+        "depth": "kitti/frames/000045/depth.png",
+        "consistency": "kitti/frames/000045/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000045/disparity.npy",
+      "left_gray_npy": "kitti/frames/000045/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000045/right_gray.npy",
+      "metrics": {
+        "frame_index": 45,
+        "source_frame": 90,
+        "window_size": 9,
+        "matching_seconds": 1.223056999999244,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112723,
+        "consistency_retained_pixels": 98314,
+        "map_input_points": 10102
+      }
+    },
+    {
+      "index": 46,
+      "source_frame": 92,
+      "images": {
+        "left": "../../data/kitti/left/000046.png",
+        "right": "../../data/kitti/right/000046.png",
+        "raw_disparity": "kitti/frames/000046/raw_disparity.png",
+        "disparity": "kitti/frames/000046/disparity.png",
+        "depth": "kitti/frames/000046/depth.png",
+        "consistency": "kitti/frames/000046/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000046/disparity.npy",
+      "left_gray_npy": "kitti/frames/000046/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000046/right_gray.npy",
+      "metrics": {
+        "frame_index": 46,
+        "source_frame": 92,
+        "window_size": 9,
+        "matching_seconds": 1.3098124999996799,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113334,
+        "consistency_retained_pixels": 98865,
+        "map_input_points": 10228
+      }
+    },
+    {
+      "index": 47,
+      "source_frame": 94,
+      "images": {
+        "left": "../../data/kitti/left/000047.png",
+        "right": "../../data/kitti/right/000047.png",
+        "raw_disparity": "kitti/frames/000047/raw_disparity.png",
+        "disparity": "kitti/frames/000047/disparity.png",
+        "depth": "kitti/frames/000047/depth.png",
+        "consistency": "kitti/frames/000047/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000047/disparity.npy",
+      "left_gray_npy": "kitti/frames/000047/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000047/right_gray.npy",
+      "metrics": {
+        "frame_index": 47,
+        "source_frame": 94,
+        "window_size": 9,
+        "matching_seconds": 1.3031909999990603,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114653,
+        "consistency_retained_pixels": 99811,
+        "map_input_points": 10300
+      }
+    },
+    {
+      "index": 48,
+      "source_frame": 96,
+      "images": {
+        "left": "../../data/kitti/left/000048.png",
+        "right": "../../data/kitti/right/000048.png",
+        "raw_disparity": "kitti/frames/000048/raw_disparity.png",
+        "disparity": "kitti/frames/000048/disparity.png",
+        "depth": "kitti/frames/000048/depth.png",
+        "consistency": "kitti/frames/000048/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000048/disparity.npy",
+      "left_gray_npy": "kitti/frames/000048/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000048/right_gray.npy",
+      "metrics": {
+        "frame_index": 48,
+        "source_frame": 96,
+        "window_size": 9,
+        "matching_seconds": 1.3712913999988814,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114615,
+        "consistency_retained_pixels": 97936,
+        "map_input_points": 10019
+      }
+    },
+    {
+      "index": 49,
+      "source_frame": 98,
+      "images": {
+        "left": "../../data/kitti/left/000049.png",
+        "right": "../../data/kitti/right/000049.png",
+        "raw_disparity": "kitti/frames/000049/raw_disparity.png",
+        "disparity": "kitti/frames/000049/disparity.png",
+        "depth": "kitti/frames/000049/depth.png",
+        "consistency": "kitti/frames/000049/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000049/disparity.npy",
+      "left_gray_npy": "kitti/frames/000049/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000049/right_gray.npy",
+      "metrics": {
+        "frame_index": 49,
+        "source_frame": 98,
+        "window_size": 9,
+        "matching_seconds": 1.4121899999991,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 114059,
+        "consistency_retained_pixels": 98699,
+        "map_input_points": 10062
+      }
+    },
+    {
+      "index": 50,
+      "source_frame": 100,
+      "images": {
+        "left": "../../data/kitti/left/000050.png",
+        "right": "../../data/kitti/right/000050.png",
+        "raw_disparity": "kitti/frames/000050/raw_disparity.png",
+        "disparity": "kitti/frames/000050/disparity.png",
+        "depth": "kitti/frames/000050/depth.png",
+        "consistency": "kitti/frames/000050/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000050/disparity.npy",
+      "left_gray_npy": "kitti/frames/000050/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000050/right_gray.npy",
+      "metrics": {
+        "frame_index": 50,
+        "source_frame": 100,
+        "window_size": 9,
+        "matching_seconds": 1.4719508000016504,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113440,
+        "consistency_retained_pixels": 99641,
+        "map_input_points": 10162
+      }
+    },
+    {
+      "index": 51,
+      "source_frame": 102,
+      "images": {
+        "left": "../../data/kitti/left/000051.png",
+        "right": "../../data/kitti/right/000051.png",
+        "raw_disparity": "kitti/frames/000051/raw_disparity.png",
+        "disparity": "kitti/frames/000051/disparity.png",
+        "depth": "kitti/frames/000051/depth.png",
+        "consistency": "kitti/frames/000051/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000051/disparity.npy",
+      "left_gray_npy": "kitti/frames/000051/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000051/right_gray.npy",
+      "metrics": {
+        "frame_index": 51,
+        "source_frame": 102,
+        "window_size": 9,
+        "matching_seconds": 1.5650691000009829,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113500,
+        "consistency_retained_pixels": 100390,
+        "map_input_points": 10247
+      }
+    },
+    {
+      "index": 52,
+      "source_frame": 104,
+      "images": {
+        "left": "../../data/kitti/left/000052.png",
+        "right": "../../data/kitti/right/000052.png",
+        "raw_disparity": "kitti/frames/000052/raw_disparity.png",
+        "disparity": "kitti/frames/000052/disparity.png",
+        "depth": "kitti/frames/000052/depth.png",
+        "consistency": "kitti/frames/000052/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000052/disparity.npy",
+      "left_gray_npy": "kitti/frames/000052/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000052/right_gray.npy",
+      "metrics": {
+        "frame_index": 52,
+        "source_frame": 104,
+        "window_size": 9,
+        "matching_seconds": 1.5015808999996807,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113648,
+        "consistency_retained_pixels": 100769,
+        "map_input_points": 10224
+      }
+    },
+    {
+      "index": 53,
+      "source_frame": 106,
+      "images": {
+        "left": "../../data/kitti/left/000053.png",
+        "right": "../../data/kitti/right/000053.png",
+        "raw_disparity": "kitti/frames/000053/raw_disparity.png",
+        "disparity": "kitti/frames/000053/disparity.png",
+        "depth": "kitti/frames/000053/depth.png",
+        "consistency": "kitti/frames/000053/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000053/disparity.npy",
+      "left_gray_npy": "kitti/frames/000053/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000053/right_gray.npy",
+      "metrics": {
+        "frame_index": 53,
+        "source_frame": 106,
+        "window_size": 9,
+        "matching_seconds": 1.534403099998599,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113604,
+        "consistency_retained_pixels": 100016,
+        "map_input_points": 10499
+      }
+    },
+    {
+      "index": 54,
+      "source_frame": 108,
+      "images": {
+        "left": "../../data/kitti/left/000054.png",
+        "right": "../../data/kitti/right/000054.png",
+        "raw_disparity": "kitti/frames/000054/raw_disparity.png",
+        "disparity": "kitti/frames/000054/disparity.png",
+        "depth": "kitti/frames/000054/depth.png",
+        "consistency": "kitti/frames/000054/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000054/disparity.npy",
+      "left_gray_npy": "kitti/frames/000054/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000054/right_gray.npy",
+      "metrics": {
+        "frame_index": 54,
+        "source_frame": 108,
+        "window_size": 9,
+        "matching_seconds": 1.5125236999992921,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113436,
+        "consistency_retained_pixels": 98944,
+        "map_input_points": 10747
+      }
+    },
+    {
+      "index": 55,
+      "source_frame": 110,
+      "images": {
+        "left": "../../data/kitti/left/000055.png",
+        "right": "../../data/kitti/right/000055.png",
+        "raw_disparity": "kitti/frames/000055/raw_disparity.png",
+        "disparity": "kitti/frames/000055/disparity.png",
+        "depth": "kitti/frames/000055/depth.png",
+        "consistency": "kitti/frames/000055/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000055/disparity.npy",
+      "left_gray_npy": "kitti/frames/000055/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000055/right_gray.npy",
+      "metrics": {
+        "frame_index": 55,
+        "source_frame": 110,
+        "window_size": 9,
+        "matching_seconds": 1.399191200001951,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113294,
+        "consistency_retained_pixels": 98262,
+        "map_input_points": 10240
+      }
+    },
+    {
+      "index": 56,
+      "source_frame": 112,
+      "images": {
+        "left": "../../data/kitti/left/000056.png",
+        "right": "../../data/kitti/right/000056.png",
+        "raw_disparity": "kitti/frames/000056/raw_disparity.png",
+        "disparity": "kitti/frames/000056/disparity.png",
+        "depth": "kitti/frames/000056/depth.png",
+        "consistency": "kitti/frames/000056/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000056/disparity.npy",
+      "left_gray_npy": "kitti/frames/000056/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000056/right_gray.npy",
+      "metrics": {
+        "frame_index": 56,
+        "source_frame": 112,
+        "window_size": 9,
+        "matching_seconds": 1.3904780999982904,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112709,
+        "consistency_retained_pixels": 97188,
+        "map_input_points": 9663
+      }
+    },
+    {
+      "index": 57,
+      "source_frame": 114,
+      "images": {
+        "left": "../../data/kitti/left/000057.png",
+        "right": "../../data/kitti/right/000057.png",
+        "raw_disparity": "kitti/frames/000057/raw_disparity.png",
+        "disparity": "kitti/frames/000057/disparity.png",
+        "depth": "kitti/frames/000057/depth.png",
+        "consistency": "kitti/frames/000057/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000057/disparity.npy",
+      "left_gray_npy": "kitti/frames/000057/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000057/right_gray.npy",
+      "metrics": {
+        "frame_index": 57,
+        "source_frame": 114,
+        "window_size": 9,
+        "matching_seconds": 1.3249662999987777,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111835,
+        "consistency_retained_pixels": 93579,
+        "map_input_points": 9285
+      }
+    },
+    {
+      "index": 58,
+      "source_frame": 116,
+      "images": {
+        "left": "../../data/kitti/left/000058.png",
+        "right": "../../data/kitti/right/000058.png",
+        "raw_disparity": "kitti/frames/000058/raw_disparity.png",
+        "disparity": "kitti/frames/000058/disparity.png",
+        "depth": "kitti/frames/000058/depth.png",
+        "consistency": "kitti/frames/000058/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000058/disparity.npy",
+      "left_gray_npy": "kitti/frames/000058/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000058/right_gray.npy",
+      "metrics": {
+        "frame_index": 58,
+        "source_frame": 116,
+        "window_size": 9,
+        "matching_seconds": 1.340394599999854,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 109756,
+        "consistency_retained_pixels": 89074,
+        "map_input_points": 8851
+      }
+    },
+    {
+      "index": 59,
+      "source_frame": 118,
+      "images": {
+        "left": "../../data/kitti/left/000059.png",
+        "right": "../../data/kitti/right/000059.png",
+        "raw_disparity": "kitti/frames/000059/raw_disparity.png",
+        "disparity": "kitti/frames/000059/disparity.png",
+        "depth": "kitti/frames/000059/depth.png",
+        "consistency": "kitti/frames/000059/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000059/disparity.npy",
+      "left_gray_npy": "kitti/frames/000059/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000059/right_gray.npy",
+      "metrics": {
+        "frame_index": 59,
+        "source_frame": 118,
+        "window_size": 9,
+        "matching_seconds": 1.2944844999983616,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111487,
+        "consistency_retained_pixels": 88640,
+        "map_input_points": 8840
+      }
+    },
+    {
+      "index": 60,
+      "source_frame": 120,
+      "images": {
+        "left": "../../data/kitti/left/000060.png",
+        "right": "../../data/kitti/right/000060.png",
+        "raw_disparity": "kitti/frames/000060/raw_disparity.png",
+        "disparity": "kitti/frames/000060/disparity.png",
+        "depth": "kitti/frames/000060/depth.png",
+        "consistency": "kitti/frames/000060/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000060/disparity.npy",
+      "left_gray_npy": "kitti/frames/000060/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000060/right_gray.npy",
+      "metrics": {
+        "frame_index": 60,
+        "source_frame": 120,
+        "window_size": 9,
+        "matching_seconds": 1.3065266000012343,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110253,
+        "consistency_retained_pixels": 84747,
+        "map_input_points": 8462
+      }
+    },
+    {
+      "index": 61,
+      "source_frame": 122,
+      "images": {
+        "left": "../../data/kitti/left/000061.png",
+        "right": "../../data/kitti/right/000061.png",
+        "raw_disparity": "kitti/frames/000061/raw_disparity.png",
+        "disparity": "kitti/frames/000061/disparity.png",
+        "depth": "kitti/frames/000061/depth.png",
+        "consistency": "kitti/frames/000061/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000061/disparity.npy",
+      "left_gray_npy": "kitti/frames/000061/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000061/right_gray.npy",
+      "metrics": {
+        "frame_index": 61,
+        "source_frame": 122,
+        "window_size": 9,
+        "matching_seconds": 1.4215685000017402,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110025,
+        "consistency_retained_pixels": 83795,
+        "map_input_points": 8335
+      }
+    },
+    {
+      "index": 62,
+      "source_frame": 124,
+      "images": {
+        "left": "../../data/kitti/left/000062.png",
+        "right": "../../data/kitti/right/000062.png",
+        "raw_disparity": "kitti/frames/000062/raw_disparity.png",
+        "disparity": "kitti/frames/000062/disparity.png",
+        "depth": "kitti/frames/000062/depth.png",
+        "consistency": "kitti/frames/000062/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000062/disparity.npy",
+      "left_gray_npy": "kitti/frames/000062/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000062/right_gray.npy",
+      "metrics": {
+        "frame_index": 62,
+        "source_frame": 124,
+        "window_size": 9,
+        "matching_seconds": 1.3710050999980012,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112615,
+        "consistency_retained_pixels": 82429,
+        "map_input_points": 8182
+      }
+    },
+    {
+      "index": 63,
+      "source_frame": 126,
+      "images": {
+        "left": "../../data/kitti/left/000063.png",
+        "right": "../../data/kitti/right/000063.png",
+        "raw_disparity": "kitti/frames/000063/raw_disparity.png",
+        "disparity": "kitti/frames/000063/disparity.png",
+        "depth": "kitti/frames/000063/depth.png",
+        "consistency": "kitti/frames/000063/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000063/disparity.npy",
+      "left_gray_npy": "kitti/frames/000063/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000063/right_gray.npy",
+      "metrics": {
+        "frame_index": 63,
+        "source_frame": 126,
+        "window_size": 9,
+        "matching_seconds": 1.3600350999986404,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112720,
+        "consistency_retained_pixels": 80058,
+        "map_input_points": 7909
+      }
+    },
+    {
+      "index": 64,
+      "source_frame": 128,
+      "images": {
+        "left": "../../data/kitti/left/000064.png",
+        "right": "../../data/kitti/right/000064.png",
+        "raw_disparity": "kitti/frames/000064/raw_disparity.png",
+        "disparity": "kitti/frames/000064/disparity.png",
+        "depth": "kitti/frames/000064/depth.png",
+        "consistency": "kitti/frames/000064/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000064/disparity.npy",
+      "left_gray_npy": "kitti/frames/000064/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000064/right_gray.npy",
+      "metrics": {
+        "frame_index": 64,
+        "source_frame": 128,
+        "window_size": 9,
+        "matching_seconds": 1.425406300000759,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113124,
+        "consistency_retained_pixels": 80530,
+        "map_input_points": 7885
+      }
+    },
+    {
+      "index": 65,
+      "source_frame": 130,
+      "images": {
+        "left": "../../data/kitti/left/000065.png",
+        "right": "../../data/kitti/right/000065.png",
+        "raw_disparity": "kitti/frames/000065/raw_disparity.png",
+        "disparity": "kitti/frames/000065/disparity.png",
+        "depth": "kitti/frames/000065/depth.png",
+        "consistency": "kitti/frames/000065/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000065/disparity.npy",
+      "left_gray_npy": "kitti/frames/000065/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000065/right_gray.npy",
+      "metrics": {
+        "frame_index": 65,
+        "source_frame": 130,
+        "window_size": 9,
+        "matching_seconds": 1.410203499999625,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113807,
+        "consistency_retained_pixels": 81516,
+        "map_input_points": 8102
+      }
+    },
+    {
+      "index": 66,
+      "source_frame": 132,
+      "images": {
+        "left": "../../data/kitti/left/000066.png",
+        "right": "../../data/kitti/right/000066.png",
+        "raw_disparity": "kitti/frames/000066/raw_disparity.png",
+        "disparity": "kitti/frames/000066/disparity.png",
+        "depth": "kitti/frames/000066/depth.png",
+        "consistency": "kitti/frames/000066/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000066/disparity.npy",
+      "left_gray_npy": "kitti/frames/000066/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000066/right_gray.npy",
+      "metrics": {
+        "frame_index": 66,
+        "source_frame": 132,
+        "window_size": 9,
+        "matching_seconds": 1.3815259000002698,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113051,
+        "consistency_retained_pixels": 85805,
+        "map_input_points": 8512
+      }
+    },
+    {
+      "index": 67,
+      "source_frame": 134,
+      "images": {
+        "left": "../../data/kitti/left/000067.png",
+        "right": "../../data/kitti/right/000067.png",
+        "raw_disparity": "kitti/frames/000067/raw_disparity.png",
+        "disparity": "kitti/frames/000067/disparity.png",
+        "depth": "kitti/frames/000067/depth.png",
+        "consistency": "kitti/frames/000067/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000067/disparity.npy",
+      "left_gray_npy": "kitti/frames/000067/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000067/right_gray.npy",
+      "metrics": {
+        "frame_index": 67,
+        "source_frame": 134,
+        "window_size": 9,
+        "matching_seconds": 1.4497866999990947,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113770,
+        "consistency_retained_pixels": 84873,
+        "map_input_points": 8358
+      }
+    },
+    {
+      "index": 68,
+      "source_frame": 136,
+      "images": {
+        "left": "../../data/kitti/left/000068.png",
+        "right": "../../data/kitti/right/000068.png",
+        "raw_disparity": "kitti/frames/000068/raw_disparity.png",
+        "disparity": "kitti/frames/000068/disparity.png",
+        "depth": "kitti/frames/000068/depth.png",
+        "consistency": "kitti/frames/000068/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000068/disparity.npy",
+      "left_gray_npy": "kitti/frames/000068/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000068/right_gray.npy",
+      "metrics": {
+        "frame_index": 68,
+        "source_frame": 136,
+        "window_size": 9,
+        "matching_seconds": 1.5931537999967986,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113750,
+        "consistency_retained_pixels": 84381,
+        "map_input_points": 8289
+      }
+    },
+    {
+      "index": 69,
+      "source_frame": 138,
+      "images": {
+        "left": "../../data/kitti/left/000069.png",
+        "right": "../../data/kitti/right/000069.png",
+        "raw_disparity": "kitti/frames/000069/raw_disparity.png",
+        "disparity": "kitti/frames/000069/disparity.png",
+        "depth": "kitti/frames/000069/depth.png",
+        "consistency": "kitti/frames/000069/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000069/disparity.npy",
+      "left_gray_npy": "kitti/frames/000069/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000069/right_gray.npy",
+      "metrics": {
+        "frame_index": 69,
+        "source_frame": 138,
+        "window_size": 9,
+        "matching_seconds": 1.641651300000376,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113618,
+        "consistency_retained_pixels": 85573,
+        "map_input_points": 8471
+      }
+    },
+    {
+      "index": 70,
+      "source_frame": 140,
+      "images": {
+        "left": "../../data/kitti/left/000070.png",
+        "right": "../../data/kitti/right/000070.png",
+        "raw_disparity": "kitti/frames/000070/raw_disparity.png",
+        "disparity": "kitti/frames/000070/disparity.png",
+        "depth": "kitti/frames/000070/depth.png",
+        "consistency": "kitti/frames/000070/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000070/disparity.npy",
+      "left_gray_npy": "kitti/frames/000070/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000070/right_gray.npy",
+      "metrics": {
+        "frame_index": 70,
+        "source_frame": 140,
+        "window_size": 9,
+        "matching_seconds": 1.5541312999994261,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113605,
+        "consistency_retained_pixels": 85143,
+        "map_input_points": 8471
+      }
+    },
+    {
+      "index": 71,
+      "source_frame": 142,
+      "images": {
+        "left": "../../data/kitti/left/000071.png",
+        "right": "../../data/kitti/right/000071.png",
+        "raw_disparity": "kitti/frames/000071/raw_disparity.png",
+        "disparity": "kitti/frames/000071/disparity.png",
+        "depth": "kitti/frames/000071/depth.png",
+        "consistency": "kitti/frames/000071/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000071/disparity.npy",
+      "left_gray_npy": "kitti/frames/000071/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000071/right_gray.npy",
+      "metrics": {
+        "frame_index": 71,
+        "source_frame": 142,
+        "window_size": 9,
+        "matching_seconds": 1.5636752999998862,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113168,
+        "consistency_retained_pixels": 88725,
+        "map_input_points": 8742
+      }
+    },
+    {
+      "index": 72,
+      "source_frame": 144,
+      "images": {
+        "left": "../../data/kitti/left/000072.png",
+        "right": "../../data/kitti/right/000072.png",
+        "raw_disparity": "kitti/frames/000072/raw_disparity.png",
+        "disparity": "kitti/frames/000072/disparity.png",
+        "depth": "kitti/frames/000072/depth.png",
+        "consistency": "kitti/frames/000072/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000072/disparity.npy",
+      "left_gray_npy": "kitti/frames/000072/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000072/right_gray.npy",
+      "metrics": {
+        "frame_index": 72,
+        "source_frame": 144,
+        "window_size": 9,
+        "matching_seconds": 1.5994384000005084,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112014,
+        "consistency_retained_pixels": 91674,
+        "map_input_points": 9134
+      }
+    },
+    {
+      "index": 73,
+      "source_frame": 146,
+      "images": {
+        "left": "../../data/kitti/left/000073.png",
+        "right": "../../data/kitti/right/000073.png",
+        "raw_disparity": "kitti/frames/000073/raw_disparity.png",
+        "disparity": "kitti/frames/000073/disparity.png",
+        "depth": "kitti/frames/000073/depth.png",
+        "consistency": "kitti/frames/000073/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000073/disparity.npy",
+      "left_gray_npy": "kitti/frames/000073/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000073/right_gray.npy",
+      "metrics": {
+        "frame_index": 73,
+        "source_frame": 146,
+        "window_size": 9,
+        "matching_seconds": 1.5813367000009748,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112153,
+        "consistency_retained_pixels": 94264,
+        "map_input_points": 9387
+      }
+    },
+    {
+      "index": 74,
+      "source_frame": 148,
+      "images": {
+        "left": "../../data/kitti/left/000074.png",
+        "right": "../../data/kitti/right/000074.png",
+        "raw_disparity": "kitti/frames/000074/raw_disparity.png",
+        "disparity": "kitti/frames/000074/disparity.png",
+        "depth": "kitti/frames/000074/depth.png",
+        "consistency": "kitti/frames/000074/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000074/disparity.npy",
+      "left_gray_npy": "kitti/frames/000074/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000074/right_gray.npy",
+      "metrics": {
+        "frame_index": 74,
+        "source_frame": 148,
+        "window_size": 9,
+        "matching_seconds": 1.4159340999976848,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112759,
+        "consistency_retained_pixels": 95117,
+        "map_input_points": 9456
+      }
+    },
+    {
+      "index": 75,
+      "source_frame": 150,
+      "images": {
+        "left": "../../data/kitti/left/000075.png",
+        "right": "../../data/kitti/right/000075.png",
+        "raw_disparity": "kitti/frames/000075/raw_disparity.png",
+        "disparity": "kitti/frames/000075/disparity.png",
+        "depth": "kitti/frames/000075/depth.png",
+        "consistency": "kitti/frames/000075/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000075/disparity.npy",
+      "left_gray_npy": "kitti/frames/000075/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000075/right_gray.npy",
+      "metrics": {
+        "frame_index": 75,
+        "source_frame": 150,
+        "window_size": 9,
+        "matching_seconds": 1.4150774000008823,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110432,
+        "consistency_retained_pixels": 95212,
+        "map_input_points": 9397
+      }
+    },
+    {
+      "index": 76,
+      "source_frame": 152,
+      "images": {
+        "left": "../../data/kitti/left/000076.png",
+        "right": "../../data/kitti/right/000076.png",
+        "raw_disparity": "kitti/frames/000076/raw_disparity.png",
+        "disparity": "kitti/frames/000076/disparity.png",
+        "depth": "kitti/frames/000076/depth.png",
+        "consistency": "kitti/frames/000076/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000076/disparity.npy",
+      "left_gray_npy": "kitti/frames/000076/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000076/right_gray.npy",
+      "metrics": {
+        "frame_index": 76,
+        "source_frame": 152,
+        "window_size": 9,
+        "matching_seconds": 1.4638089000000036,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113181,
+        "consistency_retained_pixels": 94267,
+        "map_input_points": 9302
+      }
+    },
+    {
+      "index": 77,
+      "source_frame": 154,
+      "images": {
+        "left": "../../data/kitti/left/000077.png",
+        "right": "../../data/kitti/right/000077.png",
+        "raw_disparity": "kitti/frames/000077/raw_disparity.png",
+        "disparity": "kitti/frames/000077/disparity.png",
+        "depth": "kitti/frames/000077/depth.png",
+        "consistency": "kitti/frames/000077/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000077/disparity.npy",
+      "left_gray_npy": "kitti/frames/000077/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000077/right_gray.npy",
+      "metrics": {
+        "frame_index": 77,
+        "source_frame": 154,
+        "window_size": 9,
+        "matching_seconds": 1.2956066999977338,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112623,
+        "consistency_retained_pixels": 92999,
+        "map_input_points": 9205
+      }
+    },
+    {
+      "index": 78,
+      "source_frame": 156,
+      "images": {
+        "left": "../../data/kitti/left/000078.png",
+        "right": "../../data/kitti/right/000078.png",
+        "raw_disparity": "kitti/frames/000078/raw_disparity.png",
+        "disparity": "kitti/frames/000078/disparity.png",
+        "depth": "kitti/frames/000078/depth.png",
+        "consistency": "kitti/frames/000078/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000078/disparity.npy",
+      "left_gray_npy": "kitti/frames/000078/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000078/right_gray.npy",
+      "metrics": {
+        "frame_index": 78,
+        "source_frame": 156,
+        "window_size": 9,
+        "matching_seconds": 1.4547314999981609,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113208,
+        "consistency_retained_pixels": 95465,
+        "map_input_points": 9750
+      }
+    },
+    {
+      "index": 79,
+      "source_frame": 158,
+      "images": {
+        "left": "../../data/kitti/left/000079.png",
+        "right": "../../data/kitti/right/000079.png",
+        "raw_disparity": "kitti/frames/000079/raw_disparity.png",
+        "disparity": "kitti/frames/000079/disparity.png",
+        "depth": "kitti/frames/000079/depth.png",
+        "consistency": "kitti/frames/000079/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000079/disparity.npy",
+      "left_gray_npy": "kitti/frames/000079/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000079/right_gray.npy",
+      "metrics": {
+        "frame_index": 79,
+        "source_frame": 158,
+        "window_size": 9,
+        "matching_seconds": 1.513589400001365,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113369,
+        "consistency_retained_pixels": 94900,
+        "map_input_points": 9952
+      }
+    },
+    {
+      "index": 80,
+      "source_frame": 160,
+      "images": {
+        "left": "../../data/kitti/left/000080.png",
+        "right": "../../data/kitti/right/000080.png",
+        "raw_disparity": "kitti/frames/000080/raw_disparity.png",
+        "disparity": "kitti/frames/000080/disparity.png",
+        "depth": "kitti/frames/000080/depth.png",
+        "consistency": "kitti/frames/000080/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000080/disparity.npy",
+      "left_gray_npy": "kitti/frames/000080/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000080/right_gray.npy",
+      "metrics": {
+        "frame_index": 80,
+        "source_frame": 160,
+        "window_size": 9,
+        "matching_seconds": 1.5547509999996691,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113262,
+        "consistency_retained_pixels": 94160,
+        "map_input_points": 9974
+      }
+    },
+    {
+      "index": 81,
+      "source_frame": 162,
+      "images": {
+        "left": "../../data/kitti/left/000081.png",
+        "right": "../../data/kitti/right/000081.png",
+        "raw_disparity": "kitti/frames/000081/raw_disparity.png",
+        "disparity": "kitti/frames/000081/disparity.png",
+        "depth": "kitti/frames/000081/depth.png",
+        "consistency": "kitti/frames/000081/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000081/disparity.npy",
+      "left_gray_npy": "kitti/frames/000081/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000081/right_gray.npy",
+      "metrics": {
+        "frame_index": 81,
+        "source_frame": 162,
+        "window_size": 9,
+        "matching_seconds": 1.4819399999978486,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113127,
+        "consistency_retained_pixels": 94118,
+        "map_input_points": 10054
+      }
+    },
+    {
+      "index": 82,
+      "source_frame": 164,
+      "images": {
+        "left": "../../data/kitti/left/000082.png",
+        "right": "../../data/kitti/right/000082.png",
+        "raw_disparity": "kitti/frames/000082/raw_disparity.png",
+        "disparity": "kitti/frames/000082/disparity.png",
+        "depth": "kitti/frames/000082/depth.png",
+        "consistency": "kitti/frames/000082/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000082/disparity.npy",
+      "left_gray_npy": "kitti/frames/000082/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000082/right_gray.npy",
+      "metrics": {
+        "frame_index": 82,
+        "source_frame": 164,
+        "window_size": 9,
+        "matching_seconds": 1.6666789000009885,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112884,
+        "consistency_retained_pixels": 90549,
+        "map_input_points": 9519
+      }
+    },
+    {
+      "index": 83,
+      "source_frame": 166,
+      "images": {
+        "left": "../../data/kitti/left/000083.png",
+        "right": "../../data/kitti/right/000083.png",
+        "raw_disparity": "kitti/frames/000083/raw_disparity.png",
+        "disparity": "kitti/frames/000083/disparity.png",
+        "depth": "kitti/frames/000083/depth.png",
+        "consistency": "kitti/frames/000083/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000083/disparity.npy",
+      "left_gray_npy": "kitti/frames/000083/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000083/right_gray.npy",
+      "metrics": {
+        "frame_index": 83,
+        "source_frame": 166,
+        "window_size": 9,
+        "matching_seconds": 1.6022363000010955,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112065,
+        "consistency_retained_pixels": 85819,
+        "map_input_points": 8989
+      }
+    },
+    {
+      "index": 84,
+      "source_frame": 168,
+      "images": {
+        "left": "../../data/kitti/left/000084.png",
+        "right": "../../data/kitti/right/000084.png",
+        "raw_disparity": "kitti/frames/000084/raw_disparity.png",
+        "disparity": "kitti/frames/000084/disparity.png",
+        "depth": "kitti/frames/000084/depth.png",
+        "consistency": "kitti/frames/000084/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000084/disparity.npy",
+      "left_gray_npy": "kitti/frames/000084/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000084/right_gray.npy",
+      "metrics": {
+        "frame_index": 84,
+        "source_frame": 168,
+        "window_size": 9,
+        "matching_seconds": 1.8282675000009476,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 111554,
+        "consistency_retained_pixels": 86495,
+        "map_input_points": 9063
+      }
+    },
+    {
+      "index": 85,
+      "source_frame": 170,
+      "images": {
+        "left": "../../data/kitti/left/000085.png",
+        "right": "../../data/kitti/right/000085.png",
+        "raw_disparity": "kitti/frames/000085/raw_disparity.png",
+        "disparity": "kitti/frames/000085/disparity.png",
+        "depth": "kitti/frames/000085/depth.png",
+        "consistency": "kitti/frames/000085/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000085/disparity.npy",
+      "left_gray_npy": "kitti/frames/000085/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000085/right_gray.npy",
+      "metrics": {
+        "frame_index": 85,
+        "source_frame": 170,
+        "window_size": 9,
+        "matching_seconds": 1.5377517999986594,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 110752,
+        "consistency_retained_pixels": 86742,
+        "map_input_points": 9057
+      }
+    },
+    {
+      "index": 86,
+      "source_frame": 172,
+      "images": {
+        "left": "../../data/kitti/left/000086.png",
+        "right": "../../data/kitti/right/000086.png",
+        "raw_disparity": "kitti/frames/000086/raw_disparity.png",
+        "disparity": "kitti/frames/000086/disparity.png",
+        "depth": "kitti/frames/000086/depth.png",
+        "consistency": "kitti/frames/000086/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000086/disparity.npy",
+      "left_gray_npy": "kitti/frames/000086/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000086/right_gray.npy",
+      "metrics": {
+        "frame_index": 86,
+        "source_frame": 172,
+        "window_size": 9,
+        "matching_seconds": 1.581856600001629,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 107435,
+        "consistency_retained_pixels": 81068,
+        "map_input_points": 8407
+      }
+    },
+    {
+      "index": 87,
+      "source_frame": 174,
+      "images": {
+        "left": "../../data/kitti/left/000087.png",
+        "right": "../../data/kitti/right/000087.png",
+        "raw_disparity": "kitti/frames/000087/raw_disparity.png",
+        "disparity": "kitti/frames/000087/disparity.png",
+        "depth": "kitti/frames/000087/depth.png",
+        "consistency": "kitti/frames/000087/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000087/disparity.npy",
+      "left_gray_npy": "kitti/frames/000087/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000087/right_gray.npy",
+      "metrics": {
+        "frame_index": 87,
+        "source_frame": 174,
+        "window_size": 9,
+        "matching_seconds": 1.587495100000524,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 107515,
+        "consistency_retained_pixels": 80376,
+        "map_input_points": 8252
+      }
+    },
+    {
+      "index": 88,
+      "source_frame": 176,
+      "images": {
+        "left": "../../data/kitti/left/000088.png",
+        "right": "../../data/kitti/right/000088.png",
+        "raw_disparity": "kitti/frames/000088/raw_disparity.png",
+        "disparity": "kitti/frames/000088/disparity.png",
+        "depth": "kitti/frames/000088/depth.png",
+        "consistency": "kitti/frames/000088/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000088/disparity.npy",
+      "left_gray_npy": "kitti/frames/000088/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000088/right_gray.npy",
+      "metrics": {
+        "frame_index": 88,
+        "source_frame": 176,
+        "window_size": 9,
+        "matching_seconds": 1.5816269999995711,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 108436,
+        "consistency_retained_pixels": 87515,
+        "map_input_points": 9078
+      }
+    },
+    {
+      "index": 89,
+      "source_frame": 178,
+      "images": {
+        "left": "../../data/kitti/left/000089.png",
+        "right": "../../data/kitti/right/000089.png",
+        "raw_disparity": "kitti/frames/000089/raw_disparity.png",
+        "disparity": "kitti/frames/000089/disparity.png",
+        "depth": "kitti/frames/000089/depth.png",
+        "consistency": "kitti/frames/000089/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000089/disparity.npy",
+      "left_gray_npy": "kitti/frames/000089/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000089/right_gray.npy",
+      "metrics": {
+        "frame_index": 89,
+        "source_frame": 178,
+        "window_size": 9,
+        "matching_seconds": 1.6185371999999916,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 109946,
+        "consistency_retained_pixels": 94753,
+        "map_input_points": 9883
+      }
+    },
+    {
+      "index": 90,
+      "source_frame": 180,
+      "images": {
+        "left": "../../data/kitti/left/000090.png",
+        "right": "../../data/kitti/right/000090.png",
+        "raw_disparity": "kitti/frames/000090/raw_disparity.png",
+        "disparity": "kitti/frames/000090/disparity.png",
+        "depth": "kitti/frames/000090/depth.png",
+        "consistency": "kitti/frames/000090/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000090/disparity.npy",
+      "left_gray_npy": "kitti/frames/000090/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000090/right_gray.npy",
+      "metrics": {
+        "frame_index": 90,
+        "source_frame": 180,
+        "window_size": 9,
+        "matching_seconds": 1.5966861000015342,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113149,
+        "consistency_retained_pixels": 95304,
+        "map_input_points": 9863
+      }
+    },
+    {
+      "index": 91,
+      "source_frame": 182,
+      "images": {
+        "left": "../../data/kitti/left/000091.png",
+        "right": "../../data/kitti/right/000091.png",
+        "raw_disparity": "kitti/frames/000091/raw_disparity.png",
+        "disparity": "kitti/frames/000091/disparity.png",
+        "depth": "kitti/frames/000091/depth.png",
+        "consistency": "kitti/frames/000091/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000091/disparity.npy",
+      "left_gray_npy": "kitti/frames/000091/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000091/right_gray.npy",
+      "metrics": {
+        "frame_index": 91,
+        "source_frame": 182,
+        "window_size": 9,
+        "matching_seconds": 1.5150915999984136,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 113053,
+        "consistency_retained_pixels": 93394,
+        "map_input_points": 9646
+      }
+    },
+    {
+      "index": 92,
+      "source_frame": 184,
+      "images": {
+        "left": "../../data/kitti/left/000092.png",
+        "right": "../../data/kitti/right/000092.png",
+        "raw_disparity": "kitti/frames/000092/raw_disparity.png",
+        "disparity": "kitti/frames/000092/disparity.png",
+        "depth": "kitti/frames/000092/depth.png",
+        "consistency": "kitti/frames/000092/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000092/disparity.npy",
+      "left_gray_npy": "kitti/frames/000092/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000092/right_gray.npy",
+      "metrics": {
+        "frame_index": 92,
+        "source_frame": 184,
+        "window_size": 9,
+        "matching_seconds": 1.4938503000012133,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112755,
+        "consistency_retained_pixels": 93599,
+        "map_input_points": 9581
+      }
+    },
+    {
+      "index": 93,
+      "source_frame": 186,
+      "images": {
+        "left": "../../data/kitti/left/000093.png",
+        "right": "../../data/kitti/right/000093.png",
+        "raw_disparity": "kitti/frames/000093/raw_disparity.png",
+        "disparity": "kitti/frames/000093/disparity.png",
+        "depth": "kitti/frames/000093/depth.png",
+        "consistency": "kitti/frames/000093/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000093/disparity.npy",
+      "left_gray_npy": "kitti/frames/000093/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000093/right_gray.npy",
+      "metrics": {
+        "frame_index": 93,
+        "source_frame": 186,
+        "window_size": 9,
+        "matching_seconds": 1.497619300000224,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112832,
+        "consistency_retained_pixels": 93452,
+        "map_input_points": 9596
+      }
+    },
+    {
+      "index": 94,
+      "source_frame": 188,
+      "images": {
+        "left": "../../data/kitti/left/000094.png",
+        "right": "../../data/kitti/right/000094.png",
+        "raw_disparity": "kitti/frames/000094/raw_disparity.png",
+        "disparity": "kitti/frames/000094/disparity.png",
+        "depth": "kitti/frames/000094/depth.png",
+        "consistency": "kitti/frames/000094/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000094/disparity.npy",
+      "left_gray_npy": "kitti/frames/000094/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000094/right_gray.npy",
+      "metrics": {
+        "frame_index": 94,
+        "source_frame": 188,
+        "window_size": 9,
+        "matching_seconds": 1.452813600000809,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112958,
+        "consistency_retained_pixels": 92616,
+        "map_input_points": 9432
+      }
+    },
+    {
+      "index": 95,
+      "source_frame": 190,
+      "images": {
+        "left": "../../data/kitti/left/000095.png",
+        "right": "../../data/kitti/right/000095.png",
+        "raw_disparity": "kitti/frames/000095/raw_disparity.png",
+        "disparity": "kitti/frames/000095/disparity.png",
+        "depth": "kitti/frames/000095/depth.png",
+        "consistency": "kitti/frames/000095/consistency.png"
+      },
+      "disparity_npy": "kitti/frames/000095/disparity.npy",
+      "left_gray_npy": "kitti/frames/000095/left_gray.npy",
+      "right_gray_npy": "kitti/frames/000095/right_gray.npy",
+      "metrics": {
+        "frame_index": 95,
+        "source_frame": 190,
+        "window_size": 9,
+        "matching_seconds": 1.3851046999989194,
+        "reference_depth_debug": false,
+        "image_support_pixels": 116471,
+        "matcher_valid_pixels": 112866,
+        "consistency_retained_pixels": 92235,
+        "map_input_points": 9308
+      }
+    }
+  ],
+  "cloud": "kitti/cloud.npz",
+  "initial_frame": 60,
+  "duration_s": 19.69941,
+  "camera_path_length_m": 140.24576149909797,
+  "map_ply": "kitti/map.ply",
+  "poses_json": "kitti/camera_path.json",
+  "raw_cloud": "kitti/raw_cloud.npz",
+  "poses": "kitti/poses.npy",
+  "valid_left_mask": "../../data/kitti/valid_left.png",
+  "valid_right_mask": "../../data/kitti/valid_right.png",
+  "calibration": {
+    "fx": 370.7234810636583,
+    "fy": 370.89910638297874,
+    "cx": 312.8951587429492,
+    "cy": 95.3213984042553,
+    "baseline": 0.5333015095924329,
+    "width": 640,
+    "height": 194
+  },
+  "description": "Approximate instructor-selected rectangles exclude the visible leading rider through source frame 106 from mapping only. Boxes are interpolated between inspected anchors; from frame 108 the rider is outside the view after the right turn and no exclusion is applied. These are not semantic ground truth or exhaustive motion masks. Parked cars and other pixels remain eligible. Mapping uses estimated camera depth from 2 to 40 m. The camera trajectory is supplied.",
+  "window_size": 9,
+  "d_max": 101,
+  "metrics": [
+    {
+      "state": "real data: no dense reference labels",
+      "frames": 96,
+      "matching_mean_seconds": 1.3850985572917505,
+      "map_points": 452645
+    }
+  ],
+  "comparison_images": [
+    {
+      "title": "diagnostics 000000",
+      "path": "kitti/diagnostics_000000.png"
+    },
+    {
+      "title": "diagnostics 000048",
+      "path": "kitti/diagnostics_000048.png"
+    },
+    {
+      "title": "diagnostics 000095",
+      "path": "kitti/diagnostics_000095.png"
+    },
+    {
+      "title": "local cloud",
+      "path": "kitti/local_cloud.png"
+    },
+    {
+      "title": "map",
+      "path": "kitti/map.png"
+    }
+  ],
+  "paths_relative_to": "parent results directory"
+}
