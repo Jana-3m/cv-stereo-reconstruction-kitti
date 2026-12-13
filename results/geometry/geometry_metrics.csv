@@ -1,0 +1,10 @@
+metric,value
+point_count,20
+valid_triangulated,20
+projection_mean_px,3.7872303891367494e-14
+projection_max_px,1.449228509952941e-13
+epipolar_mean_px,4.808539549697166e-06
+epipolar_max_px,1.0228121723680044e-05
+triangulation_mean_reprojection_px,2.0901152825467973e-13
+triangulation_max_reprojection_px,7.438673224159175e-13
+triangulation_mean_3d_error_m,1.4603768647583113e-13
