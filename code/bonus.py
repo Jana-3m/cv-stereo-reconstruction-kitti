@@ -37,6 +37,15 @@ def zncc_cost(sum_l, sum_r, sum_l2, sum_r2, sum_lr, n, variance_epsilon=1e-10):
     n = float(n)
 
     # STUDENT BEGIN BONUS
-    raise NotImplementedError("Optional bonus: implement zncc_cost; see its docstring and handout")
+    v_L = np.maximum(sum_l2 - (sum_l ** 2) / n, 0.0)
+    v_R = np.maximum(sum_r2 - (sum_r ** 2) / n, 0.0)
+    valid = (v_L > n * variance_epsilon) & (v_R > n * variance_epsilon)
+    num = sum_lr - (sum_l * sum_r) / n
+    denom = np.sqrt(v_L) * np.sqrt(v_R)
+    correlation = np.divide(num, denom, out=np.zeros_like(num), where=valid)
+    correlation = np.clip(correlation, -1.0, 1.0)
+    cost = np.full(sum_l.shape, np.inf, dtype=np.float64)
+    cost[valid] = 1.0 - correlation[valid]
+
     # STUDENT END BONUS
     return cost, valid
