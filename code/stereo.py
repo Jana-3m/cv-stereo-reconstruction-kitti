@@ -50,7 +50,11 @@ def block_match_ssd(image_ref, image_other, *, reference_side="left",
         image_other, reference_side=reference_side, d_min=d_min, d_max=d_max,
         window_size=window_size, ref_valid=ref_valid, other_valid=other_valid):
         # STUDENT BEGIN 2.1
-        raise NotImplementedError("TODO 2.1: implement block_match_ssd; see its docstring and handout")
+        diff = image_ref.astype(np.float64) - aligned_other.astype(np.float64)
+        cost = box_sum(diff * diff, window_size)
+        update = full_support & (cost < best_cost)
+        best_cost[update] = cost[update]
+        disparity[update] = d
         # STUDENT END 2.1
     return disparity, np.isfinite(best_cost)
 
@@ -87,6 +91,11 @@ def left_right_consistent(d_left, valid_left, d_right, valid_right, tolerance=1.
     u_left = np.broadcast_to(np.arange(d_left.shape[1], dtype=np.float64), d_left.shape)
 
     # STUDENT BEGIN 2.2
-    raise NotImplementedError("TODO 2.2: implement left_right_consistent; see its docstring and handout")
+    u_right = u_left - d_left
+    d_right_sampled, valid_right_sampled = sample_disparity_rows(d_right, valid_right, u_right)
+
+    left_ok = valid_left & np.isfinite(d_left) & (d_left >= 0)
+    right_ok = valid_right_sampled & np.isfinite(d_right_sampled) & (d_right_sampled >= 0)
+    keep_left = left_ok & right_ok & (np.abs(d_left - d_right_sampled) <= tolerance)
     # STUDENT END 2.2
     return keep_left
