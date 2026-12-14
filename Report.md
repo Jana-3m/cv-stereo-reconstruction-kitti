@@ -65,6 +65,53 @@ The 90th percentile is about four times the median, so some landmarks are much m
 
 *Figure 3: Median and 90th-percentile 3D error against added pixel noise (σ = 0, 0.25, 0.5, 1 and 2 px). Virtual KITTI 2, source frames 190 and 212; 20 noise draws per level.*
 
+# Part 2: Find the Match Along a Row
+
+## Overview
+
+Part 2 estimates dense integer disparities on rectified stereo pairs and filters unreliable matches with a left-right consistency check. `block_match_ssd` and `left_right_consistent` were implemented in `stereo.py` using NumPy and the supplied helpers, and all four checks in `check.py stereo` pass. The window experiment evaluates 5 × 5, 9 × 9, and 15 × 15 windows on Virtual KITTI 2 source frames 190 and 214.
+
+## Q2.1 Block matching with SSD
+
+Because the stereo pairs are rectified, corresponding points lie on the same image row with horizontal disparity $d = u_L - u_R$. For each candidate disparity $d \in [d_{\min}, d_{\max}]$, the cost over a square window $\mathcal{W}$ is the sum of squared intensity differences:
+
+$$C(u, v, d) = \sum_{(i, j) \in \mathcal{W}} \bigl[I_L(u + i, v + j) - I_R(u + i - d, v + j)\bigr]^2$$
+
+The supplied loop streams one aligned candidate image and its full-window support mask at a time. Squared differences are aggregated with `box_sum`, and a pixel's best disparity is updated only where the window has full support and `cost < best_cost`. Visiting disparities in ascending order with strict inequality ensures ties keep the smallest disparity. Right-reference matching uses the same routine with the left image aligned at $u + d$, storing nonnegative disparity magnitudes in both directions. Pixels with no fully supported candidate remain `NaN`, while zero disparity is kept as a valid match.
+
+## Q2.2 Left-right consistency
+
+To enforce the uniqueness constraint, disparity maps $d_L$ and $d_R$ are computed independently from the left and right images. For each valid, finite, nonnegative left disparity $d_L(u_L, v)$, the predicted right column $u_R = u_L - d_L(u_L, v)$ is looked up via `sample_disparity_rows`, and the pixel is retained if the sampled right match is also valid, finite, nonnegative, in bounds, and satisfies:
+
+$$\lvert d_L(u_L, v) - d_R(u_R, v) \rvert \le \tau$$
+
+The function returns a Boolean mask in the left image without modifying the input maps. All experiments use $\tau = 1$ pixel.
+
+## Stereo experiment results
+
+Increasing the window size suppresses matching noise in low-texture regions (such as the road and building facades) at the cost of blurring depth discontinuities and losing thin structures. On source frame 190 (Figure 4), the 5 × 5 window produces speckled outliers across the building and road, whereas 9 × 9 and 15 × 15 yield much cleaner disparity maps. Although 15 × 15 edges out 9 × 9 on frame 190 alone (18.4% vs. 19.0% unfiltered Bad-2), 9 × 9 performs substantially better on frame 214 (12.1% vs. 13.8%) and therefore achieves the lowest pooled unfiltered Bad-2 across both selection pairs.
+
+![Three-window SSD disparity comparison on source frame 190](results/experiments/window_comparison_000190.png)
+
+*Figure 4: Raw SSD disparity maps for 5 × 5, 9 × 9, and 15 × 15 windows. Virtual KITTI 2, left camera, source frame 190. Per-frame MAE and unfiltered Bad-2 are shown above each panel.*
+
+Applying the left-right consistency check (Figure 5) rejects pixels that are occluded in the right view—most visibly along the left image border and beside foreground edges—as well as ambiguous mismatches on the road and foliage. Removing these gross errors nearly halves the MAE of the retained estimates (from 2.84 px to 1.51 px for 9 × 9), while lowering coverage from 100.00% to 88.86%. Because Bad-2 counts missing pixels as bad, filtered Bad-2 rises slightly even though the remaining points are far cleaner for 3D reconstruction.
+
+![Raw SSD versus left-right consistency filtered disparity on source frame 190](results/experiments/consistency_comparison_000190.png)
+
+*Figure 5: Disparity before (left) and after (right) left-right consistency filtering (τ = 1 px). Virtual KITTI 2, source frame 190, selected window 9 × 9. Dark pixels are invalid or rejected.*
+
+| Window | State | MAE (px) | Coverage (%) | Bad-2 incl. missing (%) |
+| --- | --- | --- | --- | --- |
+| 5 × 5 | raw | 4.02 | 100.00 | 20.94 |
+| 5 × 5 | filtered | 1.91 | 82.50 | 26.44 |
+| 9 × 9 | raw | 2.84 | 100.00 | 15.58 |
+| 9 × 9 | filtered | 1.51 | 88.86 | 19.06 |
+| 15 × 15 | raw | 2.34 | 100.00 | 16.13 |
+| 15 × 15 | filtered | 1.47 | 92.47 | 18.30 |
+
+*Table 2: Pooled stereo experiment metrics from window_summary.csv across Virtual KITTI 2 source frames 190 and 214 (`raw` before and `filtered` after left-right consistency, τ = 1 px). Selected window from window_metrics.json: `chosen_window = 9` (9 × 9), chosen by lowest pooled unfiltered Bad-2 (15.58%).*
+
 # Part 3: Put the Points in One World
 ## Q3.1: From Disparity to a Local Cloud
 Converting pixels into a depth map requires the camera intrinsics matrix (K). First, disparities with valid values are masked to obtain the corresponding pixel coordinates (u) and (v). Because disparity is measured horizontally, the horizontal focal length (f_x) is used in the depth calculation. The coordinates are then shifted relative to the principal point ((c_x) and (c_y)) and converted into  coordinates using the similarity equations.
